@@ -1,0 +1,201 @@
+ERMHDR	23.12	2026-11-11	Project	Kaleido	Kaleido synthetic test kit	dbxDatabaseNoName	Project Management	GBP
+%T	CURRTYPE
+%F	curr_id	decimal_digit_cnt	curr_symbol	decimal_symbol	digit_group_symbol	pos_curr_fmt_type	neg_curr_fmt_type	curr_type	curr_short_name	group_digit_cnt	base_exch_rate
+%R	1	2	£	.	,	#1.1	(#1.1)	British Pound	GBP	3	1
+%T	OBS
+%F	obs_id	parent_obs_id	guid	seq_num	obs_name	obs_descr
+%R	1			0	Enterprise	
+%T	PROJECT
+%F	proj_id	fy_start_month_num	rsrc_self_add_flag	allow_complete_flag	rsrc_multi_assign_flag	checkout_flag	project_flag	step_complete_flag	cost_qty_recalc_flag	batch_sum_flag	name_sep_char	def_complete_pct_type	proj_short_name	acct_id	orig_proj_id	source_proj_id	base_type_id	clndr_id	sum_base_proj_id	task_code_base	task_code_step	priority_num	wbs_max_sum_level	strgy_priority_num	last_checksum	critical_drtn_hr_cnt	def_cost_per_qty	last_recalc_date	plan_start_date	plan_end_date	scd_end_date	add_date	last_tasksum_date	fcst_start_date	def_duration_type	task_code_prefix	guid	def_qty_type	add_by_name	web_local_root_path	proj_url	def_rate_type	add_act_remain_flag	act_this_per_link_flag	def_task_type	act_pct_link_flag	critical_path_type	task_code_prefix_flag	def_rollup_dates_flag	use_project_baseline_flag	rem_target_link_flag	reset_planned_flag	allow_neg_act_flag	sum_assign_level	last_fin_dates_id	last_baseline_update_date	cr_external_key	apply_actuals_date	fintmpl_id	last_schedule_date	matrix_id	last_level_date	hist_interval	hist_level	control_updates_flag	rsrc_role_match_flag	px_enable_publication_flag	publish_spread_assign_level	px_last_update_date	px_priority	schedule_type	location_id	loaded_scope_level	export_flag	new_fin_dates_id	baselines_to_export	baseline_names_to_export	sync_wbs_heir_flag	sched_wbs_heir_type	wbs_heir_levels	next_data_date	base_proj_id	base_proj_id1	base_proj_id2	close_period_flag	sum_refresh_date	trsrcsum_loaded	sumtask_loaded
+%R	1	4	N	Y	N	N	Y	N	N	Y	.	CP_Drtn	S2-MULTI-A					100		1000	10	10	0	100		0	0	2030-01-07 08:00	2030-01-07 08:00			2026-11-11 00:00			DT_FixedDUR2		EPdG+68FEnktsrDnWl+f+w	QT_Hour	Kaleido			COST_PER_QTY	N	Y	TT_Task	N	CT_DrivPath	N	Y	Y	Y	N	N	SL_Taskrsrc						2030-01-07 08:00			HI_Month	HL_None	N	N	N	SL_Taskrsrc		50			7	Y				N	WBS_Com	4							N	
+%R	2	4	N	Y	N	N	Y	N	N	Y	.	CP_Drtn	S2-MULTI-B					200		1000	10	10	0	100		0	0	2030-01-07 08:00	2030-01-07 08:00			2026-11-11 00:00			DT_FixedDUR2		EPdG+68FEnktsrDnWl+fZZ	QT_Hour	Kaleido			COST_PER_QTY	N	Y	TT_Task	N	CT_DrivPath	N	Y	Y	Y	N	N	SL_Taskrsrc						2030-01-07 08:00			HI_Month	HL_None	N	N	N	SL_Taskrsrc		50			7	Y				N	WBS_Com	4							N	
+%T	CALENDAR
+%F	clndr_id	default_flag	clndr_name	proj_id	base_clndr_id	last_chng_date	clndr_type	day_hr_cnt	week_hr_cnt	month_hr_cnt	year_hr_cnt	rsrc_private	clndr_data
+%R	100	Y	Five day week	1		2026-11-11 00:00	CA_Project	8	40	173	2080	N	(0||CalendarData()(    (0||DaysOfWeek()(      (0||1()())      (0||2()(        (0||0(s|08:00|f|16:00)())))      (0||3()(        (0||0(s|08:00|f|16:00)())))      (0||4()(        (0||0(s|08:00|f|16:00)())))      (0||5()(        (0||0(s|08:00|f|16:00)())))      (0||6()(        (0||0(s|08:00|f|16:00)())))      (0||7()())))    (0||Exceptions()())))
+%R	200	Y	Five day week	2		2026-11-11 00:00	CA_Project	8	40	173	2080	N	(0||CalendarData()(    (0||DaysOfWeek()(      (0||1()())      (0||2()(        (0||0(s|08:00|f|16:00)())))      (0||3()(        (0||0(s|08:00|f|16:00)())))      (0||4()(        (0||0(s|08:00|f|16:00)())))      (0||5()(        (0||0(s|08:00|f|16:00)())))      (0||6()(        (0||0(s|08:00|f|16:00)())))      (0||7()())))    (0||Exceptions()())))
+%T	SCHEDOPTIONS
+%F	schedoptions_id	proj_id	sched_outer_depend_type	sched_open_critical_flag	sched_lag_early_start_flag	sched_retained_logic	sched_setplantoforecast	sched_float_type	sched_calendar_on_relationship_lag	sched_use_expect_end_flag	sched_progress_override	level_float_thrs_cnt	level_outer_assign_flag	level_outer_assign_priority	level_over_alloc_pct	level_within_float_flag	level_keep_sched_date_flag	level_all_rsrc_flag	sched_use_project_end_date_for_float	enable_multiple_longest_path_calc	limit_multiple_longest_path_calc	max_multiple_longest_path	use_total_float_multiple_longest_paths	key_activity_for_multiple_longest_paths	LevelPriorityList
+%R	1	1	SD_Both	N	N	Y	N	FT_FF	rcal_Predecessor	N	N	0	N	1	25	N	Y	Y	Y	N	N	10	N		priority_type,ASC
+%R	2	2	SD_Both	N	N	Y	N	FT_FF	rcal_Predecessor	N	N	0	N	1	25	N	Y	Y	Y	N	N	10	N		priority_type,ASC
+%T	PROJWBS
+%F	wbs_id	proj_id	obs_id	seq_num	est_wt	proj_node_flag	sum_data_flag	status_code	status_reviewer	wbs_short_name	wbs_name	phase_id	parent_wbs_id	ev_user_pct	ev_etc_user_value	orig_cost	indep_remain_total_cost	ann_dscnt_rate_pct	dscnt_period_type	indep_remain_work_qty	anticip_start_date	anticip_end_date	ev_compute_type	ev_etc_compute_type	guid	tmpl_guid	plan_open_state
+%R	1000	1	1	10	1	Y	Y	WS_Open		S2-MULTI-A	the first of two projects in one file			6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	Cwj997rGRrvWFBe8g4CvkQ		
+%R	11000	2	1	10	1	Y	Y	WS_Open		S2-MULTI-B	the first of two projects in one file			6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	Cwj997rGRrvWFBe8g4CvZZ		
+%T	TASK
+%F	task_id	proj_id	wbs_id	clndr_id	phys_complete_pct	rev_fdbk_flag	est_wt	lock_plan_flag	auto_compute_act_flag	complete_pct_type	task_type	duration_type	status_code	task_code	task_name	rsrc_id	total_float_hr_cnt	free_float_hr_cnt	remain_drtn_hr_cnt	act_work_qty	remain_work_qty	target_work_qty	target_drtn_hr_cnt	target_equip_qty	act_equip_qty	remain_equip_qty	cstr_date	act_start_date	act_end_date	late_start_date	late_end_date	expect_end_date	early_start_date	early_end_date	restart_date	reend_date	target_start_date	target_end_date	rem_late_start_date	rem_late_end_date	cstr_type	priority_type	suspend_date	resume_date	float_path	float_path_order	guid	tmpl_guid	cstr_date2	cstr_type2	driving_path_flag	act_this_per_work_qty	act_this_per_equip_qty	external_early_start_date	external_late_end_date	cbs_id	pre_pess_start_date	pre_pess_finish_date	post_pess_start_date	post_pess_finish_date	create_date	update_date	create_user	update_user	location_id	control_updates_flag	crt_path_num
+%R	2001	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	START	Activity START				0	0	0	0	0	0	0	0																PT_Normal					OJRAo2/HZQ2NxM1iw+df0A				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2002	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A01	Activity A01				40	0	0	0	40	0	0	0																PT_Normal					vqdlDzuc0+WNsyj8Uuft3A				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2003	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A02	Activity A02				40	0	0	0	40	0	0	0																PT_Normal					Jkri/BB2mQKJ617xtW34Yw				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2004	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A03	Activity A03				40	0	0	0	40	0	0	0																PT_Normal					cu6BiQT1G7Q6QtqatP/exA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2005	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A04	Activity A04				40	0	0	0	40	0	0	0																PT_Normal					aNCZkzboWtCUAhDVNYEypg				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2006	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A05	Activity A05				40	0	0	0	40	0	0	0																PT_Normal					tZQvThj/UieiU76jITdseQ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2007	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A06	Activity A06				40	0	0	0	40	0	0	0																PT_Normal					bJ7e1l9NTlrM4ljDI074eg				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2008	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A07	Activity A07				40	0	0	0	40	0	0	0																PT_Normal					3iYgddIq03p5ZqX/u2mxrA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2009	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A08	Activity A08				40	0	0	0	40	0	0	0																PT_Normal					+VE8feT+hBUoboYEDtY/7Q				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2010	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A09	Activity A09				40	0	0	0	40	0	0	0																PT_Normal					q0ub2nfVgAuchSwnHnC/Ag				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2011	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A10	Activity A10				40	0	0	0	40	0	0	0																PT_Normal					yl0SqwKYyKvGxb2Wtdq/xg				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2012	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B01	Activity B01				40	0	0	0	40	0	0	0																PT_Normal					/4mgF+lhmC8VSIVJNo3z3w				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2013	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B02	Activity B02				40	0	0	0	40	0	0	0																PT_Normal					9uT5mQLPsnyEg4Mau+NHOg				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2014	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B03	Activity B03				40	0	0	0	40	0	0	0																PT_Normal					GHO/3PQr1ug3eyNC5HMGHg				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2015	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B04	Activity B04				40	0	0	0	40	0	0	0																PT_Normal					c1WW1AnqA0hO+r5CSRDZDw				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2016	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B05	Activity B05				40	0	0	0	40	0	0	0																PT_Normal					9mVXJfATHv/GXHT+oFVhVw				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2017	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B06	Activity B06				40	0	0	0	40	0	0	0																PT_Normal					sYyEGSnoaOoYeWPy5Z64SA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2018	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B07	Activity B07				40	0	0	0	40	0	0	0																PT_Normal					Xl6Vos7utG67ZTSpmsn1tA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2019	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B08	Activity B08				40	0	0	0	40	0	0	0																PT_Normal					4zfkmXWyoWtITGMXTmWBYw				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2020	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B09	Activity B09				40	0	0	0	40	0	0	0																PT_Normal					J07ZXbFQPn8/kvSr65DtPg				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2021	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B10	Activity B10				40	0	0	0	40	0	0	0																PT_Normal					yNC1HUiCXRL5mVz1hcHxWQ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2022	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C01	Activity C01				40	0	0	0	40	0	0	0																PT_Normal					pTrZSG5e6jJZWRiUygy35w				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2023	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C02	Activity C02				40	0	0	0	40	0	0	0																PT_Normal					lOgN4XgvOOkQTx3FXj+l7w				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2024	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C03	Activity C03				40	0	0	0	40	0	0	0																PT_Normal					c+f62L3L5aAIln5KKZZB5g				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2025	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C04	Activity C04				40	0	0	0	40	0	0	0																PT_Normal					wUlwyP4XmqvOJPa6L+Zbpw				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2026	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C05	Activity C05				40	0	0	0	40	0	0	0																PT_Normal					jIcI34jiQhMXOFHDH8GBhA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2027	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C06	Activity C06				40	0	0	0	40	0	0	0																PT_Normal					ec8yuTKs+1qs+Ez9/MWhYg				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2028	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C07	Activity C07				40	0	0	0	40	0	0	0																PT_Normal					o5RGQL9fKDy6t/5Jr6yIPA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2029	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C08	Activity C08				40	0	0	0	40	0	0	0																PT_Normal					O4/XPJ7wBmEGBLp6021uXw				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2030	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C09	Activity C09				40	0	0	0	40	0	0	0																PT_Normal					CcJEvW5/iuAr2333HDEjIw				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2031	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C10	Activity C10				40	0	0	0	40	0	0	0																PT_Normal					IAZ1iyslbkvbgUMH2CMNhA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2032	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D01	Activity D01				40	0	0	0	40	0	0	0																PT_Normal					kVsUZuuafJHquOPCsHStNA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2033	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D02	Activity D02				40	0	0	0	40	0	0	0																PT_Normal					Ms9Ot/ALvVz/ZtvpCR0HlQ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2034	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D03	Activity D03				40	0	0	0	40	0	0	0																PT_Normal					n7JT+nxiqCrvSwrT/MA+EQ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2035	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D04	Activity D04				40	0	0	0	40	0	0	0																PT_Normal					P2pzZpzhESpM34mzz+WX4A				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2036	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D05	Activity D05				40	0	0	0	40	0	0	0																PT_Normal					WDxgdjLorGIqAsMs6sTj9w				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2037	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D06	Activity D06				40	0	0	0	40	0	0	0																PT_Normal					ntr7PrIAB+b4AqgDRAJ/rg				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2038	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D07	Activity D07				40	0	0	0	40	0	0	0																PT_Normal					ZCfZE3CCzrW+Qg8R5jmAEA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2039	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D08	Activity D08				40	0	0	0	40	0	0	0																PT_Normal					XH6UdmEry6M/68lyU/BayA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2040	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D09	Activity D09				40	0	0	0	40	0	0	0																PT_Normal					ZZXm9QLp/QfAsbGSbBoXAw				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2041	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D10	Activity D10				40	0	0	0	40	0	0	0																PT_Normal					kFrNmeJXgVlJ7dk0SmL86w				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	2042	1	1000	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	FIN	Activity FIN				0	0	0	0	0	0	0	0																PT_Normal					FT7MwiuLECQYa62nv2f/tA				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12001	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	START	Activity START				0	0	0	0	0	0	0	0																PT_Normal					OJRAo2/HZQ2NxM1iw+dfZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12002	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A01	Activity A01				40	0	0	0	40	0	0	0																PT_Normal					vqdlDzuc0+WNsyj8UuftZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12003	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A02	Activity A02				40	0	0	0	40	0	0	0																PT_Normal					Jkri/BB2mQKJ617xtW34ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12004	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A03	Activity A03				40	0	0	0	40	0	0	0																PT_Normal					cu6BiQT1G7Q6QtqatP/eZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12005	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A04	Activity A04				40	0	0	0	40	0	0	0																PT_Normal					aNCZkzboWtCUAhDVNYEyZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12006	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A05	Activity A05				40	0	0	0	40	0	0	0																PT_Normal					tZQvThj/UieiU76jITdsZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12007	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A06	Activity A06				40	0	0	0	40	0	0	0																PT_Normal					bJ7e1l9NTlrM4ljDI074ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12008	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A07	Activity A07				40	0	0	0	40	0	0	0																PT_Normal					3iYgddIq03p5ZqX/u2mxZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12009	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A08	Activity A08				40	0	0	0	40	0	0	0																PT_Normal					+VE8feT+hBUoboYEDtY/ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12010	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A09	Activity A09				40	0	0	0	40	0	0	0																PT_Normal					q0ub2nfVgAuchSwnHnC/ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12011	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	A10	Activity A10				40	0	0	0	40	0	0	0																PT_Normal					yl0SqwKYyKvGxb2Wtdq/ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12012	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B01	Activity B01				40	0	0	0	40	0	0	0																PT_Normal					/4mgF+lhmC8VSIVJNo3zZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12013	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B02	Activity B02				40	0	0	0	40	0	0	0																PT_Normal					9uT5mQLPsnyEg4Mau+NHZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12014	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B03	Activity B03				40	0	0	0	40	0	0	0																PT_Normal					GHO/3PQr1ug3eyNC5HMGZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12015	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B04	Activity B04				40	0	0	0	40	0	0	0																PT_Normal					c1WW1AnqA0hO+r5CSRDZZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12016	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B05	Activity B05				40	0	0	0	40	0	0	0																PT_Normal					9mVXJfATHv/GXHT+oFVhZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12017	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B06	Activity B06				40	0	0	0	40	0	0	0																PT_Normal					sYyEGSnoaOoYeWPy5Z64ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12018	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B07	Activity B07				40	0	0	0	40	0	0	0																PT_Normal					Xl6Vos7utG67ZTSpmsn1ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12019	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B08	Activity B08				40	0	0	0	40	0	0	0																PT_Normal					4zfkmXWyoWtITGMXTmWBZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12020	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B09	Activity B09				40	0	0	0	40	0	0	0																PT_Normal					J07ZXbFQPn8/kvSr65DtZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12021	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	B10	Activity B10				40	0	0	0	40	0	0	0																PT_Normal					yNC1HUiCXRL5mVz1hcHxZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12022	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C01	Activity C01				40	0	0	0	40	0	0	0																PT_Normal					pTrZSG5e6jJZWRiUygy3ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12023	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C02	Activity C02				40	0	0	0	40	0	0	0																PT_Normal					lOgN4XgvOOkQTx3FXj+lZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12024	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C03	Activity C03				40	0	0	0	40	0	0	0																PT_Normal					c+f62L3L5aAIln5KKZZBZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12025	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C04	Activity C04				40	0	0	0	40	0	0	0																PT_Normal					wUlwyP4XmqvOJPa6L+ZbZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12026	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C05	Activity C05				40	0	0	0	40	0	0	0																PT_Normal					jIcI34jiQhMXOFHDH8GBZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12027	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C06	Activity C06				40	0	0	0	40	0	0	0																PT_Normal					ec8yuTKs+1qs+Ez9/MWhZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12028	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C07	Activity C07				40	0	0	0	40	0	0	0																PT_Normal					o5RGQL9fKDy6t/5Jr6yIZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12029	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C08	Activity C08				40	0	0	0	40	0	0	0																PT_Normal					O4/XPJ7wBmEGBLp6021uZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12030	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C09	Activity C09				40	0	0	0	40	0	0	0																PT_Normal					CcJEvW5/iuAr2333HDEjZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12031	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C10	Activity C10				40	0	0	0	40	0	0	0																PT_Normal					IAZ1iyslbkvbgUMH2CMNZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12032	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D01	Activity D01				40	0	0	0	40	0	0	0																PT_Normal					kVsUZuuafJHquOPCsHStZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12033	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D02	Activity D02				40	0	0	0	40	0	0	0																PT_Normal					Ms9Ot/ALvVz/ZtvpCR0HZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12034	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D03	Activity D03				40	0	0	0	40	0	0	0																PT_Normal					n7JT+nxiqCrvSwrT/MA+ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12035	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D04	Activity D04				40	0	0	0	40	0	0	0																PT_Normal					P2pzZpzhESpM34mzz+WXZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12036	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D05	Activity D05				40	0	0	0	40	0	0	0																PT_Normal					WDxgdjLorGIqAsMs6sTjZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12037	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D06	Activity D06				40	0	0	0	40	0	0	0																PT_Normal					ntr7PrIAB+b4AqgDRAJ/ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12038	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D07	Activity D07				40	0	0	0	40	0	0	0																PT_Normal					ZCfZE3CCzrW+Qg8R5jmAZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12039	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D08	Activity D08				40	0	0	0	40	0	0	0																PT_Normal					XH6UdmEry6M/68lyU/BaZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12040	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D09	Activity D09				40	0	0	0	40	0	0	0																PT_Normal					ZZXm9QLp/QfAsbGSbBoXZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12041	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	D10	Activity D10				40	0	0	0	40	0	0	0																PT_Normal					kFrNmeJXgVlJ7dk0SmL8ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%R	12042	2	11000	200	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	FIN	Activity FIN				0	0	0	0	0	0	0	0																PT_Normal					FT7MwiuLECQYa62nv2f/ZZ				N	0	0								2026-11-11 00:00	2026-11-11 00:00	Kaleido	Kaleido		N	
+%T	TASKPRED
+%F	task_pred_id	task_id	pred_task_id	proj_id	pred_proj_id	pred_type	lag_hr_cnt	comments	float_path	aref	arls
+%R	3001	2002	2001	1	1	PR_FS	0				
+%R	3002	2012	2001	1	1	PR_FS	0				
+%R	3003	2022	2001	1	1	PR_FS	0				
+%R	3004	2032	2001	1	1	PR_FS	0				
+%R	3005	2003	2002	1	1	PR_FS	0				
+%R	3006	2004	2003	1	1	PR_FS	0				
+%R	3007	2005	2004	1	1	PR_FS	0				
+%R	3008	2006	2005	1	1	PR_FS	0				
+%R	3009	2007	2006	1	1	PR_FS	0				
+%R	3010	2008	2007	1	1	PR_FS	0				
+%R	3011	2009	2008	1	1	PR_FS	0				
+%R	3012	2010	2009	1	1	PR_FS	0				
+%R	3013	2011	2010	1	1	PR_FS	0				
+%R	3014	2013	2012	1	1	PR_FS	0				
+%R	3015	2014	2013	1	1	PR_FS	0				
+%R	3016	2015	2014	1	1	PR_FS	0				
+%R	3017	2016	2015	1	1	PR_FS	0				
+%R	3018	2017	2016	1	1	PR_FS	0				
+%R	3019	2018	2017	1	1	PR_FS	0				
+%R	3020	2019	2018	1	1	PR_FS	0				
+%R	3021	2020	2019	1	1	PR_FS	0				
+%R	3022	2021	2020	1	1	PR_FS	0				
+%R	3023	2023	2022	1	1	PR_FS	0				
+%R	3024	2024	2023	1	1	PR_FS	0				
+%R	3025	2025	2024	1	1	PR_FS	0				
+%R	3026	2026	2025	1	1	PR_FS	0				
+%R	3027	2027	2026	1	1	PR_FS	0				
+%R	3028	2028	2027	1	1	PR_FS	0				
+%R	3029	2029	2028	1	1	PR_FS	0				
+%R	3030	2030	2029	1	1	PR_FS	0				
+%R	3031	2031	2030	1	1	PR_FS	0				
+%R	3032	2033	2032	1	1	PR_FS	0				
+%R	3033	2034	2033	1	1	PR_FS	0				
+%R	3034	2035	2034	1	1	PR_FS	0				
+%R	3035	2036	2035	1	1	PR_FS	0				
+%R	3036	2037	2036	1	1	PR_FS	0				
+%R	3037	2038	2037	1	1	PR_FS	0				
+%R	3038	2039	2038	1	1	PR_FS	0				
+%R	3039	2040	2039	1	1	PR_FS	0				
+%R	3040	2041	2040	1	1	PR_FS	0				
+%R	3041	2042	2011	1	1	PR_FS	0				
+%R	3042	2042	2021	1	1	PR_FS	0				
+%R	3043	2042	2031	1	1	PR_FS	0				
+%R	3044	2042	2041	1	1	PR_FS	0				
+%R	13001	12002	12001	2	2	PR_FS	0				
+%R	13002	12012	12001	2	2	PR_FS	0				
+%R	13003	12022	12001	2	2	PR_FS	0				
+%R	13004	12032	12001	2	2	PR_FS	0				
+%R	13005	12003	12002	2	2	PR_FS	0				
+%R	13006	12004	12003	2	2	PR_FS	0				
+%R	13007	12005	12004	2	2	PR_FS	0				
+%R	13008	12006	12005	2	2	PR_FS	0				
+%R	13009	12007	12006	2	2	PR_FS	0				
+%R	13010	12008	12007	2	2	PR_FS	0				
+%R	13011	12009	12008	2	2	PR_FS	0				
+%R	13012	12010	12009	2	2	PR_FS	0				
+%R	13013	12011	12010	2	2	PR_FS	0				
+%R	13014	12013	12012	2	2	PR_FS	0				
+%R	13015	12014	12013	2	2	PR_FS	0				
+%R	13016	12015	12014	2	2	PR_FS	0				
+%R	13017	12016	12015	2	2	PR_FS	0				
+%R	13018	12017	12016	2	2	PR_FS	0				
+%R	13019	12018	12017	2	2	PR_FS	0				
+%R	13020	12019	12018	2	2	PR_FS	0				
+%R	13021	12020	12019	2	2	PR_FS	0				
+%R	13022	12021	12020	2	2	PR_FS	0				
+%R	13023	12023	12022	2	2	PR_FS	0				
+%R	13024	12024	12023	2	2	PR_FS	0				
+%R	13025	12025	12024	2	2	PR_FS	0				
+%R	13026	12026	12025	2	2	PR_FS	0				
+%R	13027	12027	12026	2	2	PR_FS	0				
+%R	13028	12028	12027	2	2	PR_FS	0				
+%R	13029	12029	12028	2	2	PR_FS	0				
+%R	13030	12030	12029	2	2	PR_FS	0				
+%R	13031	12031	12030	2	2	PR_FS	0				
+%R	13032	12033	12032	2	2	PR_FS	0				
+%R	13033	12034	12033	2	2	PR_FS	0				
+%R	13034	12035	12034	2	2	PR_FS	0				
+%R	13035	12036	12035	2	2	PR_FS	0				
+%R	13036	12037	12036	2	2	PR_FS	0				
+%R	13037	12038	12037	2	2	PR_FS	0				
+%R	13038	12039	12038	2	2	PR_FS	0				
+%R	13039	12040	12039	2	2	PR_FS	0				
+%R	13040	12041	12040	2	2	PR_FS	0				
+%R	13041	12042	12011	2	2	PR_FS	0				
+%R	13042	12042	12021	2	2	PR_FS	0				
+%R	13043	12042	12031	2	2	PR_FS	0				
+%R	13044	12042	12041	2	2	PR_FS	0				
+%R	99000	12001	2042	2	1	PR_FS	0				
+%E

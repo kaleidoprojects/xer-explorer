@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>DocWeave</title>
+  <rect width="100" height="100" rx="18" fill="#263A95"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 50H52M52 50L72 30M52 50L72 70"/>
+  </g>
+  <circle cx="28" cy="50" r="9" fill="#FFFFFF"/>
+  <circle cx="74" cy="28" r="9" fill="#C9A9D3"/>
+  <circle cx="74" cy="72" r="9" fill="#C9A9D3"/>
+</svg>

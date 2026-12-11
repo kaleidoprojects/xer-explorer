@@ -1,0 +1,70 @@
+/* Kaleido Design System tokens (from Kaleido-Jareth/assets/Kaleido Design System/colors_and_type.css).
+   Poppins is bundled in public/fonts so the app works without a font CDN. */
+
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/Poppins-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/Poppins-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/Poppins-SemiBold.ttf') format('truetype'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/Poppins-Bold.ttf') format('truetype'); }
+
+:root {
+  --k-black: #020202;
+  --k-navy: #263A95;
+  --k-violet: #9860A7;
+  --k-white: #FFFFFF;
+
+  --k-navy-900: #1a2a75;
+  --k-navy-700: #3e51a5;
+  --k-navy-600: #5869b4;
+  --k-navy-500: #7c8bc6;
+  --k-navy-400: #a5afd6;
+  --k-navy-300: #c9d0e5;
+  --k-navy-200: #e1e5f1;
+  --k-navy-100: #eef0f7;
+  --k-navy-50: #f6f7fb;
+
+  --k-violet-950: #5a326d; /* hover step below 900; not in the brand scale */
+  --k-violet-900: #6f3f85;
+  --k-violet-600: #b690c3;
+  --k-violet-500: #c9a9d3;
+  --k-violet-300: #e3cfe8;
+  --k-violet-100: #f3e9f5;
+
+  --k-ink-800: #11152b;
+  --k-ink-700: #2a2f4a;
+  --k-ink-600: #4a5070;
+  --k-ink-300: #b8bdd0;
+  --k-ink-200: #d8dbe8;
+  --k-ink-100: #ecedf3;
+
+  --k-success: #0f8a5f;
+  --k-success-bg: #e2f4ec;
+  --k-warning: #b8820a;
+  --k-warning-fg: #8a5f00;
+  --k-warning-bg: #fbf1d6;
+  --k-danger: #c23a3a;
+  --k-danger-fg: #a12c2c;
+  --k-danger-bg: #fae5e5;
+
+  --fg-1: var(--k-black);
+  --fg-2: var(--k-ink-700);
+  --fg-3: var(--k-ink-600); /* muted text: one step darker than the brand default so small labels keep 4.5:1 */
+  --bg-1: var(--k-white);
+  --bg-2: var(--k-navy-50);
+  --bg-3: var(--k-navy-100);
+  --border-1: var(--k-ink-200);
+
+  --font-sans: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(38, 58, 149, 0.08), 0 1px 1px rgba(38, 58, 149, 0.04);
+  --shadow-md: 0 4px 12px rgba(38, 58, 149, 0.10), 0 2px 4px rgba(38, 58, 149, 0.06);
+
+  --ease-kaleido: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-micro: 120ms;
+  --dur-state: 200ms;
+}

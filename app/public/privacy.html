@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>XER Explorer: privacy and terms</title>
+    <style>
+      @font-face { font-family: Poppins; src: url('/fonts/Poppins-Regular.ttf') format('truetype'); font-weight: 400; }
+      @font-face { font-family: Poppins; src: url('/fonts/Poppins-SemiBold.ttf') format('truetype'); font-weight: 600; }
+      :root { --navy: #263a95; --ink: #11152b; --muted: #4a5070; --line: #e1e5f1; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: Poppins, system-ui, sans-serif; font-size: 16px; line-height: 1.6; color: var(--ink); background: #f6f7fb; }
+      header { display: flex; align-items: center; gap: 16px; padding: 16px 24px; background: #fff; border-bottom: 1px solid var(--line); }
+      header img { height: 32px; }
+      header a.app { margin-left: auto; color: var(--navy); font-weight: 600; text-decoration: none; }
+      main { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+      h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
+      h2 { font-size: 19px; margin: 32px 0 8px; }
+      p, li { color: #2a2f4a; }
+      ul { padding-left: 20px; }
+      a { color: var(--navy); }
+      .muted { color: var(--muted); font-size: 14px; }
+      section { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 4px 24px 16px; margin-top: 16px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="https://kaleidoprojects.co.uk" target="_blank" rel="noopener"><img src="/brand/kaleido-logo.svg" alt="Kaleido" /></a>
+      <a class="app" href="/">Back to the XER Explorer</a>
+    </header>
+    <main>
+      <h1>Privacy and terms</h1>
+      <p class="muted">XER Explorer, provided by Kaleido Ltd. Last updated 11 December 2026.</p>
+
+      <section>
+        <h2>In short</h2>
+        <ul>
+          <li>The schedule file you open is read in your browser. It is not uploaded to us and we do not store it.</li>
+          <li>Kal, the AI assistant, only sees your schedule if you switch it on. Then your questions, and the results of the queries Kal runs on your schedule, are sent to OpenAI to produce the answer.</li>
+          <li>We set no cookies and use no analytics or tracking.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Who we are</h2>
+        <p>The XER Explorer is provided by Kaleido Ltd (“Kaleido”, “we”), the data controller for the limited personal data described here. Contact us through <a href="https://kaleidoprojects.co.uk/contact" target="_blank" rel="noopener">kaleidoprojects.co.uk/contact</a>. Our general <a href="https://kaleidoprojects.co.uk/privacy-policy" target="_blank" rel="noopener">privacy policy</a> covers our website.</p>
+
+        <h2>Your schedule file</h2>
+        <p>When you open an XER file, it is read, analysed and held in your browser tab, in a graph database that runs inside the page. It is not sent to Kaleido’s servers or anyone else, and it is gone when you close the tab. Schedule files can contain names (for example of resources or of the person who exported the file): these stay in your browser too.</p>
+
+        <h2>Kal, the AI assistant</h2>
+        <p>For a file of your own, Kal stays off until you choose “Let Kal read this schedule”. (For the fictional demonstration schedule it is on, as that holds no real data.) When Kal is on and you ask a question, your question and the results of the queries Kal runs (such as activity names, dates and float) pass through our server to OpenAI, which produces the answer. We do not keep the questions or results. OpenAI processes them under its API terms; under those terms, as we understand them, API data is not used to train its models and may be kept for a limited period for abuse monitoring. See <a href="https://openai.com/policies/" target="_blank" rel="noopener">OpenAI’s policies</a>. Please do not switch Kal on for a schedule holding personal or confidential information you are not free to share with an AI service.</p>
+
+        <h2>Usage limits</h2>
+        <p>To keep the free service from being overused, we count Kal questions per caller. A caller is counted under a one-way code made from their IP address and the date, which changes every day; the IP address itself is not stored. Counts are deleted automatically within two days. The lawful basis is our legitimate interest in keeping the service available.</p>
+
+        <h2>Hosting</h2>
+        <p>The site is hosted by Cloudflare, which processes standard technical data (such as IP addresses) to deliver and protect the site.</p>
+
+        <h2>Storage on your device</h2>
+        <p>The page remembers your panel layout (which panes are open and their widths) in your browser’s local storage so it opens the way you left it. Nothing else is stored, and no cookies are set.</p>
+
+        <h2>Your rights</h2>
+        <p>You have rights under UK data protection law, including to ask what we hold about you and to object. Contact us as above. You can also complain to the Information Commissioner’s Office (<a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>).</p>
+      </section>
+
+      <section>
+        <h2>Terms of use</h2>
+        <ul>
+          <li>The XER Explorer is a free tool provided as it is, for information. Its critical-path calculation, measures, health checks and simulations are worked out by the tool itself and can differ from your scheduling software (for example, it does not apply resource levelling). Check anything that matters in your own tools before relying on it.</li>
+          <li>Kal’s answers are produced by an AI model and can be wrong. It shows how it worked each answer out so you can check it.</li>
+          <li>The demonstration schedule is fictional.</li>
+          <li>Only open files you are entitled to use. You remain responsible for your files and how you use the results.</li>
+          <li>To the extent the law allows, Kaleido accepts no liability for decisions made using the tool.</li>
+          <li>The source code is published under the PolyForm Noncommercial License 1.0.0 at <a href="https://github.com/kaleidoprojects/xer-explorer" target="_blank" rel="noopener">github.com/kaleidoprojects/xer-explorer</a>. Commercial use needs a licence from Kaleido. The Kaleido and Kal names and logos are not covered by that licence.</li>
+          <li>Relate and Neo4j are trademarks of Neo4j, Inc. Primavera and P6 are trademarks of Oracle. The XER Explorer is not endorsed by either.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

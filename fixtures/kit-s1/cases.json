@@ -1,0 +1,2568 @@
+{
+ "_about": "Kit S1: micro-networks with hand-computed CPM answers, one feature each (PRD section 8.4, VV-12, VV-16). Built by Kaleido's kit builder. Every calendar works 08:00 to 16:00 on its working days. Dates are local date-times.",
+ "calendars": {
+  "5D": {
+   "name": "Five day week",
+   "weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "holidays": []
+  },
+  "7D": {
+   "name": "Seven day week",
+   "weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "holidays": []
+  },
+  "4D": {
+   "name": "Four day week (Monday to Thursday)",
+   "weekdays": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "holidays": []
+  },
+  "5DH": {
+   "name": "Five day week with a holiday on Wednesday 9 January 2030",
+   "weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "holidays": [
+    "2030-01-09"
+   ]
+  }
+ },
+ "features": {
+  "FS": [
+   "S1-01"
+  ],
+  "SS": [
+   "S1-03"
+  ],
+  "FF": [
+   "S1-04"
+  ],
+  "SF": [
+   "S1-05"
+  ],
+  "positive lag": [
+   "S1-06"
+  ],
+  "negative lag": [
+   "S1-07"
+  ],
+  "lag in working minutes": [
+   "S1-08"
+  ],
+  "lag calendar option": [
+   "S1-09",
+   "S1-10"
+  ],
+  "multiple calendars": [
+   "S1-11",
+   "S1-12"
+  ],
+  "holidays": [
+   "S1-13"
+  ],
+  "work weeks": [
+   "S1-14"
+  ],
+  "SNET": [
+   "S1-20"
+  ],
+  "FNET": [
+   "S1-21"
+  ],
+  "SNLT": [
+   "S1-22"
+  ],
+  "FNLT": [
+   "S1-23",
+   "S1-24"
+  ],
+  "start on": [
+   "S1-25"
+  ],
+  "finish on": [
+   "S1-26"
+  ],
+  "mandatory start": [
+   "S1-27"
+  ],
+  "mandatory finish": [
+   "S1-28"
+  ],
+  "primary and secondary constraints": [
+   "S1-29"
+  ],
+  "must-finish float": [
+   "S1-30",
+   "S1-31"
+  ],
+  "late finish of open ends at the project finish": [
+   "S1-32"
+  ],
+  "total and free float": [
+   "S1-02"
+  ],
+  "zero-duration milestones": [
+   "S1-33",
+   "S1-34"
+  ],
+  "actual dates and remaining work from the data date": [
+   "S1-40"
+  ],
+  "progress with retained logic": [
+   "S1-41"
+  ],
+  "progress override": [
+   "S1-42"
+  ],
+  "LOE": [
+   "S1-50"
+  ],
+  "ALAP": [
+   "S1-51"
+  ]
+ },
+ "cases": [
+  {
+   "id": "S1-01",
+   "tier": 1,
+   "feature": "finish-to-start chain",
+   "why": "A fills days 1 to 5, B days 6 to 8, C days 9 to 10. One path, so no float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-16T16:00",
+     "total_float_days": 0
+    },
+    "C": {
+     "early_start": "2030-01-17T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-17T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-02",
+   "tier": 1,
+   "feature": "two paths into one activity: total and free float",
+   "why": "A (5 days) and B (3 days) both start on day 1 and both lead to C. C starts on day 6. B could finish on day 5, so it has 2 days of total and free float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0,
+     "free_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-09T16:00",
+     "late_start": "2030-01-09T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 2,
+     "free_float_days": 2
+    },
+    "C": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-15T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 0,
+     "free_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-03",
+   "tier": 1,
+   "feature": "start-to-start with a lag",
+   "why": "B starts 2 days after A starts: day 3. B finishes on day 5, with A. Backward: A's late start is B's late start less the lag, day 1.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "SS",
+     "lag_days": 2
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-09T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-09T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-04",
+   "tier": 1,
+   "feature": "finish-to-finish with a lag",
+   "why": "B finishes 1 day after A finishes: day 6, so it starts on day 4. Backward: A's late finish is B's late finish less the lag, day 5.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FF",
+     "lag_days": 1
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-10T08:00",
+     "early_finish": "2030-01-14T16:00",
+     "late_start": "2030-01-10T08:00",
+     "late_finish": "2030-01-14T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-05",
+   "tier": 1,
+   "feature": "start-to-finish with a lag",
+   "why": "B finishes 6 days after A starts. A starts at 08:00 on day 1; 6 working days later is 08:00 on day 7, which as a finish is 16:00 on day 6. So B runs days 4 to 6. Backward: A's late start is B's late finish less 6 days, day 1.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "SF",
+     "lag_days": 6
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-10T08:00",
+     "early_finish": "2030-01-14T16:00",
+     "late_start": "2030-01-10T08:00",
+     "late_finish": "2030-01-14T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-06",
+   "tier": 1,
+   "feature": "finish-to-start with a positive lag",
+   "why": "A finishes on day 5. Days 6 and 7 are the lag. B starts on day 8.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 2
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-07",
+   "tier": 1,
+   "feature": "finish-to-start with a negative lag (a lead)",
+   "why": "B starts 2 days before A finishes: A finishes at the end of day 5, so B starts on day 4 and finishes on day 6.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": -2
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-10T08:00",
+     "early_finish": "2030-01-14T16:00",
+     "late_start": "2030-01-10T08:00",
+     "late_finish": "2030-01-14T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-08",
+   "tier": 1,
+   "feature": "a lag in hours (working minutes, not whole days)",
+   "why": "A finishes at 16:00 on Friday 11 January. The 4-hour lag runs 08:00 to 12:00 on Monday 14. B (1 day, 8 hours) works 12:00 to 16:00 on Monday and 08:00 to 12:00 on Tuesday.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 1,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0.5
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T12:00",
+     "early_finish": "2030-01-15T12:00",
+     "late_start": "2030-01-14T12:00",
+     "late_finish": "2030-01-15T12:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-09",
+   "tier": 1,
+   "feature": "lag on the predecessor's calendar (the default option)",
+   "why": "A works a seven day week and finishes on Friday 11. The 2-day lag is counted on A's calendar: Saturday and Sunday. B (five day week) starts on Monday 14.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D",
+    "7D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "7D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 2
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-16T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-10",
+   "tier": 1,
+   "feature": "lag on the successor's calendar (scheduling option)",
+   "why": "The same network as S1-09 with the lag counted on B's five day calendar: Monday 14 and Tuesday 15. B starts on Wednesday 16. Backward: A must finish by 08:00 on Monday 14, which on its seven day calendar is 16:00 on Sunday 13, so A has 2 days of float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "successor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D",
+    "7D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "7D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 2
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-09T08:00",
+     "late_finish": "2030-01-13T16:00",
+     "total_float_days": 2
+    },
+    "B": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-11",
+   "tier": 1,
+   "feature": "a five day activity followed by a seven day activity",
+   "why": "A finishes on Friday 11. B works weekends, so it starts on Saturday 12 and finishes on Monday 14.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D",
+    "7D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "7D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-12T08:00",
+     "early_finish": "2030-01-14T16:00",
+     "late_start": "2030-01-12T08:00",
+     "late_finish": "2030-01-14T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-12",
+   "tier": 1,
+   "feature": "a seven day activity followed by a five day activity: float from the weekend",
+   "why": "A (6 days, seven day week) finishes on Saturday 12. B starts on Monday 14. A could finish as late as Sunday 13 without moving B, so A has 1 day of float on its own calendar.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D",
+    "7D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 6,
+     "calendar": "7D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-12T16:00",
+     "late_start": "2030-01-08T08:00",
+     "late_finish": "2030-01-13T16:00",
+     "total_float_days": 1
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-15T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-13",
+   "tier": 1,
+   "feature": "a holiday (calendar exception)",
+   "why": "Wednesday 9 January is a holiday. A's five days are Monday 7, Tuesday 8, Thursday 10, Friday 11 and Monday 14. B follows on Tuesday 15 and Wednesday 16.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5DH"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5DH",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 2,
+     "calendar": "5DH",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-14T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-14T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-15T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-15T08:00",
+     "late_finish": "2030-01-16T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-14",
+   "tier": 1,
+   "feature": "a different work week (four days)",
+   "why": "A works Monday to Thursday: its five days end on Monday 14. B (five day week, 1 day) is Tuesday 15.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "4D",
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "4D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 1,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-14T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-14T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-15T08:00",
+     "early_finish": "2030-01-15T16:00",
+     "late_start": "2030-01-15T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-20",
+   "tier": 1,
+   "feature": "start on or after (SNET)",
+   "why": "Logic would start B on day 6; the constraint holds it to day 8. A can then finish as late as day 7: 2 days of float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "start_on_or_after",
+      "date": "2030-01-16T08:00"
+     }
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-09T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 2
+    },
+    "B": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-21",
+   "tier": 1,
+   "feature": "finish on or after (FNET)",
+   "why": "Logic would finish B on day 8; the constraint moves its finish to day 10, so it starts on day 8. A has 2 days of float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "finish_on_or_after",
+      "date": "2030-01-18T16:00"
+     }
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-09T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 2
+    },
+    "B": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-22",
+   "tier": 1,
+   "feature": "start on or before (SNLT)",
+   "why": "Without the constraint B has 5 days of float (late start day 11). The constraint caps its late start at day 8, so its late finish is day 10 and its float is 2 days. Early dates do not move.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "start_on_or_before",
+      "date": "2030-01-16T08:00"
+     }
+    },
+    {
+     "code": "C",
+     "duration_days": 8,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "D",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "A",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "C",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 2
+    },
+    "C": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-23T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-23T16:00",
+     "total_float_days": 0
+    },
+    "D": {
+     "early_start": "2030-01-24T08:00",
+     "early_finish": "2030-01-25T16:00",
+     "late_start": "2030-01-24T08:00",
+     "late_finish": "2030-01-25T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-23",
+   "tier": 1,
+   "feature": "finish on or before (FNLT)",
+   "why": "The constraint caps B's late finish at day 10 (it was day 13): float falls from 5 days to 2.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "finish_on_or_before",
+      "date": "2030-01-18T16:00"
+     }
+    },
+    {
+     "code": "C",
+     "duration_days": 8,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "D",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "A",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "C",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 2
+    },
+    "C": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-23T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-23T16:00",
+     "total_float_days": 0
+    },
+    "D": {
+     "early_start": "2030-01-24T08:00",
+     "early_finish": "2030-01-25T16:00",
+     "late_start": "2030-01-24T08:00",
+     "late_finish": "2030-01-25T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-24",
+   "tier": 1,
+   "feature": "a late constraint that cannot be met: negative float",
+   "why": "B must finish by day 7 but logic finishes it on day 8: 1 day of negative float. It passes back to A, whose late dates fall before the project start.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "finish_on_or_before",
+      "date": "2030-01-15T16:00"
+     }
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-04T08:00",
+     "late_finish": "2030-01-10T16:00",
+     "total_float_days": -1
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-11T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": -1
+    }
+   }
+  },
+  {
+   "id": "S1-25",
+   "tier": 1,
+   "feature": "start on",
+   "why": "Start on acts as start on or after in the forward pass and start on or before in the backward pass: B starts on day 8 and has no float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "start_on",
+      "date": "2030-01-16T08:00"
+     }
+    },
+    {
+     "code": "C",
+     "duration_days": 8,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "D",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "A",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "C",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    },
+    "C": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-23T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-23T16:00",
+     "total_float_days": 0
+    },
+    "D": {
+     "early_start": "2030-01-24T08:00",
+     "early_finish": "2030-01-25T16:00",
+     "late_start": "2030-01-24T08:00",
+     "late_finish": "2030-01-25T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-26",
+   "tier": 1,
+   "feature": "finish on",
+   "why": "Finish on fixes B's finish at day 10 in both passes: it starts on day 8 and has no float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "finish_on",
+      "date": "2030-01-18T16:00"
+     }
+    },
+    {
+     "code": "C",
+     "duration_days": 8,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "D",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "A",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "C",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    },
+    "C": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-23T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-23T16:00",
+     "total_float_days": 0
+    },
+    "D": {
+     "early_start": "2030-01-24T08:00",
+     "early_finish": "2030-01-25T16:00",
+     "late_start": "2030-01-24T08:00",
+     "late_finish": "2030-01-25T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-27",
+   "tier": 1,
+   "feature": "mandatory start (overrides logic)",
+   "why": "B is fixed to start on day 4 although A does not finish until day 5. B runs days 4 to 6. A's late finish is day 3, so A shows 2 days of negative float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "mandatory_start",
+      "date": "2030-01-10T08:00"
+     }
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-03T08:00",
+     "late_finish": "2030-01-09T16:00",
+     "total_float_days": -2
+    },
+    "B": {
+     "early_start": "2030-01-10T08:00",
+     "early_finish": "2030-01-14T16:00",
+     "late_start": "2030-01-10T08:00",
+     "late_finish": "2030-01-14T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-28",
+   "tier": 1,
+   "feature": "mandatory finish (overrides logic)",
+   "why": "B is fixed to finish on day 4, so it runs days 2 to 4. A's late finish is day 1: 4 days of negative float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "mandatory_finish",
+      "date": "2030-01-10T16:00"
+     }
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-01T08:00",
+     "late_finish": "2030-01-07T16:00",
+     "total_float_days": -4
+    },
+    "B": {
+     "early_start": "2030-01-08T08:00",
+     "early_finish": "2030-01-10T16:00",
+     "late_start": "2030-01-08T08:00",
+     "late_finish": "2030-01-10T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-29",
+   "tier": 1,
+   "feature": "primary and secondary constraints together",
+   "why": "Start on or after day 8 moves B's early dates to days 8 to 10. Finish on or before day 11 caps its late finish (it was day 13): 1 day of float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "start_on_or_after",
+      "date": "2030-01-16T08:00"
+     },
+     "constraint_2": {
+      "type": "finish_on_or_before",
+      "date": "2030-01-21T16:00"
+     }
+    },
+    {
+     "code": "C",
+     "duration_days": 8,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "D",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "A",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "C",
+     "successor": "D",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-17T08:00",
+     "late_finish": "2030-01-21T16:00",
+     "total_float_days": 1
+    },
+    "C": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-23T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-23T16:00",
+     "total_float_days": 0
+    },
+    "D": {
+     "early_start": "2030-01-24T08:00",
+     "early_finish": "2030-01-25T16:00",
+     "late_start": "2030-01-24T08:00",
+     "late_finish": "2030-01-25T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-30",
+   "tier": 1,
+   "feature": "must-finish date later than the finish: positive float everywhere",
+   "why": "The chain finishes on day 10. The project must finish by day 15, and the backward pass starts there: every activity has 5 days of float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": "2030-01-25T16:00",
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 5
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-21T08:00",
+     "late_finish": "2030-01-23T16:00",
+     "total_float_days": 5
+    },
+    "C": {
+     "early_start": "2030-01-17T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-24T08:00",
+     "late_finish": "2030-01-25T16:00",
+     "total_float_days": 5
+    }
+   }
+  },
+  {
+   "id": "S1-31",
+   "tier": 1,
+   "feature": "must-finish date earlier than the finish: negative float everywhere",
+   "why": "The project must finish by day 8 but the chain needs day 10: every activity has 2 days of negative float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": "2030-01-16T16:00",
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-03T08:00",
+     "late_finish": "2030-01-09T16:00",
+     "total_float_days": -2
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-10T08:00",
+     "late_finish": "2030-01-14T16:00",
+     "total_float_days": -2
+    },
+    "C": {
+     "early_start": "2030-01-17T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-15T08:00",
+     "late_finish": "2030-01-16T16:00",
+     "total_float_days": -2
+    }
+   }
+  },
+  {
+   "id": "S1-32",
+   "tier": 1,
+   "feature": "an open end takes the project finish as its late finish",
+   "why": "B has no successor. The project finishes on day 7 (C). B's late finish is day 7, so B has 4 days of float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-09T16:00",
+     "late_start": "2030-01-11T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 4
+    },
+    "C": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-15T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-33",
+   "tier": 1,
+   "feature": "start and finish milestones",
+   "why": "The start milestone M0 sits at 08:00 on day 1. The finish milestone M1 sits at A's finish, 16:00 on day 5, not at the next morning. B starts on day 6.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "M0",
+     "duration_days": 0,
+     "calendar": "5D",
+     "type": "start_milestone"
+    },
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "M1",
+     "duration_days": 0,
+     "calendar": "5D",
+     "type": "finish_milestone"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "M0",
+     "successor": "A",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "A",
+     "successor": "M1",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "M1",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "M0": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-07T08:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-07T08:00",
+     "total_float_days": 0
+    },
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "M1": {
+     "early_start": "2030-01-11T16:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-11T16:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-16T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-34",
+   "tier": 1,
+   "feature": "a start milestone after an activity",
+   "why": "A start milestone that follows A sits at the next working time, 08:00 on day 6, with B.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "SM",
+     "duration_days": 0,
+     "calendar": "5D",
+     "type": "start_milestone"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "SM",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "SM",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "SM": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-14T08:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-14T08:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-16T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-40",
+   "tier": 1,
+   "feature": "progress: actual dates fixed, remaining work from the data date",
+   "why": "The data date is 08:00 on day 6. A is complete (days 1 to 5). B started on day 4 and has 2 days left: they are days 6 and 7. C follows on days 8 to 10. A completed activity keeps its actual dates and has no early dates, late dates or float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-14T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task",
+     "actual_start": "2030-01-07T08:00",
+     "actual_finish": "2030-01-11T16:00",
+     "remaining_days": 0
+    },
+    {
+     "code": "B",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task",
+     "actual_start": "2030-01-10T08:00",
+     "remaining_days": 2
+    },
+    {
+     "code": "C",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "SS",
+     "lag_days": 3
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": null,
+     "early_finish": null,
+     "late_start": null,
+     "late_finish": null,
+     "total_float_days": null
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-15T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 0
+    },
+    "C": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-16T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-41",
+   "tier": 1,
+   "feature": "progress out of sequence, retained logic",
+   "why": "B started on day 4 before its predecessor A had started. The data date is day 6. With retained logic B's remaining 2 days wait for A: A is days 6 to 10, B days 11 and 12, C days 13 and 14.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-14T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "actual_start": "2030-01-10T08:00",
+     "remaining_days": 2
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-21T08:00",
+     "early_finish": "2030-01-22T16:00",
+     "late_start": "2030-01-21T08:00",
+     "late_finish": "2030-01-22T16:00",
+     "total_float_days": 0
+    },
+    "C": {
+     "early_start": "2030-01-23T08:00",
+     "early_finish": "2030-01-24T16:00",
+     "late_start": "2030-01-23T08:00",
+     "late_finish": "2030-01-24T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-42",
+   "tier": 1,
+   "feature": "progress out of sequence, progress override (option)",
+   "why": "The same network with progress override: B's remaining work ignores A and runs on days 6 and 7; C is days 8 and 9. A (days 6 to 10) sets the project finish, day 10, so B and C have 1 day of float.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-14T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": false,
+    "progress_override": true
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "actual_start": "2030-01-10T08:00",
+     "remaining_days": 2
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-15T16:00",
+     "late_start": "2030-01-15T08:00",
+     "late_finish": "2030-01-16T16:00",
+     "total_float_days": 1
+    },
+    "C": {
+     "early_start": "2030-01-16T08:00",
+     "early_finish": "2030-01-17T16:00",
+     "late_start": "2030-01-17T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 1
+    }
+   }
+  },
+  {
+   "id": "S1-50",
+   "tier": 2,
+   "feature": "level of effort (LOE)",
+   "why": "L is a level-of-effort activity tied to the start of A and the finish of C. It has no duration of its own: it spans day 1 to day 10, and its late dates follow A's late start and C's late finish.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "L",
+     "duration_days": 0,
+     "calendar": "5D",
+     "type": "level_of_effort"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "B",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "A",
+     "successor": "L",
+     "type": "SS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "C",
+     "successor": "L",
+     "type": "FF",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-16T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-16T16:00",
+     "total_float_days": 0
+    },
+    "C": {
+     "early_start": "2030-01-17T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-17T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    },
+    "L": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-18T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-18T16:00",
+     "total_float_days": 0
+    }
+   }
+  },
+  {
+   "id": "S1-51",
+   "tier": 2,
+   "feature": "as late as possible (ALAP)",
+   "why": "B is as late as possible. C starts on day 6 because of A, so B is moved to days 3 to 5 and uses up its free float. It cannot delay C.",
+   "project": {
+    "start": "2030-01-07T08:00",
+    "data_date": "2030-01-07T08:00",
+    "must_finish": null,
+    "lag_calendar": "predecessor",
+    "retained_logic": true,
+    "progress_override": false
+   },
+   "calendars": [
+    "5D"
+   ],
+   "activities": [
+    {
+     "code": "A",
+     "duration_days": 5,
+     "calendar": "5D",
+     "type": "task"
+    },
+    {
+     "code": "B",
+     "duration_days": 3,
+     "calendar": "5D",
+     "type": "task",
+     "constraint": {
+      "type": "as_late_as_possible"
+     }
+    },
+    {
+     "code": "C",
+     "duration_days": 2,
+     "calendar": "5D",
+     "type": "task"
+    }
+   ],
+   "relationships": [
+    {
+     "predecessor": "A",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "predecessor": "B",
+     "successor": "C",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "expected": {
+    "A": {
+     "early_start": "2030-01-07T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-07T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "B": {
+     "early_start": "2030-01-09T08:00",
+     "early_finish": "2030-01-11T16:00",
+     "late_start": "2030-01-09T08:00",
+     "late_finish": "2030-01-11T16:00",
+     "total_float_days": 0
+    },
+    "C": {
+     "early_start": "2030-01-14T08:00",
+     "early_finish": "2030-01-15T16:00",
+     "late_start": "2030-01-14T08:00",
+     "late_finish": "2030-01-15T16:00",
+     "total_float_days": 0
+    }
+   }
+  }
+ ]
+}

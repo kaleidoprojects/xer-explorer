@@ -1,0 +1,9 @@
+{
+  "name": "xer2neo4j",
+  "private": true,
+  "type": "module",
+  "description": "XER to Neo4j from the command line: the same reading, CPM, graph measures and health checks as the XER Explorer.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "scripts": { "start": "node xer2neo4j.ts" },
+  "dependencies": { "neo4j-driver": "^5.28.1" }
+}

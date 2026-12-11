@@ -1,0 +1,3 @@
+OPENAI_API_KEY=your-openai-key
+# Optional: another OpenAI model (default gpt-5.4)
+# OPENAI_MODEL=gpt-5.4

@@ -1,0 +1,19 @@
+# Never commit a client schedule: only the synthetic files listed in fixtures/PROVENANCE.md.
+*.xer
+*.XER
+!fixtures/**/*.xer
+!app/public/demo/nnb-pilot.xer
+
+# Secrets
+.env
+.dev.vars
+*.auth-token
+
+# Build and dependencies
+node_modules/
+app/build/
+app/.wrangler/
+cli/*.cypher
+cli/*.json
+!cli/package.json
+*.rl

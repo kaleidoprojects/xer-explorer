@@ -1,0 +1,1724 @@
+ERMHDR	23.12	2026-11-10	Project	Kaleido	Kaleido NNB pilot builder	dbxDatabaseNoName	Project Management	GBP
+%T	CURRTYPE
+%F	curr_id	decimal_digit_cnt	curr_symbol	decimal_symbol	digit_group_symbol	pos_curr_fmt_type	neg_curr_fmt_type	curr_type	curr_short_name	group_digit_cnt	base_exch_rate
+%R	1	2	£	.	,	#1.1	(#1.1)	British Pound	GBP	3	1
+%T	FINTMPL
+%F	fintmpl_id	fintmpl_name	default_flag
+%R	1	Calendar	Y
+%T	OBS
+%F	obs_id	parent_obs_id	guid	seq_num	obs_name	obs_descr
+%R	1			0	Enterprise	
+%T	PROJECT
+%F	proj_id	fy_start_month_num	rsrc_self_add_flag	allow_complete_flag	rsrc_multi_assign_flag	checkout_flag	project_flag	step_complete_flag	cost_qty_recalc_flag	batch_sum_flag	name_sep_char	def_complete_pct_type	proj_short_name	acct_id	orig_proj_id	source_proj_id	base_type_id	clndr_id	sum_base_proj_id	task_code_base	task_code_step	priority_num	wbs_max_sum_level	strgy_priority_num	last_checksum	critical_drtn_hr_cnt	def_cost_per_qty	last_recalc_date	plan_start_date	plan_end_date	scd_end_date	add_date	last_tasksum_date	fcst_start_date	def_duration_type	task_code_prefix	guid	def_qty_type	add_by_name	web_local_root_path	proj_url	def_rate_type	add_act_remain_flag	act_this_per_link_flag	def_task_type	act_pct_link_flag	critical_path_type	task_code_prefix_flag	def_rollup_dates_flag	use_project_baseline_flag	rem_target_link_flag	reset_planned_flag	allow_neg_act_flag	sum_assign_level	last_fin_dates_id	last_baseline_update_date	cr_external_key	apply_actuals_date	fintmpl_id	last_schedule_date	matrix_id	last_level_date	hist_interval	hist_level	control_updates_flag	rsrc_role_match_flag	px_enable_publication_flag	publish_spread_assign_level	px_last_update_date	px_priority	schedule_type	location_id	loaded_scope_level	export_flag	new_fin_dates_id	baselines_to_export	baseline_names_to_export	sync_wbs_heir_flag	sched_wbs_heir_type	wbs_heir_levels	next_data_date	base_proj_id	base_proj_id1	base_proj_id2	close_period_flag	sum_refresh_date	trsrcsum_loaded	sumtask_loaded
+%R	1	4	N	Y	N	N	Y	N	N	Y	.	CP_Drtn	NNB-PILOT					100		1000	10	10	0	100		0	0	2025-01-06 00:00	2025-01-06 00:00		2034-11-15 16:00	2026-11-10 00:00			DT_FixedDUR2		Z+Z6ekF8AOjlvknzFWILYw	QT_Hour	Kaleido			COST_PER_QTY	N	Y	TT_Task	N	CT_DrivPath	N	Y	Y	Y	N	N	SL_Taskrsrc					1	2025-01-06 00:00			HI_Month	HL_None	N	N	N	SL_Taskrsrc		50			7	Y				N	WBS_Com	4							N	
+%T	CALENDAR
+%F	clndr_id	default_flag	clndr_name	proj_id	base_clndr_id	last_chng_date	clndr_type	day_hr_cnt	week_hr_cnt	month_hr_cnt	year_hr_cnt	rsrc_private	clndr_data
+%R	100	Y	NNB 5-day	1		2026-11-10 00:00	CA_Project	8	40	165.6	1987.1999999999998	N	(0||CalendarData()(    (0||DaysOfWeek()(      (0||1()())      (0||2()(        (0||0(s|08:00|f|16:00)())))      (0||3()(        (0||0(s|08:00|f|16:00)())))      (0||4()(        (0||0(s|08:00|f|16:00)())))      (0||5()(        (0||0(s|08:00|f|16:00)())))      (0||6()(        (0||0(s|08:00|f|16:00)())))      (0||7()())))    (0||Exceptions()(      (0||0(d|45658)())      (0||1(d|45765)())      (0||2(d|45768)())      (0||3(d|45782)())      (0||4(d|45803)())      (0||5(d|45894)())      (0||6(d|46015)())      (0||7(d|46016)())      (0||8(d|46017)())      (0||9(d|46018)())      (0||10(d|46019)())      (0||11(d|46020)())      (0||12(d|46021)())      (0||13(d|46022)())      (0||14(d|46023)())      (0||15(d|46115)())      (0||16(d|46118)())      (0||17(d|46146)())      (0||18(d|46167)())      (0||19(d|46265)())      (0||20(d|46380)())      (0||21(d|46381)())      (0||22(d|46382)())      (0||23(d|46383)())      (0||24(d|46384)())      (0||25(d|46385)())      (0||26(d|46386)())      (0||27(d|46387)())      (0||28(d|46388)())      (0||29(d|46472)())      (0||30(d|46475)())      (0||31(d|46510)())      (0||32(d|46538)())      (0||33(d|46629)())      (0||34(d|46745)())      (0||35(d|46746)())      (0||36(d|46747)())      (0||37(d|46748)())      (0||38(d|46749)())      (0||39(d|46750)())      (0||40(d|46751)())      (0||41(d|46752)())      (0||42(d|46753)())      (0||43(d|46755)())      (0||44(d|46857)())      (0||45(d|46860)())      (0||46(d|46874)())      (0||47(d|46902)())      (0||48(d|46993)())      (0||49(d|47111)())      (0||50(d|47112)())      (0||51(d|47113)())      (0||52(d|47114)())      (0||53(d|47115)())      (0||54(d|47116)())      (0||55(d|47117)())      (0||56(d|47118)())      (0||57(d|47119)())      (0||58(d|47207)())      (0||59(d|47210)())      (0||60(d|47245)())      (0||61(d|47266)())      (0||62(d|47357)())      (0||63(d|47476)())      (0||64(d|47477)())      (0||65(d|47478)())      (0||66(d|47479)())      (0||67(d|47480)())      (0||68(d|47481)())      (0||69(d|47482)())      (0||70(d|47483)())      (0||71(d|47484)())      (0||72(d|47592)())      (0||73(d|47595)())      (0||74(d|47609)())      (0||75(d|47630)())      (0||76(d|47721)())      (0||77(d|47841)())      (0||78(d|47842)())      (0||79(d|47843)())      (0||80(d|47844)())      (0||81(d|47845)())      (0||82(d|47846)())      (0||83(d|47847)())      (0||84(d|47848)())      (0||85(d|47849)())      (0||86(d|47949)())      (0||87(d|47952)())      (0||88(d|47973)())      (0||89(d|47994)())      (0||90(d|48085)())      (0||91(d|48206)())      (0||92(d|48207)())      (0||93(d|48208)())      (0||94(d|48209)())      (0||95(d|48210)())      (0||96(d|48211)())      (0||97(d|48212)())      (0||98(d|48213)())      (0||99(d|48214)())      (0||100(d|48299)())      (0||101(d|48302)())      (0||102(d|48337)())      (0||103(d|48365)())      (0||104(d|48456)())      (0||105(d|48572)())      (0||106(d|48573)())      (0||107(d|48574)())      (0||108(d|48575)())      (0||109(d|48576)())      (0||110(d|48577)())      (0||111(d|48578)())      (0||112(d|48579)())      (0||113(d|48580)())      (0||114(d|48582)())      (0||115(d|48684)())      (0||116(d|48687)())      (0||117(d|48701)())      (0||118(d|48729)())      (0||119(d|48820)())      (0||120(d|48937)())      (0||121(d|48938)())      (0||122(d|48939)())      (0||123(d|48940)())      (0||124(d|48941)())      (0||125(d|48942)())      (0||126(d|48943)())      (0||127(d|48944)())      (0||128(d|48945)())      (0||129(d|48946)())      (0||130(d|49041)())      (0||131(d|49044)())      (0||132(d|49065)())      (0||133(d|49093)())      (0||134(d|49184)())      (0||135(d|49302)())      (0||136(d|49303)())      (0||137(d|49304)())      (0||138(d|49305)())      (0||139(d|49306)())      (0||140(d|49307)())      (0||141(d|49308)())      (0||142(d|49309)())      (0||143(d|49310)())      (0||144(d|49391)())      (0||145(d|49394)())      (0||146(d|49436)())      (0||147(d|49457)())      (0||148(d|49548)())      (0||149(d|49667)())      (0||150(d|49668)())      (0||151(d|49669)())      (0||152(d|49670)())      (0||153(d|49671)())      (0||154(d|49672)())      (0||155(d|49673)())      (0||156(d|49674)())      (0||157(d|49675)())      (0||158(d|49776)())      (0||159(d|49779)())      (0||160(d|49800)())      (0||161(d|49821)())      (0||162(d|49912)())      (0||163(d|50033)())      (0||164(d|50034)())      (0||165(d|50035)())      (0||166(d|50036)())      (0||167(d|50037)())      (0||168(d|50038)())      (0||169(d|50039)())      (0||170(d|50040)())      (0||171(d|50041)())      (0||172(d|50133)())      (0||173(d|50136)())      (0||174(d|50164)())      (0||175(d|50185)())      (0||176(d|50283)())      (0||177(d|50398)())      (0||178(d|50399)())      (0||179(d|50400)())      (0||180(d|50401)())      (0||181(d|50402)())      (0||182(d|50403)())      (0||183(d|50404)())      (0||184(d|50405)())      (0||185(d|50406)())      (0||186(d|50518)())      (0||187(d|50521)())      (0||188(d|50528)())      (0||189(d|50556)())      (0||190(d|50647)())      (0||191(d|50763)())      (0||192(d|50764)())      (0||193(d|50765)())      (0||194(d|50766)())      (0||195(d|50767)())      (0||196(d|50768)())      (0||197(d|50769)())      (0||198(d|50770)())      (0||199(d|50771)())      (0||200(d|50773)())      (0||201(d|50868)())      (0||202(d|50871)())      (0||203(d|50892)())      (0||204(d|50920)())      (0||205(d|51011)())      (0||206(d|51128)())      (0||207(d|51129)())      (0||208(d|51130)())      (0||209(d|51131)())      (0||210(d|51132)())      (0||211(d|51133)())      (0||212(d|51134)())      (0||213(d|51135)())      (0||214(d|51136)())      (0||215(d|51137)())      (0||216(d|51225)())      (0||217(d|51228)())      (0||218(d|51263)())      (0||219(d|51284)())      (0||220(d|51375)())      (0||221(d|51494)())      (0||222(d|51495)())      (0||223(d|51496)())      (0||224(d|51497)())      (0||225(d|51498)())      (0||226(d|51499)())      (0||227(d|51500)())      (0||228(d|51501)())      (0||229(d|51502)())      (0||230(d|51610)())      (0||231(d|51613)())      (0||232(d|51627)())      (0||233(d|51648)())      (0||234(d|51739)())      (0||235(d|51859)())      (0||236(d|51860)())      (0||237(d|51861)())      (0||238(d|51862)())      (0||239(d|51863)())      (0||240(d|51864)())      (0||241(d|51865)())      (0||242(d|51866)())      (0||243(d|51867)())      (0||244(d|51960)())      (0||245(d|51963)())      (0||246(d|51991)())      (0||247(d|52012)())      (0||248(d|52103)())      (0||249(d|52224)())      (0||250(d|52225)())      (0||251(d|52226)())      (0||252(d|52227)())      (0||253(d|52228)())      (0||254(d|52229)())      (0||255(d|52230)())      (0||256(d|52231)())      (0||257(d|52232)())      (0||258(d|52317)())      (0||259(d|52320)())      (0||260(d|52355)())      (0||261(d|52376)())      (0||262(d|52474)())      (0||263(d|52589)())      (0||264(d|52590)())      (0||265(d|52591)())      (0||266(d|52592)())      (0||267(d|52593)())      (0||268(d|52594)())      (0||269(d|52595)())      (0||270(d|52596)())      (0||271(d|52597)())      (0||272(d|52702)())      (0||273(d|52705)())      (0||274(d|52719)())      (0||275(d|52747)())      (0||276(d|52838)())      (0||277(d|52955)())      (0||278(d|52956)())      (0||279(d|52957)())      (0||280(d|52958)())      (0||281(d|52959)())      (0||282(d|52960)())      (0||283(d|52961)())      (0||284(d|52962)())      (0||285(d|52963)())      (0||286(d|52964)())      (0||287(d|53059)())      (0||288(d|53062)())      (0||289(d|53083)())      (0||290(d|53111)())      (0||291(d|53202)())      (0||292(d|53320)())      (0||293(d|53321)())      (0||294(d|53322)())      (0||295(d|53323)())      (0||296(d|53324)())      (0||297(d|53325)())      (0||298(d|53326)())      (0||299(d|53327)())))))
+%R	101	N	NNB 7-day	1		2026-11-10 00:00	CA_Project	8	56	243.2	2918.3999999999996	N	(0||CalendarData()(    (0||DaysOfWeek()(      (0||1()(        (0||0(s|08:00|f|16:00)())))      (0||2()(        (0||0(s|08:00|f|16:00)())))      (0||3()(        (0||0(s|08:00|f|16:00)())))      (0||4()(        (0||0(s|08:00|f|16:00)())))      (0||5()(        (0||0(s|08:00|f|16:00)())))      (0||6()(        (0||0(s|08:00|f|16:00)())))      (0||7()(        (0||0(s|08:00|f|16:00)())))))    (0||Exceptions()())))
+%T	SCHEDOPTIONS
+%F	schedoptions_id	proj_id	sched_outer_depend_type	sched_open_critical_flag	sched_lag_early_start_flag	sched_retained_logic	sched_setplantoforecast	sched_float_type	sched_calendar_on_relationship_lag	sched_use_expect_end_flag	sched_progress_override	level_float_thrs_cnt	level_outer_assign_flag	level_outer_assign_priority	level_over_alloc_pct	level_within_float_flag	level_keep_sched_date_flag	level_all_rsrc_flag	sched_use_project_end_date_for_float	enable_multiple_longest_path_calc	limit_multiple_longest_path_calc	max_multiple_longest_path	use_total_float_multiple_longest_paths	key_activity_for_multiple_longest_paths	LevelPriorityList
+%R	1	1	SD_Both	N	N	Y	N	FT_FF	rcal_Predecessor	N	N	0	N	1	25	N	Y	Y	Y	N	N	10	N		priority_type,ASC
+%T	PROJWBS
+%F	wbs_id	proj_id	obs_id	seq_num	est_wt	proj_node_flag	sum_data_flag	status_code	status_reviewer	wbs_short_name	wbs_name	phase_id	parent_wbs_id	ev_user_pct	ev_etc_user_value	orig_cost	indep_remain_total_cost	ann_dscnt_rate_pct	dscnt_period_type	indep_remain_work_qty	anticip_start_date	anticip_end_date	ev_compute_type	ev_etc_compute_type	guid	tmpl_guid	plan_open_state
+%R	1001	1	1	10	1	Y	Y	WS_Open		NNB-PILOT	NNB Demonstration Programme (fictional)			6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	GflRe8wa23p2TpXnKx1mxQ		
+%R	1002	1	1	20	1	N	Y	WS_Open		SDE	Site Development and Enabling Works		1001	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	N1RmEeT3wF0KisUkedgaKg		
+%R	1003	1	1	30	1	N	Y	WS_Open		WP_04	Site Preparation and Earthworks		1002	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	u+dzJqTcOx0vYKBWffieag		
+%R	1004	1	1	40	1	N	Y	WS_Open		WP_05	Foundation Construction		1002	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	pXda2g9XsHOOtTAqU8ZU0w		
+%R	1005	1	1	50	1	N	Y	WS_Open		MS	Site Development milestones		1002	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	uN9T3DBLGsYVLgxVwWAaaw		
+%R	1006	1	1	60	1	N	Y	WS_Open		NIC	Nuclear Island Construction		1001	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	lvqrT1t9I2fD5fkOUegYQQ		
+%R	1007	1	1	70	1	N	Y	WS_Open		WP_07	Containment Building Construction		1006	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	Y1f0/mZJOZbf9RZSecxgnw		
+%R	1008	1	1	80	1	N	Y	WS_Open		WP_03	Reactor Vessel Installation		1006	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	H7vg5HH9w375+DaYu3LCuQ		
+%R	1009	1	1	90	1	N	Y	WS_Open		WP_02	Steam Generator Installation		1006	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	7UiVz8ctKhuz20ZWuCpLtA		
+%R	1010	1	1	100	1	N	Y	WS_Open		WP_01	Safety Systems Integration		1006	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	xl/9rZVSk0NUDxBcm060cQ		
+%R	1011	1	1	110	1	N	Y	WS_Open		MS	Nuclear Island milestones		1006	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	w732mJrPQF17364kSBXJdw		
+%R	1012	1	1	120	1	N	Y	WS_Open		TIC	Turbine Island Construction		1001	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	yS5heYRg6qR2vrSPZuY26A		
+%R	1013	1	1	130	1	N	Y	WS_Open		WP_06	Turbine Island Construction		1012	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	V80sEj4zqolAH9yRMO6ujA		
+%R	1014	1	1	140	1	N	Y	WS_Open		MS	Turbine Island milestones		1012	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	9jREe6HNvuRHSquDH32vCQ		
+%R	1015	1	1	150	1	N	Y	WS_Open		MWT	Marine Works and Water Intake Tunnels		1001	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	lu0S5zqE4VqljJKlmmqP1w		
+%R	1016	1	1	160	1	N	Y	WS_Open		WP_11	Marine Pumphouse and Intake Structure		1015	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	KJkuy5Esy/Si0hGSK8PMkA		
+%R	1017	1	1	170	1	N	Y	WS_Open		WP_12	Intake Tunnel TBM Drive		1015	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	lCBPtQp+5ZDbeLqKod+5PA		
+%R	1018	1	1	180	1	N	Y	WS_Open		WP_13	Outfall Tunnel TBM Drive		1015	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	yAS9az+thJBHm2P3g8hZFA		
+%R	1019	1	1	190	1	N	Y	WS_Open		WP_14	Marine Outfall / Diffuser Installation		1015	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	mNixR6Q5J2eSM6vZM/Bidg		
+%R	1020	1	1	200	1	N	Y	WS_Open		WP_15	Intake Pumps and Screens (Band Screens)		1015	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	F8jNjPclUmp94BJvEBos3A		
+%R	1021	1	1	210	1	N	Y	WS_Open		WP_16	Pumphouse MEP and Controls		1015	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	lVrD5O408bIGIPUHPWx/Xw		
+%R	1022	1	1	220	1	N	Y	WS_Open		MS	Marine Works milestones		1015	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	BYxescli04QVvV3hOdr6Ow		
+%R	1023	1	1	230	1	N	Y	WS_Open		BSC	Building Services and Commissioning		1001	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	ynCWjkNSVWiL9stZYFYD6w		
+%R	1024	1	1	240	1	N	Y	WS_Open		WP_08	Piping and HVAC Systems		1023	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	GSHWCdaJX0e1aRmjxeWPeA		
+%R	1025	1	1	250	1	N	Y	WS_Open		WP_09	Electrical Systems Installation		1023	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	RX+zhtEoaDUXD22JIDItIw		
+%R	1026	1	1	260	1	N	Y	WS_Open		WP_10	Control Systems Installation		1023	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	x6mHw9zcoYloG9yKyl7tcw		
+%R	1027	1	1	270	1	N	Y	WS_Open		MS	Building Services and Commissioning milestones		1023	6	0.88	0	0			0			EC_Cmp_pct	EE_Rem_hr	lh/8eBT4lj+gXs8XaAeRwg		
+%T	ACTVTYPE
+%F	actv_code_type_id	actv_short_len	seq_num	actv_code_type	proj_id	wbs_id	actv_code_type_scope
+%R	1	8	10	PRJ	1		AS_Project
+%R	2	8	20	WP	1		AS_Project
+%R	3	8	30	SUBP	1		AS_Project
+%R	4	8	40	PP	1		AS_Project
+%T	ACTVCODE
+%F	actv_code_id	parent_actv_code_id	actv_code_type_id	actv_code_name	short_name	seq_num	color	total_assignments
+%R	1		1	Site Development and Enabling Works	SDE	10		0
+%R	2		1	Nuclear Island Construction	NIC	20		0
+%R	3		1	Turbine Island Construction	TIC	30		0
+%R	4		1	Marine Works and Water Intake Tunnels	MWT	40		0
+%R	5		1	Building Services and Commissioning	BSC	50		0
+%R	6		2	Safety Systems Integration	WP_01	10		0
+%R	7		2	Steam Generator Installation	WP_02	20		0
+%R	8		2	Reactor Vessel Installation	WP_03	30		0
+%R	9		2	Site Preparation and Earthworks	WP_04	40		0
+%R	10		2	Foundation Construction	WP_05	50		0
+%R	11		2	Turbine Island Construction	WP_06	60		0
+%R	12		2	Containment Building Construction	WP_07	70		0
+%R	13		2	Piping and HVAC Systems	WP_08	80		0
+%R	14		2	Electrical Systems Installation	WP_09	90		0
+%R	15		2	Control Systems Installation	WP_10	100		0
+%R	16		2	Marine Pumphouse and Intake Structure	WP_11	110		0
+%R	17		2	Intake Tunnel TBM Drive	WP_12	120		0
+%R	18		2	Outfall Tunnel TBM Drive	WP_13	130		0
+%R	19		2	Marine Outfall / Diffuser Installation	WP_14	140		0
+%R	20		2	Intake Pumps and Screens (Band Screens)	WP_15	150		0
+%R	21		2	Pumphouse MEP and Controls	WP_16	160		0
+%R	22		2	Project milestones and hold points	MS	170		0
+%R	23		3	Civils	CIV	10		0
+%R	24		3	Mechanical, Electrical and HVAC	MEH	20		0
+%R	25		3	Plant and Systems	PNS	30		0
+%R	26		4	2025-26	PP1	10		0
+%R	27		4	2027-28	PP2	20		0
+%R	28		4	2029-30	PP3	30		0
+%R	29		4	2031-32	PP4	40		0
+%T	TASK
+%F	task_id	proj_id	wbs_id	clndr_id	phys_complete_pct	rev_fdbk_flag	est_wt	lock_plan_flag	auto_compute_act_flag	complete_pct_type	task_type	duration_type	status_code	task_code	task_name	rsrc_id	total_float_hr_cnt	free_float_hr_cnt	remain_drtn_hr_cnt	act_work_qty	remain_work_qty	target_work_qty	target_drtn_hr_cnt	target_equip_qty	act_equip_qty	remain_equip_qty	cstr_date	act_start_date	act_end_date	late_start_date	late_end_date	expect_end_date	early_start_date	early_end_date	restart_date	reend_date	target_start_date	target_end_date	rem_late_start_date	rem_late_end_date	cstr_type	priority_type	suspend_date	resume_date	float_path	float_path_order	guid	tmpl_guid	cstr_date2	cstr_type2	driving_path_flag	act_this_per_work_qty	act_this_per_equip_qty	external_early_start_date	external_late_end_date	cbs_id	pre_pess_start_date	pre_pess_finish_date	post_pess_start_date	post_pess_finish_date	create_date	update_date	create_user	update_user	location_id	control_updates_flag	crt_path_num
+%R	2001	1	1005	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	SDE-MS-0001	Project Sanction (programme start)		1424	0	0	0	0	0	0	0	0	0	2025-01-06 08:00			2025-09-18 08:00	2025-09-18 08:00		2025-01-06 08:00	2025-01-06 08:00	2025-01-06 08:00	2025-01-06 08:00	2025-01-06 08:00	2025-01-06 08:00	2025-09-18 08:00	2025-09-18 08:00	CS_MSOA	PT_Normal					GR4Ha22j7r8um/nzfIDsYw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2002	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	SDE-04-1000	WP_04 contract award		1424	0	0	0	0	0	0	0	0	0	2025-01-01 08:00			2025-09-18 08:00	2025-09-18 08:00		2025-01-06 08:00	2025-01-06 08:00	2025-01-06 08:00	2025-01-06 08:00	2025-01-06 08:00	2025-01-06 08:00	2025-09-18 08:00	2025-09-18 08:00	CS_MSOA	PT_Normal					GMbKH//AnrOdpYsEDCA/ow				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2003	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1010	Mobilise and establish site compound		1424	0	328	0	0	0	328	0	0	0				2025-09-18 08:00	2025-11-13 16:00		2025-01-06 08:00	2025-03-03 16:00	2025-01-06 08:00	2025-03-03 16:00	2025-01-06 08:00	2025-03-03 16:00	2025-09-18 08:00	2025-11-13 16:00		PT_Normal					YYnR2ePMMtA1mYTBUXZtcQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2004	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1020	Site clearance and demolition		1592	0	328	0	0	0	328	0	0	0				2025-12-15 08:00	2026-02-18 16:00		2025-03-04 08:00	2025-05-01 16:00	2025-03-04 08:00	2025-05-01 16:00	2025-03-04 08:00	2025-05-01 16:00	2025-12-15 08:00	2026-02-18 16:00		PT_Normal					d+n2GXR5c+meLcjOcUaSXA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2005	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1030	Archaeology and ecology mitigation		1424	0	496	0	0	0	496	0	0	0				2025-11-14 08:00	2026-02-18 16:00		2025-03-04 08:00	2025-06-03 16:00	2025-03-04 08:00	2025-06-03 16:00	2025-03-04 08:00	2025-06-03 16:00	2025-11-14 08:00	2026-02-18 16:00		PT_Normal					ZQ3sUyNEtJM6O/9oEJtbaA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2006	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1040	Groundwater control and dewatering, nuclear island		1760	336	328	0	0	0	328	0	0	0				2026-03-20 08:00	2026-05-20 16:00		2025-05-02 08:00	2025-07-01 16:00	2025-05-02 08:00	2025-07-01 16:00	2025-05-02 08:00	2025-07-01 16:00	2026-03-20 08:00	2026-05-20 16:00		PT_Normal					9wwt9mNNswmQAhjxI9/8yQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2007	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1050	Bulk earthworks and platform formation		1424	0	496	0	0	0	496	0	0	0				2026-02-19 08:00	2026-05-20 16:00		2025-06-04 08:00	2025-08-29 16:00	2025-06-04 08:00	2025-08-29 16:00	2025-06-04 08:00	2025-08-29 16:00	2026-02-19 08:00	2026-05-20 16:00		PT_Normal					AupnJP4au4XaG+SKOJtr4Q				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2008	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1060	Temporary utilities and site drainage		17880	0	664	0	0	0	664	0	0	0				2034-04-24 08:00	2034-08-18 16:00		2025-05-02 08:00	2025-08-29 16:00	2025-05-02 08:00	2025-08-29 16:00	2025-05-02 08:00	2025-08-29 16:00	2034-04-24 08:00	2034-08-18 16:00		PT_Normal					yexSKZurazxr4gFxASIrPw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2009	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1070	Nuclear island deep excavation		1424	0	496	0	0	0	496	0	0	0				2026-05-21 08:00	2026-08-17 16:00		2025-09-01 08:00	2025-11-25 16:00	2025-09-01 08:00	2025-11-25 16:00	2025-09-01 08:00	2025-11-25 16:00	2026-05-21 08:00	2026-08-17 16:00		PT_Normal					j8zY6L0jxUCQ26SEBh2CrQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2010	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1080	Marine work area preparation		5808	0	664	0	0	0	664	0	0	0				2028-08-01 08:00	2028-11-24 16:00		2025-09-01 08:00	2026-01-02 16:00	2025-09-01 08:00	2026-01-02 16:00	2025-09-01 08:00	2026-01-02 16:00	2028-08-01 08:00	2028-11-24 16:00		PT_Normal					AzX6FhJxW/qmYMp6aJOvgQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2011	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-04-1085	Marine work area ready		5808	496	0	0	0	0	0	0	0	0				2028-11-24 16:00	2028-11-24 16:00		2026-01-02 16:00	2026-01-02 16:00	2026-01-02 16:00	2026-01-02 16:00	2026-01-02 16:00	2026-01-02 16:00	2028-11-24 16:00	2028-11-24 16:00		PT_Normal					ze84yc+1HGN88L16vo8ofA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2012	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1090	Haul roads and laydown areas		17880	664	496	0	0	0	496	0	0	0				2034-08-21 08:00	2034-11-15 16:00		2025-09-01 08:00	2025-11-25 16:00	2025-09-01 08:00	2025-11-25 16:00	2025-09-01 08:00	2025-11-25 16:00	2034-08-21 08:00	2034-11-15 16:00		PT_Normal					AWjMyRDnRNx/ZMVgy2ZSLA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2013	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1100	Turbine island and ancillary area excavation		4440	0	496	0	0	0	496	0	0	0				2028-02-24 08:00	2028-05-24 16:00		2025-11-26 08:00	2026-03-02 16:00	2025-11-26 08:00	2026-03-02 16:00	2025-11-26 08:00	2026-03-02 16:00	2028-02-24 08:00	2028-05-24 16:00		PT_Normal					61GED69u7wzQKVipFoClag				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2014	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-04-1110	Spoil management and landscaping		17216	0	168	0	0	0	168	0	0	0				2034-10-18 08:00	2034-11-15 16:00		2026-03-03 08:00	2026-03-31 16:00	2026-03-03 08:00	2026-03-31 16:00	2026-03-03 08:00	2026-03-31 16:00	2034-10-18 08:00	2034-11-15 16:00		PT_Normal					srFmKjZ8PwNt6hOMvs9fZw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2015	1	1003	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-04-1999	WP_04 complete		17216	3192	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2026-03-31 16:00	2026-03-31 16:00	2026-03-31 16:00	2026-03-31 16:00	2026-03-31 16:00	2026-03-31 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					zCCu9Q8UZ66c5F4/04pN0Q				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2016	1	1005	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-MS-9010	Nuclear island excavation handed over		1424	328	0	0	0	0	0	0	0	0				2026-08-17 16:00	2026-08-17 16:00		2025-11-25 16:00	2025-11-25 16:00	2025-11-25 16:00	2025-11-25 16:00	2025-11-25 16:00	2025-11-25 16:00	2026-08-17 16:00	2026-08-17 16:00		PT_Normal					n8Q7JdQb6K4Mrx8dDZzr7Q				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2017	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	SDE-05-1000	WP_05 contract award		1096	0	0	0	0	0	0	0	0	0	2026-01-01 08:00			2026-07-20 08:00	2026-07-20 08:00		2026-01-02 08:00	2026-01-02 08:00	2026-01-02 08:00	2026-01-02 08:00	2026-01-02 08:00	2026-01-02 08:00	2026-07-20 08:00	2026-07-20 08:00	CS_MSOA	PT_Normal					f7Juf+ogD3Crg8rXXRN00A				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2018	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1010	Mobilise foundations contractor		1096	0	168	0	0	0	168	0	0	0				2026-07-20 08:00	2026-08-17 16:00		2026-01-02 08:00	2026-01-30 16:00	2026-01-02 08:00	2026-01-30 16:00	2026-01-02 08:00	2026-01-30 16:00	2026-07-20 08:00	2026-08-17 16:00		PT_Normal					5i9QSNH3PDIvGA60ogbYQA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2019	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1020	Ground treatment under nuclear island		1096	0	328	0	0	0	328	0	0	0				2026-08-18 08:00	2026-10-14 16:00		2026-02-02 08:00	2026-03-30 16:00	2026-02-02 08:00	2026-03-30 16:00	2026-02-02 08:00	2026-03-30 16:00	2026-08-18 08:00	2026-10-14 16:00		PT_Normal					eHWQg1eztdYpFnzZrIl4IA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2020	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1030	Blinding, waterproofing and earthing grid, reactor building		1096	0	168	0	0	0	168	0	0	0				2026-10-15 08:00	2026-11-12 16:00		2026-03-31 08:00	2026-04-30 16:00	2026-03-31 08:00	2026-04-30 16:00	2026-03-31 08:00	2026-04-30 16:00	2026-10-15 08:00	2026-11-12 16:00		PT_Normal					ehhxJYvQrs3gKi8sabgzEA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2021	1	1005	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-MS-9020	Regulator review, consent to first nuclear concrete		1096	0	168	0	0	0	168	0	0	0				2026-11-13 08:00	2026-12-11 16:00		2026-05-01 08:00	2026-06-02 16:00	2026-05-01 08:00	2026-06-02 16:00	2026-05-01 08:00	2026-06-02 16:00	2026-11-13 08:00	2026-12-11 16:00		PT_Normal					DDvNK13QNskaXkknKmZAUQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2022	1	1005	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-MS-9030	Regulator consent to first nuclear concrete		1096	0	0	0	0	0	0	0	0	0				2026-12-11 16:00	2026-12-11 16:00		2026-06-02 16:00	2026-06-02 16:00	2026-06-02 16:00	2026-06-02 16:00	2026-06-02 16:00	2026-06-02 16:00	2026-12-11 16:00	2026-12-11 16:00		PT_Normal					9HRI7e2VWVSn7ePJxBF1mw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2023	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1040	Basemat rebar and embedments, first pour zone		1096	0	168	0	0	0	168	0	0	0				2026-11-13 08:00	2026-12-11 16:00		2026-05-01 08:00	2026-06-02 16:00	2026-05-01 08:00	2026-06-02 16:00	2026-05-01 08:00	2026-06-02 16:00	2026-11-13 08:00	2026-12-11 16:00		PT_Normal					ZX3J4WbtC2bPG4KveEN5Xw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2024	1	1004	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1050	First basemat pour		1544	0	64	0	0	0	64	0	0	0				2026-12-13 08:00	2026-12-20 16:00		2026-06-03 08:00	2026-06-10 16:00	2026-06-03 08:00	2026-06-10 16:00	2026-06-03 08:00	2026-06-10 16:00	2026-12-13 08:00	2026-12-20 16:00		PT_Normal					Ye5ZdzrMFfdtsSs4wstqRg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2025	1	1005	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-MS-9040	First nuclear concrete		24640	4088	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2026-06-10 16:00	2026-06-10 16:00	2026-06-10 16:00	2026-06-10 16:00	2026-06-10 16:00	2026-06-10 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					fyxPY8y3tjBx7+Hq/Zf4Bg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2026	1	1004	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1060	Remaining reactor building basemat pours, zones 2 to 6		4048	0	1216	0	0	0	1216	0	0	0				2027-10-30 08:00	2028-03-29 16:00		2026-06-11 08:00	2026-11-09 16:00	2026-06-11 08:00	2026-11-09 16:00	2026-06-11 08:00	2026-11-09 16:00	2027-10-30 08:00	2028-03-29 16:00		PT_Normal					2NRAozyq2LhhbdjZrGsN9g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2027	1	1004	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-05-1065	Reactor building raft complete		4048	120	0	0	0	0	0	0	0	0				2028-03-29 16:00	2028-03-29 16:00		2026-11-09 16:00	2026-11-09 16:00	2026-11-09 16:00	2026-11-09 16:00	2026-11-09 16:00	2026-11-09 16:00	2028-03-29 16:00	2028-03-29 16:00		PT_Normal					pwPK0AYfXdV88dSiON0ddQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2028	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1070	Safeguard, fuel and auxiliary building rafts		1088	0	992	0	0	0	992	0	0	0				2026-12-21 08:00	2027-06-25 16:00		2026-06-11 08:00	2026-12-02 16:00	2026-06-11 08:00	2026-12-02 16:00	2026-06-11 08:00	2026-12-02 16:00	2026-12-21 08:00	2027-06-25 16:00		PT_Normal					gN5ixkmb5WYiLXjjHjBswA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2029	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1080	Turbine island piling and excavation support		4440	0	664	0	0	0	664	0	0	0				2028-05-25 08:00	2028-09-20 16:00		2026-03-03 08:00	2026-07-01 16:00	2026-03-03 08:00	2026-07-01 16:00	2026-03-03 08:00	2026-07-01 16:00	2028-05-25 08:00	2028-09-20 16:00		PT_Normal					enHtY86i3EZYy5wjxDJ7iA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2030	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1090	Turbine island raft and condenser pit		4440	0	992	0	0	0	992	0	0	0				2028-09-21 08:00	2029-03-21 16:00		2026-07-02 08:00	2026-12-23 16:00	2026-07-02 08:00	2026-12-23 16:00	2026-07-02 08:00	2026-12-23 16:00	2028-09-21 08:00	2029-03-21 16:00		PT_Normal					XjkjprmDeLIz19yro81Exg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2031	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1100	Turbine generator pedestal foundation		4440	0	664	0	0	0	664	0	0	0				2029-03-22 08:00	2029-07-20 16:00		2027-01-04 08:00	2027-04-30 16:00	2027-01-04 08:00	2027-04-30 16:00	2027-01-04 08:00	2027-04-30 16:00	2029-03-22 08:00	2029-07-20 16:00		PT_Normal					GxT+Sky9QKkUW/1nv/5zSg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2032	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-05-1105	Turbine island foundations complete		4440	1488	0	0	0	0	0	0	0	0				2029-07-20 16:00	2029-07-20 16:00		2027-04-30 16:00	2027-04-30 16:00	2027-04-30 16:00	2027-04-30 16:00	2027-04-30 16:00	2027-04-30 16:00	2029-07-20 16:00	2029-07-20 16:00		PT_Normal					nVUaJ/l3uuKiXw8ngLX4Yw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2033	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1110	Diesel generator and ancillary building foundations		14024	0	832	0	0	0	832	0	0	0				2033-12-16 08:00	2034-05-23 16:00		2026-12-03 08:00	2027-05-11 16:00	2026-12-03 08:00	2027-05-11 16:00	2026-12-03 08:00	2027-05-11 16:00	2033-12-16 08:00	2034-05-23 16:00		PT_Normal					XICs7r1hjh0rWpv32C3Jvw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2034	1	1004	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	SDE-05-1120	Below-ground drainage and duct banks		14024	0	992	0	0	0	992	0	0	0				2034-05-24 08:00	2034-11-15 16:00		2027-05-12 08:00	2027-11-03 16:00	2027-05-12 08:00	2027-11-03 16:00	2027-05-12 08:00	2027-11-03 16:00	2034-05-24 08:00	2034-11-15 16:00		PT_Normal					TzqRS3PrA94La7Zm+9kpjQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2035	1	1004	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-05-1999	WP_05 complete		20552	0	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2027-11-03 16:00	2027-11-03 16:00	2027-11-03 16:00	2027-11-03 16:00	2027-11-03 16:00	2027-11-03 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					G5mR+yCYOBl5+jzpgvaeZA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2036	1	1005	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	SDE-MS-9990	Site Development complete		20552	20552	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2027-11-03 16:00	2027-11-03 16:00	2027-11-03 16:00	2027-11-03 16:00	2027-11-03 16:00	2027-11-03 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					bYHr/MIvUZWOfn10MyBN+g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2037	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	NIC-07-1000	WP_07 contract award		1800	0	0	0	0	0	0	0	0	0	2026-05-01 08:00			2027-03-30 08:00	2027-03-30 08:00		2026-05-01 08:00	2026-05-01 08:00	2026-05-01 08:00	2026-05-01 08:00	2026-05-01 08:00	2026-05-01 08:00	2027-03-30 08:00	2027-03-30 08:00	CS_MSOA	PT_Normal					Or+vi21DeIM2kBjzPQTfYA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2038	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1010	Liner design finalisation and procurement		1800	0	496	0	0	0	496	0	0	0				2027-03-30 08:00	2027-06-25 16:00		2026-05-01 08:00	2026-07-29 16:00	2026-05-01 08:00	2026-07-29 16:00	2026-05-01 08:00	2026-07-29 16:00	2027-03-30 08:00	2027-06-25 16:00		PT_Normal					NJGvPBRscyLWXDqNBdMW+Q				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2039	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1020	Off-site fabrication, liner bottom and first rings		2656	0	664	0	0	0	664	0	0	0				2027-11-25 08:00	2028-03-29 16:00		2026-07-30 08:00	2026-11-24 16:00	2026-07-30 08:00	2026-11-24 16:00	2026-07-30 08:00	2026-11-24 16:00	2027-11-25 08:00	2028-03-29 16:00		PT_Normal					oUyW4GnLK4CgNeh8ldQ4Qw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2040	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1030	Off-site fabrication, remaining rings and dome		2808	0	1656	0	0	0	1656	0	0	0				2028-04-28 08:00	2029-02-23 16:00		2026-11-25 08:00	2027-09-27 16:00	2026-11-25 08:00	2027-09-27 16:00	2026-11-25 08:00	2027-09-27 16:00	2028-04-28 08:00	2029-02-23 16:00		PT_Normal					i9SlpOL3nvZUDbJ/JpUqQQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2041	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1040	Erect liner bottom		2656	0	328	0	0	0	328	0	0	0				2028-03-30 08:00	2028-05-31 16:00		2026-11-25 08:00	2027-01-29 16:00	2026-11-25 08:00	2027-01-29 16:00	2026-11-25 08:00	2027-01-29 16:00	2028-03-30 08:00	2028-05-31 16:00		PT_Normal					37XSP4o93Y0Xl1iQh1FmmA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2042	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1050	Liner rings and inner wall, lower section		2656	0	1328	0	0	0	1328	0	0	0				2028-06-01 08:00	2029-01-29 16:00		2027-02-01 08:00	2027-09-27 16:00	2027-02-01 08:00	2027-09-27 16:00	2027-02-01 08:00	2027-09-27 16:00	2028-06-01 08:00	2029-01-29 16:00		PT_Normal					XbWdQo9zzL+Ok6TekB/ONg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2043	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1060	Inner wall, upper section		2808	0	1328	0	0	0	1328	0	0	0				2029-02-26 08:00	2029-10-22 16:00		2027-09-28 08:00	2028-05-31 16:00	2027-09-28 08:00	2028-05-31 16:00	2027-09-28 08:00	2028-05-31 16:00	2029-02-26 08:00	2029-10-22 16:00		PT_Normal					rVFfKH5zAqJB/gFix8n+Ww				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2044	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1070	Outer containment wall		2656	0	2320	0	0	0	2320	0	0	0				2029-01-30 08:00	2030-03-27 16:00		2027-09-28 08:00	2028-11-22 16:00	2027-09-28 08:00	2028-11-22 16:00	2027-09-28 08:00	2028-11-22 16:00	2029-01-30 08:00	2030-03-27 16:00		PT_Normal					nipwWNNoZ90C6ZGTwH2p3A				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2045	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1080	Internal structures: RPV and SG compartments, refuelling pool		3800	1128	1984	0	0	0	1984	0	0	0				2029-08-23 08:00	2030-08-21 16:00		2027-09-28 08:00	2028-09-25 16:00	2027-09-28 08:00	2028-09-25 16:00	2027-09-28 08:00	2028-09-25 16:00	2029-08-23 08:00	2030-08-21 16:00		PT_Normal					XCwXdqX8jXgdQFnVofVPOA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2046	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1090	Dome assembly at ground level		3144	336	992	0	0	0	992	0	0	0				2029-04-27 08:00	2029-10-22 16:00		2027-09-28 08:00	2028-03-28 16:00	2027-09-28 08:00	2028-03-28 16:00	2027-09-28 08:00	2028-03-28 16:00	2029-04-27 08:00	2029-10-22 16:00		PT_Normal					CUsEFYmi5Rt3Ee4Laoza6g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2047	1	1007	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1100	Dome lift and welding		4072	16	240	0	0	0	240	0	0	0				2029-10-23 08:00	2029-11-21 16:00		2028-06-01 08:00	2028-06-30 16:00	2028-06-01 08:00	2028-06-30 16:00	2028-06-01 08:00	2028-06-30 16:00	2029-10-23 08:00	2029-11-21 16:00		PT_Normal					IFkHEqbSBZKIQqLf8Djuew				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2048	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1110	Dome concrete		2976	320	496	0	0	0	496	0	0	0				2029-12-21 08:00	2030-03-27 16:00		2028-07-03 08:00	2028-09-27 16:00	2028-07-03 08:00	2028-09-27 16:00	2028-07-03 08:00	2028-09-27 16:00	2029-12-21 08:00	2030-03-27 16:00		PT_Normal					nfumwnZfH+x7CcTwi9EEiA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2049	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1120	Polar crane installation and load test		2808	152	664	0	0	0	664	0	0	0				2029-11-22 08:00	2030-03-27 16:00		2028-07-03 08:00	2028-10-26 16:00	2028-07-03 08:00	2028-10-26 16:00	2028-07-03 08:00	2028-10-26 16:00	2029-11-22 08:00	2030-03-27 16:00		PT_Normal					STbmVIuEDkKtMI1/qEyT+g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2050	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1130	Equipment hatch and personnel airlocks		3464	792	496	0	0	0	496	0	0	0				2030-02-25 08:00	2030-05-24 16:00		2028-06-01 08:00	2028-08-25 16:00	2028-06-01 08:00	2028-08-25 16:00	2028-06-01 08:00	2028-08-25 16:00	2030-02-25 08:00	2030-05-24 16:00		PT_Normal					CoWGvj15ORNf+jdRB0+k4g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2051	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1140	Safeguard, fuel and auxiliary building superstructures		1088	0	3976	0	0	0	3976	0	0	0				2027-06-28 08:00	2029-06-22 16:00		2026-12-03 08:00	2028-11-30 16:00	2026-12-03 08:00	2028-11-30 16:00	2026-12-03 08:00	2028-11-30 16:00	2027-06-28 08:00	2029-06-22 16:00		PT_Normal					eM4GLaDYeYeDwga9ak2CLg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2052	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-07-1145	NI areas ready for fit-out		1088	800	0	0	0	0	0	0	0	0				2029-06-22 16:00	2029-06-22 16:00		2028-11-30 16:00	2028-11-30 16:00	2028-11-30 16:00	2028-11-30 16:00	2028-11-30 16:00	2028-11-30 16:00	2029-06-22 16:00	2029-06-22 16:00		PT_Normal					FPij37fs6iZJb+K8XJjJXA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2053	1	1007	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1150	Containment structural integrity test		3920	0	488	0	0	0	488	0	0	0				2030-03-28 08:00	2030-05-27 16:00		2028-11-23 08:00	2029-01-22 16:00	2028-11-23 08:00	2029-01-22 16:00	2028-11-23 08:00	2029-01-22 16:00	2030-03-28 08:00	2030-05-27 16:00		PT_Normal					laLDOZgBDkccGLATkEy29g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2054	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1160	Heavy-lift preparation: runway, temporary works, hatch access		2672	0	496	0	0	0	496	0	0	0				2030-05-28 08:00	2030-08-21 16:00		2029-01-23 08:00	2029-04-20 16:00	2029-01-23 08:00	2029-04-20 16:00	2029-01-23 08:00	2029-04-20 16:00	2030-05-28 08:00	2030-08-21 16:00		PT_Normal					eXQBILbWI1zxW1HUzCIskw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2055	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-07-1170	Heavy-lift readiness review		2672	0	168	0	0	0	168	0	0	0				2030-08-22 08:00	2030-09-20 16:00		2029-04-23 08:00	2029-05-22 16:00	2029-04-23 08:00	2029-05-22 16:00	2029-04-23 08:00	2029-05-22 16:00	2030-08-22 08:00	2030-09-20 16:00		PT_Normal					edw1/VWOXe3+oh0ISgOrqg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2056	1	1007	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-07-1999	WP_07 complete		10960	10960	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2029-05-22 16:00	2029-05-22 16:00	2029-05-22 16:00	2029-05-22 16:00	2029-05-22 16:00	2029-05-22 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					9lRncS4888ezLnBs2/Z9Ww				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2057	1	1011	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-MS-9010	Containment ready for heavy lifts		2672	2368	0	0	0	0	0	0	0	0				2030-09-20 16:00	2030-09-20 16:00		2029-05-22 16:00	2029-05-22 16:00	2029-05-22 16:00	2029-05-22 16:00	2029-05-22 16:00	2029-05-22 16:00	2030-09-20 16:00	2030-09-20 16:00		PT_Normal					YRJPzOvcs7CPxRkoPFhy8A				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2058	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	NIC-02-1000	WP_02 contract award		288	0	0	0	0	0	0	0	0	0	2029-09-01 08:00			2029-10-23 08:00	2029-10-23 08:00		2029-09-03 08:00	2029-09-03 08:00	2029-09-03 08:00	2029-09-03 08:00	2029-09-03 08:00	2029-09-03 08:00	2029-10-23 08:00	2029-10-23 08:00	CS_MSOA	PT_Normal					NfTqGdsT16cl75Gi5it4Yw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2059	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1010	SG final assembly, four units		288	0	832	0	0	0	832	0	0	0				2029-10-23 08:00	2030-03-26 16:00		2029-09-03 08:00	2030-02-04 16:00	2029-09-03 08:00	2030-02-04 16:00	2029-09-03 08:00	2030-02-04 16:00	2029-10-23 08:00	2030-03-26 16:00		PT_Normal					qlBAa4HReWI1PgI2jxBaQg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2060	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1020	SG hydrotest and factory acceptance		288	0	328	0	0	0	328	0	0	0				2030-03-27 08:00	2030-05-28 16:00		2030-02-05 08:00	2030-04-02 16:00	2030-02-05 08:00	2030-04-02 16:00	2030-02-05 08:00	2030-04-02 16:00	2030-03-27 08:00	2030-05-28 16:00		PT_Normal					K16vQXziJsXQZzPVKH/PtQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2061	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1030	SG shipping		288	0	496	0	0	0	496	0	0	0				2030-05-29 08:00	2030-08-22 16:00		2030-04-03 08:00	2030-07-03 16:00	2030-04-03 08:00	2030-07-03 16:00	2030-04-03 08:00	2030-07-03 16:00	2030-05-29 08:00	2030-08-22 16:00		PT_Normal					V47ncPrjPdowwe8nWWJoyA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2062	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-02-1035	SGs delivered to site		8736	2128	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2030-07-03 16:00	2030-07-03 16:00	2030-07-03 16:00	2030-07-03 16:00	2030-07-03 16:00	2030-07-03 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					SMjq8W9zPBijTZKB+garAQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2063	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1040	Receipt, storage and preservation		288	0	328	0	0	0	328	0	0	0				2030-08-23 08:00	2030-10-21 16:00		2030-07-04 08:00	2030-08-30 16:00	2030-07-04 08:00	2030-08-30 16:00	2030-07-04 08:00	2030-08-30 16:00	2030-08-23 08:00	2030-10-21 16:00		PT_Normal					HrOIWK+RGt9VFyreCvSFIQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2064	1	1009	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1050	Lift and set SG 1 and 2		416	0	488	0	0	0	488	0	0	0				2030-10-22 08:00	2030-12-21 16:00		2030-08-31 08:00	2030-10-30 16:00	2030-08-31 08:00	2030-10-30 16:00	2030-08-31 08:00	2030-10-30 16:00	2030-10-22 08:00	2030-12-21 16:00		PT_Normal					2AiCuYDPhHGuD56OKO8Fog				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2065	1	1009	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1060	Lift and set SG 3 and 4		416	16	488	0	0	0	488	0	0	0				2030-12-22 08:00	2031-02-20 16:00		2030-10-31 08:00	2030-12-30 16:00	2030-10-31 08:00	2030-12-30 16:00	2030-10-31 08:00	2030-12-30 16:00	2030-12-22 08:00	2031-02-20 16:00		PT_Normal					ncO6nCgCIoj0lrOuqAEZPg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2066	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1070	SG supports, snubbers and alignment		288	0	328	0	0	0	328	0	0	0				2031-02-21 08:00	2031-04-22 16:00		2031-01-02 08:00	2031-02-27 16:00	2031-01-02 08:00	2031-02-27 16:00	2031-01-02 08:00	2031-02-27 16:00	2031-02-21 08:00	2031-04-22 16:00		PT_Normal					P7/ROIytaUlGy9SUkNNsmA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2067	1	1011	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-MS-9030	Steam generators set		288	0	0	0	0	0	0	0	0	0				2031-04-22 16:00	2031-04-22 16:00		2031-02-27 16:00	2031-02-27 16:00	2031-02-27 16:00	2031-02-27 16:00	2031-02-27 16:00	2031-02-27 16:00	2031-04-22 16:00	2031-04-22 16:00		PT_Normal					7J5bmafaw+p7N4pW08FcgA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2068	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1080	Main steam connections		6608	0	496	0	0	0	496	0	0	0				2034-06-23 08:00	2034-09-19 16:00		2031-02-28 08:00	2031-05-30 16:00	2031-02-28 08:00	2031-05-30 16:00	2031-02-28 08:00	2031-05-30 16:00	2034-06-23 08:00	2034-09-19 16:00		PT_Normal					p2k3kABYVeSTWRS2K+Ureg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2069	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1090	Feedwater connections		6608	0	496	0	0	0	496	0	0	0				2034-06-23 08:00	2034-09-19 16:00		2031-02-28 08:00	2031-05-30 16:00	2031-02-28 08:00	2031-05-30 16:00	2031-02-28 08:00	2031-05-30 16:00	2034-06-23 08:00	2034-09-19 16:00		PT_Normal					WYdRgqGS225U1ZWuSXXbUw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2070	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-02-1100	Secondary-side NDE and handover		6608	0	328	0	0	0	328	0	0	0				2034-09-20 08:00	2034-11-15 16:00		2031-06-02 08:00	2031-07-28 16:00	2031-06-02 08:00	2031-07-28 16:00	2031-06-02 08:00	2031-07-28 16:00	2034-09-20 08:00	2034-11-15 16:00		PT_Normal					Njdor0yPrlAkRBYMiAk1lQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2071	1	1009	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-02-1999	WP_02 complete		6608	6608	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2031-07-28 16:00	2031-07-28 16:00	2031-07-28 16:00	2031-07-28 16:00	2031-07-28 16:00	2031-07-28 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					TEE1qUiHabxktoNojFYx2Q				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2072	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	NIC-03-1000	WP_03 contract award		304	0	0	0	0	0	0	0	0	0	2030-01-01 08:00			2030-02-25 08:00	2030-02-25 08:00		2030-01-02 08:00	2030-01-02 08:00	2030-01-02 08:00	2030-01-02 08:00	2030-01-02 08:00	2030-01-02 08:00	2030-02-25 08:00	2030-02-25 08:00	CS_MSOA	PT_Normal					r49iLQixpGq1ND0nbxxiuQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2073	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1010	RPV final machining and inspection		304	0	496	0	0	0	496	0	0	0				2030-02-25 08:00	2030-05-24 16:00		2030-01-02 08:00	2030-03-28 16:00	2030-01-02 08:00	2030-03-28 16:00	2030-01-02 08:00	2030-03-28 16:00	2030-02-25 08:00	2030-05-24 16:00		PT_Normal					ChZ8mEoUe770CZiJhIslEQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2074	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1020	RPV factory acceptance test		304	0	168	0	0	0	168	0	0	0				2030-05-28 08:00	2030-06-25 16:00		2030-03-29 08:00	2030-04-30 16:00	2030-03-29 08:00	2030-04-30 16:00	2030-03-29 08:00	2030-04-30 16:00	2030-05-28 08:00	2030-06-25 16:00		PT_Normal					MIXQYWjH6rZU/gwGdZmjbA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2075	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1030	RPV shipping		304	0	328	0	0	0	328	0	0	0				2030-06-26 08:00	2030-08-21 16:00		2030-05-01 08:00	2030-06-28 16:00	2030-05-01 08:00	2030-06-28 16:00	2030-05-01 08:00	2030-06-28 16:00	2030-06-26 08:00	2030-08-21 16:00		PT_Normal					mtY5Kdfwioe9Xko+Be9z3g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2076	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-03-1035	RPV delivered to site		8760	2816	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2030-06-28 16:00	2030-06-28 16:00	2030-06-28 16:00	2030-06-28 16:00	2030-06-28 16:00	2030-06-28 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					g6CWLb5eNDQvp+x0chm2tA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2077	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1040	Receipt inspection and rigging preparation		304	0	168	0	0	0	168	0	0	0				2030-08-22 08:00	2030-09-20 16:00		2030-07-01 08:00	2030-07-29 16:00	2030-07-01 08:00	2030-07-29 16:00	2030-07-01 08:00	2030-07-29 16:00	2030-08-22 08:00	2030-09-20 16:00		PT_Normal					zb4C2FMGyInt0vmlrBF2AA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2078	1	1008	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1050	Lift and set RPV		432	0	240	0	0	0	240	0	0	0				2030-09-22 08:00	2030-10-21 16:00		2030-07-30 08:00	2030-08-28 16:00	2030-07-30 08:00	2030-08-28 16:00	2030-07-30 08:00	2030-08-28 16:00	2030-09-22 08:00	2030-10-21 16:00		PT_Normal					eoE3X9poIFLnFGUflBg+GA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2079	1	1011	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-MS-9020	Reactor pressure vessel set		432	16	0	0	0	0	0	0	0	0				2030-10-21 16:00	2030-10-21 16:00		2030-08-28 16:00	2030-08-28 16:00	2030-08-28 16:00	2030-08-28 16:00	2030-08-28 16:00	2030-08-28 16:00	2030-10-21 16:00	2030-10-21 16:00		PT_Normal					yhXHRDyZ/izW9hB6CCtzmQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2080	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1060	RPV alignment, supports and anchoring		1112	0	168	0	0	0	168	0	0	0				2031-03-21 08:00	2031-04-22 16:00		2030-08-29 08:00	2030-09-26 16:00	2030-08-29 08:00	2030-09-26 16:00	2030-08-29 08:00	2030-09-26 16:00	2031-03-21 08:00	2031-04-22 16:00		PT_Normal					HqTf7ed7VwDONGKo9WC33g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2081	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1070	Reactor internals trial fit		1112	0	496	0	0	0	496	0	0	0				2031-04-23 08:00	2031-07-21 16:00		2030-09-27 08:00	2030-12-23 16:00	2030-09-27 08:00	2030-12-23 16:00	2030-09-27 08:00	2030-12-23 16:00	2031-04-23 08:00	2031-07-21 16:00		PT_Normal					NF24xClwxPR4oRW5glsmLA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2082	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1080	Control rod drive housing installation		1112	824	496	0	0	0	496	0	0	0				2031-07-22 08:00	2031-10-16 16:00		2031-01-02 08:00	2031-03-28 16:00	2031-01-02 08:00	2031-03-28 16:00	2031-01-02 08:00	2031-03-28 16:00	2031-07-22 08:00	2031-10-16 16:00		PT_Normal					UIe4AvnvOwVM+giwpfHimw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2083	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1090	Pressuriser setting and surge line welding		1608	1320	496	0	0	0	496	0	0	0				2031-07-22 08:00	2031-10-16 16:00		2030-09-27 08:00	2030-12-23 16:00	2030-09-27 08:00	2030-12-23 16:00	2030-09-27 08:00	2030-12-23 16:00	2031-07-22 08:00	2031-10-16 16:00		PT_Normal					xtuGihPdfsNDYOYOCzQOTA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2084	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1100	Primary loop welding, hot legs		288	0	496	0	0	0	496	0	0	0				2031-04-23 08:00	2031-07-21 16:00		2031-02-28 08:00	2031-05-30 16:00	2031-02-28 08:00	2031-05-30 16:00	2031-02-28 08:00	2031-05-30 16:00	2031-04-23 08:00	2031-07-21 16:00		PT_Normal					Qgvo9T7n4R1Tgk1UAtLAOw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2085	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1110	Primary loop welding, cold and crossover legs		288	0	496	0	0	0	496	0	0	0				2031-07-22 08:00	2031-10-16 16:00		2031-06-02 08:00	2031-08-27 16:00	2031-06-02 08:00	2031-08-27 16:00	2031-06-02 08:00	2031-08-27 16:00	2031-07-22 08:00	2031-10-16 16:00		PT_Normal					Z1acoihQ9GTj+mYzYn4SMQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2086	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-03-1120	Weld NDE, inspection and primary circuit closure		288	0	496	0	0	0	496	0	0	0				2031-10-17 08:00	2032-01-21 16:00		2031-08-28 08:00	2031-11-21 16:00	2031-08-28 08:00	2031-11-21 16:00	2031-08-28 08:00	2031-11-21 16:00	2031-10-17 08:00	2032-01-21 16:00		PT_Normal					D5kGQGF5pDzqA0PDq+2KeA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2087	1	1008	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-03-1999	WP_03 complete		5944	5944	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2031-11-21 16:00	2031-11-21 16:00	2031-11-21 16:00	2031-11-21 16:00	2031-11-21 16:00	2031-11-21 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					UbAptnFMFYKHa2G4ySA4bA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2088	1	1011	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-MS-9040	Primary circuit complete		288	0	0	0	0	0	0	0	0	0				2032-01-21 16:00	2032-01-21 16:00		2031-11-21 16:00	2031-11-21 16:00	2031-11-21 16:00	2031-11-21 16:00	2031-11-21 16:00	2031-11-21 16:00	2032-01-21 16:00	2032-01-21 16:00		PT_Normal					mto5SUCuT0P2KlMhROXW6A				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2089	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	TIC-06-1000	WP_06 contract award		2952	0	0	0	0	0	0	0	0	0	2028-02-01 08:00			2029-07-23 08:00	2029-07-23 08:00		2028-02-01 08:00	2028-02-01 08:00	2028-02-01 08:00	2028-02-01 08:00	2028-02-01 08:00	2028-02-01 08:00	2029-07-23 08:00	2029-07-23 08:00	CS_MSOA	PT_Normal					eH8JBvaNk1+PCOzwmuUpVw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2090	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1010	Mobilise and procure turbine hall steelwork		2952	0	496	0	0	0	496	0	0	0				2029-07-23 08:00	2029-10-17 16:00		2028-02-01 08:00	2028-04-28 16:00	2028-02-01 08:00	2028-04-28 16:00	2028-02-01 08:00	2028-04-28 16:00	2029-07-23 08:00	2029-10-17 16:00		PT_Normal					S8SlWn0i46FlqoJ4ZNe35g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2091	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1020	Turbine hall steel frame		2952	0	992	0	0	0	992	0	0	0				2029-10-18 08:00	2030-04-18 16:00		2028-05-02 08:00	2028-10-24 16:00	2028-05-02 08:00	2028-10-24 16:00	2028-05-02 08:00	2028-10-24 16:00	2029-10-18 08:00	2030-04-18 16:00		PT_Normal					pCJ5ZrIMnmbNFp7xKQCufg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2092	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1030	Turbine generator pedestal		7960	1328	992	0	0	0	992	0	0	0				2032-04-28 08:00	2032-10-21 16:00		2028-05-02 08:00	2028-10-24 16:00	2028-05-02 08:00	2028-10-24 16:00	2028-05-02 08:00	2028-10-24 16:00	2032-04-28 08:00	2032-10-21 16:00		PT_Normal					SltH/3P2eFbk2BdHygR8ug				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2093	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1040	Building envelope, cladding and roof		2952	0	992	0	0	0	992	0	0	0				2030-04-23 08:00	2030-10-16 16:00		2028-10-25 08:00	2029-04-26 16:00	2028-10-25 08:00	2029-04-26 16:00	2028-10-25 08:00	2029-04-26 16:00	2030-04-23 08:00	2030-10-16 16:00		PT_Normal					b6J2q9dNnGTUtmh61dgAUQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2094	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	TIC-06-1045	Turbine hall weathertight		2952	24	0	0	0	0	0	0	0	0				2030-10-16 16:00	2030-10-16 16:00		2029-04-26 16:00	2029-04-26 16:00	2029-04-26 16:00	2029-04-26 16:00	2029-04-26 16:00	2029-04-26 16:00	2030-10-16 16:00	2030-10-16 16:00		PT_Normal					6UMVsKhTFYXzmxS/0VeOkQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2095	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1050	Turbine hall crane installation and test		7632	0	328	0	0	0	328	0	0	0				2032-08-25 08:00	2032-10-21 16:00		2028-10-25 08:00	2028-12-20 16:00	2028-10-25 08:00	2028-12-20 16:00	2028-10-25 08:00	2028-12-20 16:00	2032-08-25 08:00	2032-10-21 16:00		PT_Normal					upQp3jtL7OJ9x5dpVNVr2A				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2096	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1060	Turbine generator final manufacture and delivery		6632	0	2320	0	0	0	2320	0	0	0				2031-08-27 08:00	2032-10-21 16:00		2028-05-02 08:00	2029-06-27 16:00	2028-05-02 08:00	2029-06-27 16:00	2028-05-02 08:00	2029-06-27 16:00	2031-08-27 08:00	2032-10-21 16:00		PT_Normal					+h5I0OnBEfSgRRnrrYFktg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2097	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1070	Condenser module delivery and assembly		8128	1000	992	0	0	0	992	0	0	0				2033-01-27 08:00	2033-07-25 16:00		2028-12-21 08:00	2029-06-26 16:00	2028-12-21 08:00	2029-06-26 16:00	2028-12-21 08:00	2029-06-26 16:00	2033-01-27 08:00	2033-07-25 16:00		PT_Normal					qGl/Ty/dzUrqotep6+TLHA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2098	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1080	Erect turbine casings and rotors		6632	0	992	0	0	0	992	0	0	0				2032-10-22 08:00	2033-04-26 16:00		2029-06-28 08:00	2029-12-19 16:00	2029-06-28 08:00	2029-12-19 16:00	2029-06-28 08:00	2029-12-19 16:00	2032-10-22 08:00	2033-04-26 16:00		PT_Normal					6txoZCNq9dk764h4YOL/YA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2099	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1090	Erect generator stator and rotor		6632	0	664	0	0	0	664	0	0	0				2033-04-27 08:00	2033-08-23 16:00		2029-12-20 08:00	2030-04-26 16:00	2029-12-20 08:00	2030-04-26 16:00	2029-12-20 08:00	2030-04-26 16:00	2033-04-27 08:00	2033-08-23 16:00		PT_Normal					mWwlkB5PLZOqsFUzk0cCrQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2100	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1100	Condenser tie-in and turbine auxiliaries		7128	496	496	0	0	0	496	0	0	0				2033-07-26 08:00	2033-10-20 16:00		2029-12-20 08:00	2030-03-26 16:00	2029-12-20 08:00	2030-03-26 16:00	2029-12-20 08:00	2030-03-26 16:00	2033-07-26 08:00	2033-10-20 16:00		PT_Normal					yMtO7YGg07TLNRrwTek1+w				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2101	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1110	Turbine generator alignment and grouting		6632	0	328	0	0	0	328	0	0	0				2033-08-24 08:00	2033-10-20 16:00		2030-04-29 08:00	2030-06-26 16:00	2030-04-29 08:00	2030-06-26 16:00	2030-04-29 08:00	2030-06-26 16:00	2033-08-24 08:00	2033-10-20 16:00		PT_Normal					zlGH5nfD8m/tpycKAc/uLw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2102	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	TIC-06-1120	Lube oil flushing and mechanical completion		6632	0	328	0	0	0	328	0	0	0				2033-10-21 08:00	2033-12-16 16:00		2030-06-27 08:00	2030-08-22 16:00	2030-06-27 08:00	2030-08-22 16:00	2030-06-27 08:00	2030-08-22 16:00	2033-10-21 08:00	2033-12-16 16:00		PT_Normal					wGu1DYkrA6R+xjokHeM0Vg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2103	1	1013	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	TIC-06-1999	WP_06 complete		6632	0	0	0	0	0	0	0	0	0				2033-12-16 16:00	2033-12-16 16:00		2030-08-22 16:00	2030-08-22 16:00	2030-08-22 16:00	2030-08-22 16:00	2030-08-22 16:00	2030-08-22 16:00	2033-12-16 16:00	2033-12-16 16:00		PT_Normal					IQws2W7hW0/AoZFPuqssdQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2104	1	1014	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	TIC-MS-9990	Turbine Island complete		6632	6632	0	0	0	0	0	0	0	0				2033-12-16 16:00	2033-12-16 16:00		2030-08-22 16:00	2030-08-22 16:00	2030-08-22 16:00	2030-08-22 16:00	2030-08-22 16:00	2030-08-22 16:00	2033-12-16 16:00	2033-12-16 16:00		PT_Normal					SMqdHu3Y6WPcdRNl4+wXPA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2105	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	MWT-11-1000	WP_11 contract award		4480	0	0	0	0	0	0	0	0	0	2026-09-01 08:00			2028-11-27 08:00	2028-11-27 08:00		2026-09-01 08:00	2026-09-01 08:00	2026-09-01 08:00	2026-09-01 08:00	2026-09-01 08:00	2026-09-01 08:00	2028-11-27 08:00	2028-11-27 08:00	CS_MSOA	PT_Normal					B4V5AlYiIVEMSCs6UJvawQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2106	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1010	Mobilise and temporary works design		4480	0	328	0	0	0	328	0	0	0				2028-11-27 08:00	2029-01-30 16:00		2026-09-01 08:00	2026-10-27 16:00	2026-09-01 08:00	2026-10-27 16:00	2026-09-01 08:00	2026-10-27 16:00	2028-11-27 08:00	2029-01-30 16:00		PT_Normal					OnWXcg2INNvcdoLdtra3yA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2107	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1020	Cofferdam installation		4480	0	664	0	0	0	664	0	0	0				2029-01-31 08:00	2029-05-31 16:00		2026-10-28 08:00	2027-03-02 16:00	2026-10-28 08:00	2027-03-02 16:00	2026-10-28 08:00	2027-03-02 16:00	2029-01-31 08:00	2029-05-31 16:00		PT_Normal					1SXVqJO1D8ByW2VVuEdpiQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2108	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1030	Dewater and excavate within cofferdam		4480	0	328	0	0	0	328	0	0	0				2029-06-01 08:00	2029-07-27 16:00		2027-03-03 08:00	2027-04-30 16:00	2027-03-03 08:00	2027-04-30 16:00	2027-03-03 08:00	2027-04-30 16:00	2029-06-01 08:00	2029-07-27 16:00		PT_Normal					o8nVux4dY4eSjVSezsr1+g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2109	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1040	Sink intake launch shaft		4480	0	664	0	0	0	664	0	0	0				2029-07-30 08:00	2029-11-22 16:00		2027-05-04 08:00	2027-08-27 16:00	2027-05-04 08:00	2027-08-27 16:00	2027-05-04 08:00	2027-08-27 16:00	2029-07-30 08:00	2029-11-22 16:00		PT_Normal					oIEOWHh8qzjMV/dTWJ43Hw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2110	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-11-1045	Intake launch shaft complete		6928	1016	0	0	0	0	0	0	0	0				2031-02-20 16:00	2031-02-20 16:00		2027-08-27 16:00	2027-08-27 16:00	2027-08-27 16:00	2027-08-27 16:00	2027-08-27 16:00	2027-08-27 16:00	2031-02-20 16:00	2031-02-20 16:00		PT_Normal					dt5J4Pf+DIaKE+v0hDHUiA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2111	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1050	Sink outfall launch shaft		5768	0	664	0	0	0	664	0	0	0				2030-07-23 08:00	2030-11-15 16:00		2027-08-31 08:00	2027-12-23 16:00	2027-08-31 08:00	2027-12-23 16:00	2027-08-31 08:00	2027-12-23 16:00	2030-07-23 08:00	2030-11-15 16:00		PT_Normal					8Z7OIJIfpq61pttXJwVQKA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2112	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-11-1055	Outfall launch shaft complete		7448	808	0	0	0	0	0	0	0	0				2031-09-23 16:00	2031-09-23 16:00		2027-12-23 16:00	2027-12-23 16:00	2027-12-23 16:00	2027-12-23 16:00	2027-12-23 16:00	2027-12-23 16:00	2031-09-23 16:00	2031-09-23 16:00		PT_Normal					RhP7ho01i2tUJ4GHRcfKqA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2113	1	1016	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1060	Pumphouse base slab		6544	16	728	0	0	0	728	0	0	0				2029-11-23 08:00	2030-02-21 16:00		2027-08-28 08:00	2027-11-26 16:00	2027-08-28 08:00	2027-11-26 16:00	2027-08-28 08:00	2027-11-26 16:00	2029-11-23 08:00	2030-02-21 16:00		PT_Normal					90kl2w8wbMfcavxQX/wRCg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2114	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1070	Pumphouse walls and floors		4432	0	992	0	0	0	992	0	0	0				2030-02-22 08:00	2030-08-20 16:00		2027-11-29 08:00	2028-06-02 16:00	2027-11-29 08:00	2028-06-02 16:00	2027-11-29 08:00	2028-06-02 16:00	2030-02-22 08:00	2030-08-20 16:00		PT_Normal					o1tCXHwtjrINk/Z8ycrfWw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2115	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1080	Intake forebay and screen chambers		5088	656	832	0	0	0	832	0	0	0				2030-06-24 08:00	2030-11-15 16:00		2027-11-29 08:00	2028-05-04 16:00	2027-11-29 08:00	2028-05-04 16:00	2027-11-29 08:00	2028-05-04 16:00	2030-06-24 08:00	2030-11-15 16:00		PT_Normal					4h7ML3k13nPD0asobN75MQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2116	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1090	Pumphouse roof and superstructure		4432	0	496	0	0	0	496	0	0	0				2030-08-21 08:00	2030-11-15 16:00		2028-06-05 08:00	2028-08-30 16:00	2028-06-05 08:00	2028-08-30 16:00	2028-06-05 08:00	2028-08-30 16:00	2030-08-21 08:00	2030-11-15 16:00		PT_Normal					LZeixs5YQ0f8ubKCUl0CLQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2117	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-11-1100	Cofferdam removal and reinstatement		4432	0	168	0	0	0	168	0	0	0				2030-11-18 08:00	2030-12-16 16:00		2028-08-31 08:00	2028-09-28 16:00	2028-08-31 08:00	2028-09-28 16:00	2028-08-31 08:00	2028-09-28 16:00	2030-11-18 08:00	2030-12-16 16:00		PT_Normal					jddezD6jzgoSGjGaivWnbQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2118	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-11-1105	Pumphouse structure complete		4432	0	0	0	0	0	0	0	0	0				2030-12-16 16:00	2030-12-16 16:00		2028-09-28 16:00	2028-09-28 16:00	2028-09-28 16:00	2028-09-28 16:00	2028-09-28 16:00	2028-09-28 16:00	2030-12-16 16:00	2030-12-16 16:00		PT_Normal					dbHfR6YFp9BvCY52qECs8Q				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2119	1	1016	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-11-1999	WP_11 complete		12232	9440	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2028-09-28 16:00	2028-09-28 16:00	2028-09-28 16:00	2028-09-28 16:00	2028-09-28 16:00	2028-09-28 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					+GCFCoKDcZnKzz5IimGFnA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2120	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	MWT-12-1000	WP_12 contract award		5912	0	0	0	0	0	0	0	0	0	2026-12-01 08:00			2029-11-19 08:00	2029-11-19 08:00		2026-12-01 08:00	2026-12-01 08:00	2026-12-01 08:00	2026-12-01 08:00	2026-12-01 08:00	2026-12-01 08:00	2029-11-19 08:00	2029-11-19 08:00	CS_MSOA	PT_Normal					epVF54ns9Iru+iebaN79ow				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2121	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1010	TBM procurement and design		5912	0	496	0	0	0	496	0	0	0				2029-11-19 08:00	2030-02-21 16:00		2026-12-01 08:00	2027-03-05 16:00	2026-12-01 08:00	2027-03-05 16:00	2026-12-01 08:00	2027-03-05 16:00	2029-11-19 08:00	2030-02-21 16:00		PT_Normal					kxDRgP4bDhHlDJJmdIxFjw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2122	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1020	TBM manufacture		5912	0	1656	0	0	0	1656	0	0	0				2030-02-22 08:00	2030-12-16 16:00		2027-03-08 08:00	2028-01-06 16:00	2027-03-08 08:00	2028-01-06 16:00	2027-03-08 08:00	2028-01-06 16:00	2030-02-22 08:00	2030-12-16 16:00		PT_Normal					ZlrlUkUzEkOszpVwiuHOXA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2123	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1030	Segment production		7232	1320	992	0	0	0	992	0	0	0				2030-10-18 08:00	2031-04-22 16:00		2027-03-08 08:00	2027-09-02 16:00	2027-03-08 08:00	2027-09-02 16:00	2027-03-08 08:00	2027-09-02 16:00	2030-10-18 08:00	2031-04-22 16:00		PT_Normal					bqIhmB5NafBIWJoy65UMkw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2124	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1040	Offshore intake heads fabrication		9720	3824	992	0	0	0	992	0	0	0				2032-01-23 08:00	2032-07-20 16:00		2027-03-08 08:00	2027-09-02 16:00	2027-03-08 08:00	2027-09-02 16:00	2027-03-08 08:00	2027-09-02 16:00	2032-01-23 08:00	2032-07-20 16:00		PT_Normal					48AJjbCkH+ITYBOm7uM6cw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2125	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1050	TBM factory acceptance and delivery		5912	0	328	0	0	0	328	0	0	0				2030-12-17 08:00	2031-02-20 16:00		2028-01-07 08:00	2028-03-03 16:00	2028-01-07 08:00	2028-03-03 16:00	2028-01-07 08:00	2028-03-03 16:00	2030-12-17 08:00	2031-02-20 16:00		PT_Normal					q7ZicLRcQbsugopyYNTqvw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2126	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-12-1055	Intake TBM delivered		13384	3664	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2028-03-03 16:00	2028-03-03 16:00	2028-03-03 16:00	2028-03-03 16:00	2028-03-03 16:00	2028-03-03 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					hQqB/Elv2U+4gAAs/i2IaA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2127	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1060	TBM assembly and launch		5912	0	328	0	0	0	328	0	0	0				2031-02-21 08:00	2031-04-22 16:00		2028-03-06 08:00	2028-05-04 16:00	2028-03-06 08:00	2028-05-04 16:00	2028-03-06 08:00	2028-05-04 16:00	2031-02-21 08:00	2031-04-22 16:00		PT_Normal					fQ6ERXwWh5cvA6n/XQLVbg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2128	1	1017	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1070	Intake tunnel drive and lining, section 1		8664	0	1704	0	0	0	1704	0	0	0				2031-04-23 08:00	2031-11-21 16:00		2028-05-05 08:00	2028-12-03 16:00	2028-05-05 08:00	2028-12-03 16:00	2028-05-05 08:00	2028-12-03 16:00	2031-04-23 08:00	2031-11-21 16:00		PT_Normal					QNZul29Iu5dWSGdXJr6msg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2129	1	1017	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1080	Intake tunnel drive and lining, section 2		8664	0	1704	0	0	0	1704	0	0	0				2031-11-22 08:00	2032-06-21 16:00		2028-12-04 08:00	2029-07-04 16:00	2028-12-04 08:00	2029-07-04 16:00	2028-12-04 08:00	2029-07-04 16:00	2031-11-22 08:00	2032-06-21 16:00		PT_Normal					OMF2VjO9GhF5VMsU+v1MTQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2130	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1090	Breakthrough and TBM recovery		5896	0	168	0	0	0	168	0	0	0				2032-06-22 08:00	2032-07-20 16:00		2029-07-05 08:00	2029-08-02 16:00	2029-07-05 08:00	2029-08-02 16:00	2029-07-05 08:00	2029-08-02 16:00	2032-06-22 08:00	2032-07-20 16:00		PT_Normal					A62dT/c60s/K+f+lJkHWOA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2131	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-12-1095	Intake tunnel breakthrough		10552	832	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2029-08-02 16:00	2029-08-02 16:00	2029-08-02 16:00	2029-08-02 16:00	2029-08-02 16:00	2029-08-02 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					Wvv8Fl/5+rQTVLcxSGg6tw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2132	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1100	Offshore intake heads installation and connection		5896	0	664	0	0	0	664	0	0	0				2032-07-21 08:00	2032-11-15 16:00		2029-08-03 08:00	2029-11-28 16:00	2029-08-03 08:00	2029-11-28 16:00	2029-08-03 08:00	2029-11-28 16:00	2032-07-21 08:00	2032-11-15 16:00		PT_Normal					EkZxIT+qOjA6K688WCGESA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2133	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1110	Tunnel invert, fit-out and inspection		5896	0	664	0	0	0	664	0	0	0				2032-07-21 08:00	2032-11-15 16:00		2029-08-03 08:00	2029-11-28 16:00	2029-08-03 08:00	2029-11-28 16:00	2029-08-03 08:00	2029-11-28 16:00	2032-07-21 08:00	2032-11-15 16:00		PT_Normal					wdt/32IPSd7BcDzMIG4bxQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2134	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-12-1120	Tunnel handover		5896	0	168	0	0	0	168	0	0	0				2032-11-16 08:00	2032-12-14 16:00		2029-11-29 08:00	2030-01-07 16:00	2029-11-29 08:00	2030-01-07 16:00	2029-11-29 08:00	2030-01-07 16:00	2032-11-16 08:00	2032-12-14 16:00		PT_Normal					oqTIAj0FalEoS1Sm9a9QAw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2135	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-12-1125	Intake tunnel complete		5896	0	0	0	0	0	0	0	0	0				2032-12-14 16:00	2032-12-14 16:00		2030-01-07 16:00	2030-01-07 16:00	2030-01-07 16:00	2030-01-07 16:00	2030-01-07 16:00	2030-01-07 16:00	2032-12-14 16:00	2032-12-14 16:00		PT_Normal					fkU3jkk573aCU/cgsKsXWw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2136	1	1017	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-12-1999	WP_12 complete		9720	6928	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2030-01-07 16:00	2030-01-07 16:00	2030-01-07 16:00	2030-01-07 16:00	2030-01-07 16:00	2030-01-07 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					UA5ZKMi1lXUs45NCpU+PGg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2137	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	MWT-13-1000	WP_13 contract award		6640	0	0	0	0	0	0	0	0	0	2027-03-01 08:00			2030-06-28 08:00	2030-06-28 08:00		2027-03-01 08:00	2027-03-01 08:00	2027-03-01 08:00	2027-03-01 08:00	2027-03-01 08:00	2027-03-01 08:00	2030-06-28 08:00	2030-06-28 08:00	CS_MSOA	PT_Normal					NA+3ATJR3eUFUYA6qbzuWw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2138	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1010	TBM procurement and design		6640	0	496	0	0	0	496	0	0	0				2030-06-28 08:00	2030-09-24 16:00		2027-03-01 08:00	2027-05-28 16:00	2027-03-01 08:00	2027-05-28 16:00	2027-03-01 08:00	2027-05-28 16:00	2030-06-28 08:00	2030-09-24 16:00		PT_Normal					hpXDGGYMWkkRMVgR32C9Tg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2139	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1020	TBM manufacture		6640	0	1656	0	0	0	1656	0	0	0				2030-09-25 08:00	2031-07-25 16:00		2027-06-01 08:00	2028-03-27 16:00	2027-06-01 08:00	2028-03-27 16:00	2027-06-01 08:00	2028-03-27 16:00	2030-09-25 08:00	2031-07-25 16:00		PT_Normal					UuFd2x6eX4rsHadMMYVRFg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2140	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1030	Segment production		8152	1320	992	0	0	0	992	0	0	0				2031-07-02 08:00	2031-12-23 16:00		2027-06-01 08:00	2027-11-22 16:00	2027-06-01 08:00	2027-11-22 16:00	2027-06-01 08:00	2027-11-22 16:00	2031-07-02 08:00	2031-12-23 16:00		PT_Normal					COym3msUqc4OU+k2XaeFVw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2141	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1040	TBM factory acceptance and delivery		6640	0	328	0	0	0	328	0	0	0				2031-07-28 08:00	2031-09-23 16:00		2028-03-28 08:00	2028-05-26 16:00	2028-03-28 08:00	2028-05-26 16:00	2028-03-28 08:00	2028-05-26 16:00	2031-07-28 08:00	2031-09-23 16:00		PT_Normal					bbP7tGEKeRm5cw+tNqjK8w				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2142	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1050	TBM assembly and launch		6640	0	328	0	0	0	328	0	0	0				2031-09-24 08:00	2031-11-19 16:00		2028-05-30 08:00	2028-07-25 16:00	2028-05-30 08:00	2028-07-25 16:00	2028-05-30 08:00	2028-07-25 16:00	2031-09-24 08:00	2031-11-19 16:00		PT_Normal					coYb5az/4aqV1eefnQcPlw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2143	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-13-1055	Outfall TBM launched		6640	1688	0	0	0	0	0	0	0	0				2031-11-19 16:00	2031-11-19 16:00		2028-07-25 16:00	2028-07-25 16:00	2028-07-25 16:00	2028-07-25 16:00	2028-07-25 16:00	2028-07-25 16:00	2031-11-19 16:00	2031-11-19 16:00		PT_Normal					DTu9MRx1l2HnKmj10nSJUQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2144	1	1018	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1060	Outfall tunnel drive and lining, section 1		9992	0	1944	0	0	0	1944	0	0	0				2031-12-27 08:00	2032-08-25 16:00		2028-07-26 08:00	2029-03-25 16:00	2028-07-26 08:00	2029-03-25 16:00	2028-07-26 08:00	2029-03-25 16:00	2031-12-27 08:00	2032-08-25 16:00		PT_Normal					lvXnDWKaTV1Sk8RMdiW/pg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2145	1	1018	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1070	Outfall tunnel drive and lining, section 2		9992	16	1944	0	0	0	1944	0	0	0				2032-08-26 08:00	2033-04-25 16:00		2029-03-26 08:00	2029-11-23 16:00	2029-03-26 08:00	2029-11-23 16:00	2029-03-26 08:00	2029-11-23 16:00	2032-08-26 08:00	2033-04-25 16:00		PT_Normal					nbR6uDKu0dlMkqpbknLnWQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2146	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1080	Breakthrough at marine end and TBM recovery		6768	0	168	0	0	0	168	0	0	0				2033-04-26 08:00	2033-05-25 16:00		2029-11-26 08:00	2030-01-02 16:00	2029-11-26 08:00	2030-01-02 16:00	2029-11-26 08:00	2030-01-02 16:00	2033-04-26 08:00	2033-05-25 16:00		PT_Normal					y4Rv8Ll8moy8jxRSKEbcWA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2147	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-13-1085	Outfall tunnel breakthrough		6768	664	0	0	0	0	0	0	0	0				2033-05-25 16:00	2033-05-25 16:00		2030-01-02 16:00	2030-01-02 16:00	2030-01-02 16:00	2030-01-02 16:00	2030-01-02 16:00	2030-01-02 16:00	2033-05-25 16:00	2033-05-25 16:00		PT_Normal					Ox/NZE1kWqCM06fJLWeqDA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2148	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-13-1090	Tunnel invert, fit-out and inspection		9080	0	664	0	0	0	664	0	0	0				2034-07-21 08:00	2034-11-15 16:00		2030-01-03 08:00	2030-05-01 16:00	2030-01-03 08:00	2030-05-01 16:00	2030-01-03 08:00	2030-05-01 16:00	2034-07-21 08:00	2034-11-15 16:00		PT_Normal					oLIFk5hsLtyUwuL61Nx1UQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2149	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-13-1095	Outfall tunnel complete		9080	0	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					h26JSP6Zao9SPjgu1rWpcA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2150	1	1018	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-13-1999	WP_13 complete		9080	6288	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					RazyCu34tk7bIR1xQcUrDw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2151	1	1022	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-MS-9010	Intake and outfall tunnels complete		9080	6288	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2030-05-01 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					GLv7JlKn/YXVTgMNFVKegA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2152	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	MWT-14-1000	WP_14 contract award		4952	0	0	0	0	0	0	0	0	0	2029-06-01 08:00			2031-11-20 08:00	2031-11-20 08:00		2029-06-01 08:00	2029-06-01 08:00	2029-06-01 08:00	2029-06-01 08:00	2029-06-01 08:00	2029-06-01 08:00	2031-11-20 08:00	2031-11-20 08:00	CS_MSOA	PT_Normal					dExnaP5ako3GW8+gzIJx4g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2153	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-14-1010	Mobilisation and marine consents		4952	0	328	0	0	0	328	0	0	0				2031-11-20 08:00	2032-01-26 16:00		2029-06-01 08:00	2029-07-27 16:00	2029-06-01 08:00	2029-07-27 16:00	2029-06-01 08:00	2029-07-27 16:00	2031-11-20 08:00	2032-01-26 16:00		PT_Normal					k7EHbhfpw265CZOo7cje5w				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2154	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-14-1020	Outfall structure and diffuser fabrication		4952	0	1328	0	0	0	1328	0	0	0				2032-01-27 08:00	2032-09-21 16:00		2029-07-30 08:00	2030-03-28 16:00	2029-07-30 08:00	2030-03-28 16:00	2029-07-30 08:00	2030-03-28 16:00	2032-01-27 08:00	2032-09-21 16:00		PT_Normal					SRxzPH/+7pJ15Wvu7amYCg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2155	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-14-1030	Seabed preparation and dredging		5616	664	664	0	0	0	664	0	0	0				2032-05-26 08:00	2032-09-21 16:00		2029-07-30 08:00	2029-11-22 16:00	2029-07-30 08:00	2029-11-22 16:00	2029-07-30 08:00	2029-11-22 16:00	2032-05-26 08:00	2032-09-21 16:00		PT_Normal					VXZHhNTnWHeM8yPMr1yqfQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2156	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-14-1040	Install outfall structure		4952	0	664	0	0	0	664	0	0	0				2032-09-22 08:00	2033-01-25 16:00		2030-03-29 08:00	2030-07-29 16:00	2030-03-29 08:00	2030-07-29 16:00	2030-03-29 08:00	2030-07-29 16:00	2032-09-22 08:00	2033-01-25 16:00		PT_Normal					uv2TzKKDpqRHs3X8v0HLRQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2157	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-14-1050	Install diffuser heads		4952	0	664	0	0	0	664	0	0	0				2033-01-26 08:00	2033-05-25 16:00		2030-07-30 08:00	2030-11-22 16:00	2030-07-30 08:00	2030-11-22 16:00	2030-07-30 08:00	2030-11-22 16:00	2033-01-26 08:00	2033-05-25 16:00		PT_Normal					Ve1sIHFqizrxYbKcP1+O5g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2158	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-14-1060	Connect diffusers to outfall tunnel		4952	0	496	0	0	0	496	0	0	0				2033-05-26 08:00	2033-08-22 16:00		2030-11-25 08:00	2031-02-27 16:00	2030-11-25 08:00	2031-02-27 16:00	2030-11-25 08:00	2031-02-27 16:00	2033-05-26 08:00	2033-08-22 16:00		PT_Normal					uJQkH6R1m0DX3Iz8+h33eQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2159	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-14-1070	Scour protection and seabed reinstatement		4952	0	496	0	0	0	496	0	0	0				2033-08-23 08:00	2033-11-17 16:00		2031-02-28 08:00	2031-05-30 16:00	2031-02-28 08:00	2031-05-30 16:00	2031-02-28 08:00	2031-05-30 16:00	2033-08-23 08:00	2033-11-17 16:00		PT_Normal					NMVMnxHqjYdJLG5FaHGO0A				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2160	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-14-1080	Hydraulic testing and handover		4952	0	168	0	0	0	168	0	0	0				2033-11-18 08:00	2033-12-16 16:00		2031-06-02 08:00	2031-06-30 16:00	2031-06-02 08:00	2031-06-30 16:00	2031-06-02 08:00	2031-06-30 16:00	2033-11-18 08:00	2033-12-16 16:00		PT_Normal					lUVUFfoLLo5BVnb6zxpZVA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2161	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-14-1085	Outfall complete		4952	0	0	0	0	0	0	0	0	0				2033-12-16 16:00	2033-12-16 16:00		2031-06-30 16:00	2031-06-30 16:00	2031-06-30 16:00	2031-06-30 16:00	2031-06-30 16:00	2031-06-30 16:00	2033-12-16 16:00	2033-12-16 16:00		PT_Normal					kiJiNjFK4eZDkw/HqLhUxw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2162	1	1019	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-14-1999	WP_14 complete		6768	3976	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2031-06-30 16:00	2031-06-30 16:00	2031-06-30 16:00	2031-06-30 16:00	2031-06-30 16:00	2031-06-30 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					vU83qzTEFtq9b8cBtVwbpA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2163	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	MWT-15-1000	WP_15 contract award		1296	0	0	0	0	0	0	0	0	0	2030-07-01 08:00			2031-02-24 08:00	2031-02-24 08:00		2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2031-02-24 08:00	2031-02-24 08:00	CS_MSOA	PT_Normal					YIBeNNht3zP6is/J6DTgVQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2164	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1010	Procurement and design		1296	0	664	0	0	0	664	0	0	0				2031-02-24 08:00	2031-06-24 16:00		2030-07-01 08:00	2030-10-24 16:00	2030-07-01 08:00	2030-10-24 16:00	2030-07-01 08:00	2030-10-24 16:00	2031-02-24 08:00	2031-06-24 16:00		PT_Normal					mKW5zjwqDE/Y91CCGfl21Q				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2165	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1020	Cooling water pump manufacture		1296	0	1984	0	0	0	1984	0	0	0				2031-06-25 08:00	2032-06-22 16:00		2030-10-25 08:00	2031-10-23 16:00	2030-10-25 08:00	2031-10-23 16:00	2030-10-25 08:00	2031-10-23 16:00	2031-06-25 08:00	2032-06-22 16:00		PT_Normal					8vkaIc+lLMSnurjB4/BVFA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2166	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1030	Band screen manufacture		1624	328	1656	0	0	0	1656	0	0	0				2031-08-21 08:00	2032-06-22 16:00		2030-10-25 08:00	2031-08-27 16:00	2030-10-25 08:00	2031-08-27 16:00	2030-10-25 08:00	2031-08-27 16:00	2031-08-21 08:00	2032-06-22 16:00		PT_Normal					untetpk1Wq8uB0sssT6wmQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2167	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1040	Factory acceptance tests and delivery		1296	0	328	0	0	0	328	0	0	0				2032-06-23 08:00	2032-08-18 16:00		2031-10-24 08:00	2031-12-19 16:00	2031-10-24 08:00	2031-12-19 16:00	2031-10-24 08:00	2031-12-19 16:00	2032-06-23 08:00	2032-08-18 16:00		PT_Normal					eToc/MUhA9/Byofz3D8MNA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2168	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1050	Install band screens		1960	664	664	0	0	0	664	0	0	0				2032-12-15 08:00	2033-04-21 16:00		2031-12-22 08:00	2032-04-27 16:00	2031-12-22 08:00	2032-04-27 16:00	2031-12-22 08:00	2032-04-27 16:00	2032-12-15 08:00	2033-04-21 16:00		PT_Normal					oRC3eF2nqMPuKqg5YaOOUw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2169	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1060	Install cooling water pumps and motors		1296	0	832	0	0	0	832	0	0	0				2032-08-19 08:00	2033-01-21 16:00		2031-12-22 08:00	2032-05-27 16:00	2031-12-22 08:00	2032-05-27 16:00	2031-12-22 08:00	2032-05-27 16:00	2032-08-19 08:00	2033-01-21 16:00		PT_Normal					ajCYxmVKLA6a6azSVIEkdw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2170	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1070	Cooling water valves and pipework connections		1296	0	496	0	0	0	496	0	0	0				2033-01-24 08:00	2033-04-21 16:00		2032-05-28 08:00	2032-08-24 16:00	2032-05-28 08:00	2032-08-24 16:00	2032-05-28 08:00	2032-08-24 16:00	2033-01-24 08:00	2033-04-21 16:00		PT_Normal					eIdCK8YG3uEclziBj9bDcw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2171	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1080	Pump and screen testing, dry and wet		1296	0	496	0	0	0	496	0	0	0				2033-04-22 08:00	2033-07-20 16:00		2032-08-25 08:00	2032-11-19 16:00	2032-08-25 08:00	2032-11-19 16:00	2032-08-25 08:00	2032-11-19 16:00	2033-04-22 08:00	2033-07-20 16:00		PT_Normal					Qe0i+RchQ0rgTLXC3iC+iA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2172	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-15-1090	Handover		1296	0	168	0	0	0	168	0	0	0				2033-07-21 08:00	2033-08-18 16:00		2032-11-22 08:00	2032-12-20 16:00	2032-11-22 08:00	2032-12-20 16:00	2032-11-22 08:00	2032-12-20 16:00	2033-07-21 08:00	2033-08-18 16:00		PT_Normal					oVdhg9DXjmBW9fcHDWobGw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2173	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-15-1095	CW pumps and screens handed over		1296	0	0	0	0	0	0	0	0	0				2033-08-18 16:00	2033-08-18 16:00		2032-12-20 16:00	2032-12-20 16:00	2032-12-20 16:00	2032-12-20 16:00	2032-12-20 16:00	2032-12-20 16:00	2033-08-18 16:00	2033-08-18 16:00		PT_Normal					ZPf4TdxapbDhfNfqaTAbCA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2174	1	1020	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-15-1999	WP_15 complete		3792	1000	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2032-12-20 16:00	2032-12-20 16:00	2032-12-20 16:00	2032-12-20 16:00	2032-12-20 16:00	2032-12-20 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					O1dO9R9acL2S0qDAwTNcBQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2175	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	MWT-16-1000	WP_16 contract award		960	0	0	0	0	0	0	0	0	0	2030-07-01 08:00			2030-12-17 08:00	2030-12-17 08:00		2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-12-17 08:00	2030-12-17 08:00	CS_MSOA	PT_Normal					lXMHhoGpyLyYTBcnqcI0PA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2176	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1010	Design finalisation and procurement		960	0	664	0	0	0	664	0	0	0				2030-12-17 08:00	2031-04-23 16:00		2030-07-01 08:00	2030-10-24 16:00	2030-07-01 08:00	2030-10-24 16:00	2030-07-01 08:00	2030-10-24 16:00	2030-12-17 08:00	2031-04-23 16:00		PT_Normal					feZ4ESdXObft3f1rr8g2dw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2177	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1020	Pumphouse HVAC		2616	1656	992	0	0	0	992	0	0	0				2032-02-23 08:00	2032-08-18 16:00		2030-10-25 08:00	2031-04-29 16:00	2030-10-25 08:00	2031-04-29 16:00	2030-10-25 08:00	2031-04-29 16:00	2032-02-23 08:00	2032-08-18 16:00		PT_Normal					Pe9K52NBc8z4NSoREnzzpg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2178	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1030	Pumphouse mechanical services and drainage		2616	1656	992	0	0	0	992	0	0	0				2032-02-23 08:00	2032-08-18 16:00		2030-10-25 08:00	2031-04-29 16:00	2030-10-25 08:00	2031-04-29 16:00	2030-10-25 08:00	2031-04-29 16:00	2032-02-23 08:00	2032-08-18 16:00		PT_Normal					taQOpdtTRnK1tBhdZZTMLg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2179	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1040	Pumphouse switchgear and transformers		960	0	992	0	0	0	992	0	0	0				2031-04-24 08:00	2031-10-17 16:00		2030-10-25 08:00	2031-04-29 16:00	2030-10-25 08:00	2031-04-29 16:00	2030-10-25 08:00	2031-04-29 16:00	2031-04-24 08:00	2031-10-17 16:00		PT_Normal					sJFnuS4ilxjtIhlL+LYDzA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2180	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1050	Cable containment and cabling		960	0	1328	0	0	0	1328	0	0	0				2031-10-20 08:00	2032-06-22 16:00		2031-04-30 08:00	2031-12-22 16:00	2031-04-30 08:00	2031-12-22 16:00	2031-04-30 08:00	2031-12-22 16:00	2031-10-20 08:00	2032-06-22 16:00		PT_Normal					HzM6JAyfWb3pEhmpPd483g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2181	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1060	Pumphouse energisation		960	0	328	0	0	0	328	0	0	0				2032-06-23 08:00	2032-08-18 16:00		2031-12-23 08:00	2032-02-26 16:00	2031-12-23 08:00	2032-02-26 16:00	2031-12-23 08:00	2032-02-26 16:00	2032-06-23 08:00	2032-08-18 16:00		PT_Normal					N8PS11JvgNlE1ST0LG0nKw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2182	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-16-1065	Pumphouse power available		2288	992	0	0	0	0	0	0	0	0				2033-04-21 16:00	2033-04-21 16:00		2032-02-26 16:00	2032-02-26 16:00	2032-02-26 16:00	2032-02-26 16:00	2032-02-26 16:00	2032-02-26 16:00	2033-04-21 16:00	2033-04-21 16:00		PT_Normal					hN82VRsiFufMiJcJEmmJaQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2183	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1070	Pumphouse controls and instrumentation		960	0	1328	0	0	0	1328	0	0	0				2032-08-19 08:00	2033-04-21 16:00		2032-02-27 08:00	2032-10-22 16:00	2032-02-27 08:00	2032-10-22 16:00	2032-02-27 08:00	2032-10-22 16:00	2032-08-19 08:00	2033-04-21 16:00		PT_Normal					e3X3RttfquewfJVtx7KISQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2184	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1080	Loop checks and controls testing		960	0	664	0	0	0	664	0	0	0				2033-04-22 08:00	2033-08-18 16:00		2032-10-25 08:00	2033-02-25 16:00	2032-10-25 08:00	2033-02-25 16:00	2032-10-25 08:00	2033-02-25 16:00	2033-04-22 08:00	2033-08-18 16:00		PT_Normal					fnUJwqX/GHD0hN/yEEgJDw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2185	1	1021	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1090	Integrated cooling water system testing		1392	24	728	0	0	0	728	0	0	0				2033-08-19 08:00	2033-11-17 16:00		2033-02-26 08:00	2033-05-27 16:00	2033-02-26 08:00	2033-05-27 16:00	2033-02-26 08:00	2033-05-27 16:00	2033-08-19 08:00	2033-11-17 16:00		PT_Normal					bWQU8ivSAe2LF9Y8l5rloA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2186	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	MWT-16-1100	Handover		976	0	168	0	0	0	168	0	0	0				2033-11-18 08:00	2033-12-16 16:00		2033-05-31 08:00	2033-06-28 16:00	2033-05-31 08:00	2033-06-28 16:00	2033-05-31 08:00	2033-06-28 16:00	2033-11-18 08:00	2033-12-16 16:00		PT_Normal					9vw1kYGc43ee0US7WJUoOw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2187	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-16-1105	Cooling water system in service		976	0	0	0	0	0	0	0	0	0				2033-12-16 16:00	2033-12-16 16:00		2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-12-16 16:00	2033-12-16 16:00		PT_Normal					oEZJToQJvwjeOEbfPNpozQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2188	1	1021	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-16-1999	WP_16 complete		2792	0	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					2dQnss6e5slc9GaIF1JhXw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2189	1	1022	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	MWT-MS-9990	Marine Works complete		2792	2792	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2033-06-28 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					Q2SvsUaNPU+hmVwkCdR1kw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2190	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	BSC-08-1000	WP_08 contract award		296	0	0	0	0	0	0	0	0	0	2029-02-01 08:00			2029-03-26 08:00	2029-03-26 08:00		2029-02-01 08:00	2029-02-01 08:00	2029-02-01 08:00	2029-02-01 08:00	2029-02-01 08:00	2029-02-01 08:00	2029-03-26 08:00	2029-03-26 08:00	CS_MSOA	PT_Normal					fbxw6SeWG466kvD7AdJlLg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2191	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1010	Design finalisation, procurement and prefabrication set-up		296	0	664	0	0	0	664	0	0	0				2029-03-26 08:00	2029-07-24 16:00		2029-02-01 08:00	2029-06-01 16:00	2029-02-01 08:00	2029-06-01 16:00	2029-02-01 08:00	2029-06-01 16:00	2029-03-26 08:00	2029-07-24 16:00		PT_Normal					nzndBlRjaADbZGAe9/BtGA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2192	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1020	Pipe spool prefabrication		3264	2968	2984	0	0	0	2984	0	0	0				2031-01-23 08:00	2032-07-20 16:00		2029-06-04 08:00	2030-11-25 16:00	2029-06-04 08:00	2030-11-25 16:00	2029-06-04 08:00	2030-11-25 16:00	2031-01-23 08:00	2032-07-20 16:00		PT_Normal					jHh7h4k+YHYUQjf7dvWESA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2193	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1030	NI piping and supports, reactor building		296	0	1984	0	0	0	1984	0	0	0				2029-07-25 08:00	2030-07-23 16:00		2029-06-04 08:00	2030-05-31 16:00	2029-06-04 08:00	2030-05-31 16:00	2029-06-04 08:00	2030-05-31 16:00	2029-07-25 08:00	2030-07-23 16:00		PT_Normal					0s9LzS3NcWIuBbedv09FYg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2194	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1040	NI piping and supports, safeguard buildings		296	0	1984	0	0	0	1984	0	0	0				2030-07-24 08:00	2031-07-22 16:00		2030-06-03 08:00	2031-05-30 16:00	2030-06-03 08:00	2031-05-30 16:00	2030-06-03 08:00	2031-05-30 16:00	2030-07-24 08:00	2031-07-22 16:00		PT_Normal					1WeDJ2gUh5eTfIiS/G115g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2195	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1050	NI piping and supports, fuel and auxiliary buildings		296	0	1984	0	0	0	1984	0	0	0				2031-07-23 08:00	2032-07-20 16:00		2031-06-02 08:00	2032-05-27 16:00	2031-06-02 08:00	2032-05-27 16:00	2031-06-02 08:00	2032-05-27 16:00	2031-07-23 08:00	2032-07-20 16:00		PT_Normal					7aeeyZl7B1GEwnGuBZQt1w				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2196	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1060	TI piping and supports		2928	0	2320	0	0	0	2320	0	0	0				2030-11-15 08:00	2032-01-21 16:00		2029-06-04 08:00	2030-07-30 16:00	2029-06-04 08:00	2030-07-30 16:00	2029-06-04 08:00	2030-07-30 16:00	2030-11-15 08:00	2032-01-21 16:00		PT_Normal					h8saSGkX2o870ywTQ5CgKw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2197	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1070	NI HVAC installation		1608	0	2984	0	0	0	2984	0	0	0				2031-03-21 08:00	2032-09-16 16:00		2030-06-03 08:00	2031-11-24 16:00	2030-06-03 08:00	2031-11-24 16:00	2030-06-03 08:00	2031-11-24 16:00	2031-03-21 08:00	2032-09-16 16:00		PT_Normal					kQomADI4tB3XU1r5kGHLvQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2198	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1080	TI HVAC installation		2928	1320	1328	0	0	0	1328	0	0	0				2032-01-22 08:00	2032-09-16 16:00		2030-07-31 08:00	2031-03-31 16:00	2030-07-31 08:00	2031-03-31 16:00	2030-07-31 08:00	2031-03-31 16:00	2032-01-22 08:00	2032-09-16 16:00		PT_Normal					axlwSAONa/BgwgLiF7VvNQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2199	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1090	TI piping flushing and pressure testing		4256	3960	664	0	0	0	664	0	0	0				2032-09-17 08:00	2033-01-20 16:00		2030-07-31 08:00	2030-11-25 16:00	2030-07-31 08:00	2030-11-25 16:00	2030-07-31 08:00	2030-11-25 16:00	2032-09-17 08:00	2033-01-20 16:00		PT_Normal					9NRONUPyEC4Gh8YQToXJeg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2200	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1100	NI piping flushing and pressure testing by system		296	0	992	0	0	0	992	0	0	0				2032-07-21 08:00	2033-01-20 16:00		2032-05-28 08:00	2032-11-19 16:00	2032-05-28 08:00	2032-11-19 16:00	2032-05-28 08:00	2032-11-19 16:00	2032-07-21 08:00	2033-01-20 16:00		PT_Normal					GpFh1KnivVeeUKQVZzinhA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2201	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1110	HVAC balancing and testing		1608	1312	664	0	0	0	664	0	0	0				2032-09-17 08:00	2033-01-20 16:00		2031-11-25 08:00	2032-03-31 16:00	2031-11-25 08:00	2032-03-31 16:00	2031-11-25 08:00	2032-03-31 16:00	2032-09-17 08:00	2033-01-20 16:00		PT_Normal					uKI0oIZhuHuuPo+zEa4nTA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2202	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-08-1120	Mechanical completion and handover by system		296	0	328	0	0	0	328	0	0	0				2033-01-21 08:00	2033-03-18 16:00		2032-11-22 08:00	2033-01-26 16:00	2032-11-22 08:00	2033-01-26 16:00	2032-11-22 08:00	2033-01-26 16:00	2033-01-21 08:00	2033-03-18 16:00		PT_Normal					uKjjVModZFuXGqIGXFhTBg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2203	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-08-1125	NI systems flushed		296	0	0	0	0	0	0	0	0	0				2033-03-18 16:00	2033-03-18 16:00		2033-01-26 16:00	2033-01-26 16:00	2033-01-26 16:00	2033-01-26 16:00	2033-01-26 16:00	2033-01-26 16:00	2033-03-18 16:00	2033-03-18 16:00		PT_Normal					xhBWClOYai5Ior67qQACUQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2204	1	1024	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-08-1999	WP_08 complete		3632	2288	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2033-01-26 16:00	2033-01-26 16:00	2033-01-26 16:00	2033-01-26 16:00	2033-01-26 16:00	2033-01-26 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					10M64ihAzJmzVHxc/q+MAw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2205	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	BSC-09-1000	WP_09 contract award		288	0	0	0	0	0	0	0	0	0	2029-02-01 08:00			2029-03-23 08:00	2029-03-23 08:00		2029-02-01 08:00	2029-02-01 08:00	2029-02-01 08:00	2029-02-01 08:00	2029-02-01 08:00	2029-02-01 08:00	2029-03-23 08:00	2029-03-23 08:00	CS_MSOA	PT_Normal					224xngKV2XTQ3xV7sb3Llw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2206	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1010	Design finalisation and procurement		288	0	496	0	0	0	496	0	0	0				2029-03-23 08:00	2029-06-22 16:00		2029-02-01 08:00	2029-05-01 16:00	2029-02-01 08:00	2029-05-01 16:00	2029-02-01 08:00	2029-05-01 16:00	2029-03-23 08:00	2029-06-22 16:00		PT_Normal					CQpA3yToaVQLMpyFJcSxnA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2207	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1020	Main transformers and switchgear manufacture		776	0	2984	0	0	0	2984	0	0	0				2029-09-19 08:00	2031-03-20 16:00		2029-05-02 08:00	2030-10-25 16:00	2029-05-02 08:00	2030-10-25 16:00	2029-05-02 08:00	2030-10-25 16:00	2029-09-19 08:00	2031-03-20 16:00		PT_Normal					YVeehE0aSBGO/UUTmCNP+w				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2208	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1030	Transformer and switchgear delivery, test and install		776	0	664	0	0	0	664	0	0	0				2031-03-21 08:00	2031-07-21 16:00		2030-10-28 08:00	2031-02-28 16:00	2030-10-28 08:00	2031-02-28 16:00	2030-10-28 08:00	2031-02-28 16:00	2031-03-21 08:00	2031-07-21 16:00		PT_Normal					9HYsSFLQiT6Y0jIZtFpSkg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2209	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1040	Cable containment, TI		2928	0	1328	0	0	0	1328	0	0	0				2030-10-17 08:00	2031-06-20 16:00		2029-05-02 08:00	2030-01-02 16:00	2029-05-02 08:00	2030-01-02 16:00	2029-05-02 08:00	2030-01-02 16:00	2030-10-17 08:00	2031-06-20 16:00		PT_Normal					JicxBhA9Tm2S7zfqN/yNWg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2210	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1050	Cable containment, NI		288	0	1984	0	0	0	1984	0	0	0				2029-06-25 08:00	2030-06-21 16:00		2029-05-02 08:00	2030-04-30 16:00	2029-05-02 08:00	2030-04-30 16:00	2029-05-02 08:00	2030-04-30 16:00	2029-06-25 08:00	2030-06-21 16:00		PT_Normal					oS7af33fh3WcobMZLr5rNg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2211	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1060	Cable pulling and termination, TI		2928	1488	1328	0	0	0	1328	0	0	0				2031-06-23 08:00	2032-02-19 16:00		2030-01-03 08:00	2030-08-29 16:00	2030-01-03 08:00	2030-08-29 16:00	2030-01-03 08:00	2030-08-29 16:00	2031-06-23 08:00	2032-02-19 16:00		PT_Normal					pHIjutoJSgN6slLz9I0YcQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2212	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1070	Cable pulling and termination, NI		288	0	2648	0	0	0	2648	0	0	0				2030-06-24 08:00	2031-10-16 16:00		2030-05-01 08:00	2031-08-27 16:00	2030-05-01 08:00	2031-08-27 16:00	2030-05-01 08:00	2031-08-27 16:00	2030-06-24 08:00	2031-10-16 16:00		PT_Normal					7aAbqGDuI5MuJB34cGOjrw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2213	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1080	Grid connection and backfeed		776	0	496	0	0	0	496	0	0	0				2031-07-22 08:00	2031-10-16 16:00		2031-03-03 08:00	2031-06-02 16:00	2031-03-03 08:00	2031-06-02 16:00	2031-03-03 08:00	2031-06-02 16:00	2031-07-22 08:00	2031-10-16 16:00		PT_Normal					0ddNfC5NLhZTix37ewjS2g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2214	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1090	Energise power distribution, TI		1440	0	328	0	0	0	328	0	0	0				2032-02-20 08:00	2032-04-20 16:00		2031-06-03 08:00	2031-07-29 16:00	2031-06-03 08:00	2031-07-29 16:00	2031-06-03 08:00	2031-07-29 16:00	2032-02-20 08:00	2032-04-20 16:00		PT_Normal					B+dKAmByZL31ezUrBSUmuQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2215	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-09-1095	TI energised		2800	160	0	0	0	0	0	0	0	0				2032-12-17 16:00	2032-12-17 16:00		2031-07-29 16:00	2031-07-29 16:00	2031-07-29 16:00	2031-07-29 16:00	2031-07-29 16:00	2031-07-29 16:00	2032-12-17 16:00	2032-12-17 16:00		PT_Normal					JtFaatoxteudO/ZQS9f0nA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2216	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1100	Energise power distribution, NI by area		288	0	992	0	0	0	992	0	0	0				2031-10-17 08:00	2032-04-20 16:00		2031-08-28 08:00	2032-02-26 16:00	2031-08-28 08:00	2032-02-26 16:00	2031-08-28 08:00	2032-02-26 16:00	2031-10-17 08:00	2032-04-20 16:00		PT_Normal					Ab+/yECtu7b4u2dbxd1Jrg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2217	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-09-1105	NI energised		656	656	0	0	0	0	0	0	0	0				2032-06-25 16:00	2032-06-25 16:00		2032-02-26 16:00	2032-02-26 16:00	2032-02-26 16:00	2032-02-26 16:00	2032-02-26 16:00	2032-02-26 16:00	2032-06-25 16:00	2032-06-25 16:00		PT_Normal					ySsy3iulEKODMk67IL2Zug				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2218	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1110	Electrical testing and protection settings		288	0	1328	0	0	0	1328	0	0	0				2032-04-21 08:00	2032-12-13 16:00		2032-02-27 08:00	2032-10-22 16:00	2032-02-27 08:00	2032-10-22 16:00	2032-02-27 08:00	2032-10-22 16:00	2032-04-21 08:00	2032-12-13 16:00		PT_Normal					0L8h91Hk5ivYNrtBeyaJ3g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2219	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-09-1120	Electrical completion and handover		288	0	496	0	0	0	496	0	0	0				2032-12-14 08:00	2033-03-18 16:00		2032-10-25 08:00	2033-01-27 16:00	2032-10-25 08:00	2033-01-27 16:00	2032-10-25 08:00	2033-01-27 16:00	2032-12-14 08:00	2033-03-18 16:00		PT_Normal					889pG3TI10CYzfwj6dRM8w				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2220	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-09-1125	Electrical systems handed over		288	0	0	0	0	0	0	0	0	0				2033-03-18 16:00	2033-03-18 16:00		2033-01-27 16:00	2033-01-27 16:00	2033-01-27 16:00	2033-01-27 16:00	2033-01-27 16:00	2033-01-27 16:00	2033-03-18 16:00	2033-03-18 16:00		PT_Normal					Y8dB5MSLS0EdYnct/Zzaqw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2221	1	1025	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-09-1999	WP_09 complete		3624	2280	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2033-01-27 16:00	2033-01-27 16:00	2033-01-27 16:00	2033-01-27 16:00	2033-01-27 16:00	2033-01-27 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					FjjI3CuhEL+oDGLwhJ2Zzw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2222	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	BSC-10-1000	WP_10 contract award		0	0	0	0	0	0	0	0	0	0	2030-07-01 08:00			2030-07-01 08:00	2030-07-01 08:00		2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	2030-07-01 08:00	CS_MSOA	PT_Normal					5+6UdlafU6IolFaNiOQ14w				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2223	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1010	I&C design finalisation and procurement		0	0	992	0	0	0	992	0	0	0				2030-07-01 08:00	2030-12-20 16:00		2030-07-01 08:00	2030-12-20 16:00	2030-07-01 08:00	2030-12-20 16:00	2030-07-01 08:00	2030-12-20 16:00	2030-07-01 08:00	2030-12-20 16:00		PT_Normal					PiLpaN2f8438qpg/SAEuKg				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2224	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1020	Control system platform manufacture and factory test		0	0	1984	0	0	0	1984	0	0	0				2030-12-23 08:00	2031-12-19 16:00		2030-12-23 08:00	2031-12-19 16:00	2030-12-23 08:00	2031-12-19 16:00	2030-12-23 08:00	2031-12-19 16:00	2030-12-23 08:00	2031-12-19 16:00		PT_Normal					QdSrJXhcpDGzDY8V0465fw				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2225	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1030	Field instrumentation, TI		2640	0	1328	0	0	0	1328	0	0	0				2032-04-27 08:00	2032-12-17 16:00		2030-12-23 08:00	2031-08-27 16:00	2030-12-23 08:00	2031-08-27 16:00	2030-12-23 08:00	2031-08-27 16:00	2032-04-27 08:00	2032-12-17 16:00		PT_Normal					5ebpTikdDTz95d4qtOo+iQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2226	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1040	Field instrumentation, NI		656	656	2320	0	0	0	2320	0	0	0				2031-04-29 08:00	2032-06-25 16:00		2030-12-23 08:00	2032-02-26 16:00	2030-12-23 08:00	2032-02-26 16:00	2030-12-23 08:00	2032-02-26 16:00	2031-04-29 08:00	2032-06-25 16:00		PT_Normal					rnz93FWOpSZNKe2x3VZ6pg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2227	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1050	Main control room and equipment rooms		0	0	992	0	0	0	992	0	0	0				2031-12-22 08:00	2032-06-25 16:00		2031-12-22 08:00	2032-06-25 16:00	2031-12-22 08:00	2032-06-25 16:00	2031-12-22 08:00	2032-06-25 16:00	2031-12-22 08:00	2032-06-25 16:00		PT_Normal					ckZllxKl5O17KGxu7qzK/w				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2228	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1060	Loop checks, TI		2640	2640	664	0	0	0	664	0	0	0				2032-12-20 08:00	2033-04-26 16:00		2031-08-28 08:00	2031-12-22 16:00	2031-08-28 08:00	2031-12-22 16:00	2031-08-28 08:00	2031-12-22 16:00	2032-12-20 08:00	2033-04-26 16:00		PT_Normal					RB2nh542LISWQ1z5xe4qog				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2229	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1070	Loop checks, NI		0	0	1656	0	0	0	1656	0	0	0				2032-06-28 08:00	2033-04-26 16:00		2032-06-28 08:00	2033-04-26 16:00	2032-06-28 08:00	2033-04-26 16:00	2032-06-28 08:00	2033-04-26 16:00	2032-06-28 08:00	2033-04-26 16:00		PT_Normal					eNcThnsHBFQ1jR6Ge5JZpw				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2230	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1080	Control system integration testing		0	0	992	0	0	0	992	0	0	0				2033-04-27 08:00	2033-10-20 16:00		2033-04-27 08:00	2033-10-20 16:00	2033-04-27 08:00	2033-10-20 16:00	2033-04-27 08:00	2033-10-20 16:00	2033-04-27 08:00	2033-10-20 16:00		PT_Normal					YxRSAL855iXjoX2CD8Up3Q				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2231	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-10-1090	Software and cyber validation		0	0	328	0	0	0	328	0	0	0				2033-10-21 08:00	2033-12-16 16:00		2033-10-21 08:00	2033-12-16 16:00	2033-10-21 08:00	2033-12-16 16:00	2033-10-21 08:00	2033-12-16 16:00	2033-10-21 08:00	2033-12-16 16:00		PT_Normal					tAjCspDVX0XsjPxzhVr4Pw				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2232	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-10-1095	Control systems installation complete		0	0	0	0	0	0	0	0	0	0				2033-12-16 16:00	2033-12-16 16:00		2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00		PT_Normal					lLdEe2ldVlwU59H2YGblQw				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2233	1	1026	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-10-1999	WP_10 complete		1816	472	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2033-12-16 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					5q5XKakAeEPjw++BgKuB4w				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2234	1	1027	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-MS-9010	Regulator review, consent to start nuclear commissioning		288	0	328	0	0	0	328	0	0	0				2033-03-21 08:00	2033-05-19 16:00		2033-01-28 08:00	2033-03-25 16:00	2033-01-28 08:00	2033-03-25 16:00	2033-01-28 08:00	2033-03-25 16:00	2033-03-21 08:00	2033-05-19 16:00		PT_Normal					PrxB8aVFyhUx1j1Hkclwxg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2235	1	1027	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-MS-9020	Regulator consent to start nuclear commissioning		288	0	0	0	0	0	0	0	0	0				2033-05-19 16:00	2033-05-19 16:00		2033-03-25 16:00	2033-03-25 16:00	2033-03-25 16:00	2033-03-25 16:00	2033-03-25 16:00	2033-03-25 16:00	2033-05-19 16:00	2033-05-19 16:00		PT_Normal					rJQ1fqXLP5whp7Vh9CrtKg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2236	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	NIC-01-1000	WP_01 contract award		408	120	0	0	0	0	0	0	0	0	2031-11-01 08:00			2032-01-22 08:00	2032-01-22 08:00		2031-11-03 08:00	2031-11-03 08:00	2031-11-03 08:00	2031-11-03 08:00	2031-11-03 08:00	2031-11-03 08:00	2032-01-22 08:00	2032-01-22 08:00	CS_MSOA	PT_Normal					IPhX4l9qbwsUKT1ZlLwPlg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2237	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1010	Safety systems design finalisation and procurement		288	0	664	0	0	0	664	0	0	0				2032-01-22 08:00	2032-05-20 16:00		2031-11-24 08:00	2032-03-30 16:00	2031-11-24 08:00	2032-03-30 16:00	2031-11-24 08:00	2032-03-30 16:00	2032-01-22 08:00	2032-05-20 16:00		PT_Normal					fzxIhhxH0zStQJRx5XJeTw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2238	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1020	Safety injection and residual heat removal systems		288	0	1656	0	0	0	1656	0	0	0				2032-05-21 08:00	2033-03-18 16:00		2032-03-31 08:00	2033-01-27 16:00	2032-03-31 08:00	2033-01-27 16:00	2032-03-31 08:00	2033-01-27 16:00	2032-05-21 08:00	2033-03-18 16:00		PT_Normal					2znNW6HPqnJAZ9/4KJJ4ow				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2239	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1030	Emergency feedwater and containment spray		616	328	1328	0	0	0	1328	0	0	0				2032-07-20 08:00	2033-03-18 16:00		2032-03-31 08:00	2032-11-22 16:00	2032-03-31 08:00	2032-11-22 16:00	2032-03-31 08:00	2032-11-22 16:00	2032-07-20 08:00	2033-03-18 16:00		PT_Normal					FtFmmQN6NnvdEM98Q62kQA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2240	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1040	Emergency diesel generators and safety electrical		952	648	1656	0	0	0	1656	0	0	0				2032-09-17 08:00	2033-07-19 16:00		2032-03-31 08:00	2033-01-27 16:00	2032-03-31 08:00	2033-01-27 16:00	2032-03-31 08:00	2033-01-27 16:00	2032-09-17 08:00	2033-07-19 16:00		PT_Normal					uUD0Xvc0beagwuiYoTOxmA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2241	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1050	Reactor protection and safety I&C cabinets		1280	976	1328	0	0	0	1328	0	0	0				2032-11-15 08:00	2033-07-19 16:00		2032-03-31 08:00	2032-11-22 16:00	2032-03-31 08:00	2032-11-22 16:00	2032-03-31 08:00	2032-11-22 16:00	2032-11-15 08:00	2033-07-19 16:00		PT_Normal					UTAfo3WgGLFdr1vLDpzSbg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2242	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1060	Safety systems pre-operational tests		288	0	328	0	0	0	328	0	0	0				2033-03-21 08:00	2033-05-19 16:00		2033-01-28 08:00	2033-03-25 16:00	2033-01-28 08:00	2033-03-25 16:00	2033-01-28 08:00	2033-03-25 16:00	2033-03-21 08:00	2033-05-19 16:00		PT_Normal					3DOwlf3MXE9gnDiCsSKOTQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2243	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-01-1065	Safety systems available for CFT		288	0	0	0	0	0	0	0	0	0				2033-05-19 16:00	2033-05-19 16:00		2033-03-25 16:00	2033-03-25 16:00	2033-03-25 16:00	2033-03-25 16:00	2033-03-25 16:00	2033-03-25 16:00	2033-05-19 16:00	2033-05-19 16:00		PT_Normal					3nzYPATlHhI5o5fyA/Q/dQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2244	1	1027	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-MS-9030	Cold functional test		440	0	488	0	0	0	488	0	0	0				2033-05-20 08:00	2033-07-19 16:00		2033-03-26 08:00	2033-05-25 16:00	2033-03-26 08:00	2033-05-25 16:00	2033-03-26 08:00	2033-05-25 16:00	2033-05-20 08:00	2033-07-19 16:00		PT_Normal					D4oJxZbdNjFGxM5/F7suRQ				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2245	1	1027	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-MS-9040	Cold functional test complete		440	0	0	0	0	0	0	0	0	0				2033-07-19 16:00	2033-07-19 16:00		2033-05-25 16:00	2033-05-25 16:00	2033-05-25 16:00	2033-05-25 16:00	2033-05-25 16:00	2033-05-25 16:00	2033-07-19 16:00	2033-07-19 16:00		PT_Normal					VWvFpxnlUwQCc/nyak6p4g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2246	1	1010	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1070	Containment integrated leak rate test		2136	1896	488	0	0	0	488	0	0	0				2034-02-17 08:00	2034-04-18 16:00		2033-05-26 08:00	2033-07-25 16:00	2033-05-26 08:00	2033-07-25 16:00	2033-05-26 08:00	2033-07-25 16:00	2034-02-17 08:00	2034-04-18 16:00		PT_Normal					2P2lfDAgUhC8djIL5e4EYA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2247	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1080	Safety systems integrated testing		304	0	832	0	0	0	832	0	0	0				2033-07-20 08:00	2033-12-13 16:00		2033-05-26 08:00	2033-10-20 16:00	2033-05-26 08:00	2033-10-20 16:00	2033-05-26 08:00	2033-10-20 16:00	2033-07-20 08:00	2033-12-13 16:00		PT_Normal					52r1DGHYCpyfzd/Xhivlqg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2248	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1090	New fuel receipt and inspection		304	304	496	0	0	0	496	0	0	0				2033-12-14 08:00	2034-03-17 16:00		2033-10-21 08:00	2034-01-24 16:00	2033-10-21 08:00	2034-01-24 16:00	2033-10-21 08:00	2034-01-24 16:00	2033-12-14 08:00	2034-03-17 16:00		PT_Normal					5uxWrVqcKPJhJa3XeZD3wA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2249	1	1027	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	BSC-MS-9050	Hot functional test		16	0	728	0	0	0	728	0	0	0				2033-12-19 08:00	2034-03-19 16:00		2033-12-17 08:00	2034-03-17 16:00	2033-12-17 08:00	2034-03-17 16:00	2033-12-17 08:00	2034-03-17 16:00	2033-12-19 08:00	2034-03-19 16:00		PT_Normal					pcxWJqkvSnV+cPYjHMsXXw				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2250	1	1027	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-MS-9060	Hot functional test complete		16	0	0	0	0	0	0	0	0	0				2034-03-19 16:00	2034-03-19 16:00		2034-03-17 16:00	2034-03-17 16:00	2034-03-17 16:00	2034-03-17 16:00	2034-03-17 16:00	2034-03-17 16:00	2034-03-19 16:00	2034-03-19 16:00		PT_Normal					2Vzu8k9Qqcc05NbTS/sIlA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2251	1	1027	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	BSC-MS-9990	Building Services and Commissioning complete		1944	1944	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2034-03-17 16:00	2034-03-17 16:00	2034-03-17 16:00	2034-03-17 16:00	2034-03-17 16:00	2034-03-17 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					rxpkG8S1PlfqpLXisF6Lwg				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2252	1	1010	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1100	Final fuel-load readiness checks		160	160	168	0	0	0	168	0	0	0				2034-04-19 08:00	2034-05-18 16:00		2034-03-20 08:00	2034-04-19 16:00	2034-03-20 08:00	2034-04-19 16:00	2034-03-20 08:00	2034-04-19 16:00	2034-04-19 08:00	2034-05-18 16:00		PT_Normal					obzKVtkgBWxPCZXk7lokBA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2253	1	1011	100	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-MS-9050	Regulator review, consent to load fuel		0	0	328	0	0	0	328	0	0	0				2034-03-20 08:00	2034-05-18 16:00		2034-03-20 08:00	2034-05-18 16:00	2034-03-20 08:00	2034-05-18 16:00	2034-03-20 08:00	2034-05-18 16:00	2034-03-20 08:00	2034-05-18 16:00		PT_Normal					VOeNLPpZPK9vHGu3IlZJCQ				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2254	1	1011	100	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-MS-9060	Regulator consent to load fuel		0	0	0	0	0	0	0	0	0	0				2034-05-18 16:00	2034-05-18 16:00		2034-05-18 16:00	2034-05-18 16:00	2034-05-18 16:00	2034-05-18 16:00	2034-05-18 16:00	2034-05-18 16:00	2034-05-18 16:00	2034-05-18 16:00		PT_Normal					PEUmIneXFvgydDTCemSQ+g				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2255	1	1010	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1110	Fuel load		0	0	240	0	0	0	240	0	0	0				2034-05-19 08:00	2034-06-17 16:00		2034-05-19 08:00	2034-06-17 16:00	2034-05-19 08:00	2034-06-17 16:00	2034-05-19 08:00	2034-06-17 16:00	2034-05-19 08:00	2034-06-17 16:00		PT_Normal					TJHTZekaw3/SgKVoDocLMg				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2256	1	1011	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-MS-9070	Fuel load complete		1208	1208	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2034-06-17 16:00	2034-06-17 16:00	2034-06-17 16:00	2034-06-17 16:00	2034-06-17 16:00	2034-06-17 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					o5kPphR00xZyyzCsLlFr/g				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2257	1	1010	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1120	Approach to criticality		0	0	240	0	0	0	240	0	0	0				2034-06-18 08:00	2034-07-17 16:00		2034-06-18 08:00	2034-07-17 16:00	2034-06-18 08:00	2034-07-17 16:00	2034-06-18 08:00	2034-07-17 16:00	2034-06-18 08:00	2034-07-17 16:00		PT_Normal					5iOLfaQ3ukxgEjANll6KkQ				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2258	1	1011	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-MS-9080	Initial criticality		968	968	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2034-07-17 16:00	2034-07-17 16:00	2034-07-17 16:00	2034-07-17 16:00	2034-07-17 16:00	2034-07-17 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					UdFuhcDMBBRbfN4rwh6DXA				N	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2259	1	1010	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1130	Low-power physics testing		0	0	240	0	0	0	240	0	0	0				2034-07-18 08:00	2034-08-16 16:00		2034-07-18 08:00	2034-08-16 16:00	2034-07-18 08:00	2034-08-16 16:00	2034-07-18 08:00	2034-08-16 16:00	2034-07-18 08:00	2034-08-16 16:00		PT_Normal					2IE8PLRbRTrrUdKvQleyOw				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2260	1	1010	101	0	N	1	N	Y	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	NIC-01-1140	Power ascension testing		0	0	728	0	0	0	728	0	0	0				2034-08-17 08:00	2034-11-15 16:00		2034-08-17 08:00	2034-11-15 16:00	2034-08-17 08:00	2034-11-15 16:00	2034-08-17 08:00	2034-11-15 16:00	2034-08-17 08:00	2034-11-15 16:00		PT_Normal					TdPkGVeSdGslospW6S07Kw				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2261	1	1010	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-01-1999	WP_01 complete		0	0	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					mT2BhkHf5+dr7ShEpy2vAg				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%R	2262	1	1011	101	0	N	1	N	Y	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	NIC-MS-9990	Commercial operation (programme finish; Nuclear Island complete)		0	0	0	0	0	0	0	0	0	0				2034-11-15 16:00	2034-11-15 16:00		2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00	2034-11-15 16:00		PT_Normal					nCjZoGA7w3YEjyS+TbLYCQ				Y	0	0								2026-11-10 00:00	2026-11-10 00:00	Kaleido	Kaleido		N	
+%T	TASKPRED
+%F	task_pred_id	task_id	pred_task_id	proj_id	pred_proj_id	pred_type	lag_hr_cnt	comments	float_path	aref	arls
+%R	3001	2002	2001	1	1	PR_FS	0				
+%R	3002	2017	2001	1	1	PR_FS	0				
+%R	3003	2037	2001	1	1	PR_FS	0				
+%R	3004	2058	2001	1	1	PR_FS	0				
+%R	3005	2072	2001	1	1	PR_FS	0				
+%R	3006	2089	2001	1	1	PR_FS	0				
+%R	3007	2105	2001	1	1	PR_FS	0				
+%R	3008	2120	2001	1	1	PR_FS	0				
+%R	3009	2137	2001	1	1	PR_FS	0				
+%R	3010	2152	2001	1	1	PR_FS	0				
+%R	3011	2163	2001	1	1	PR_FS	0				
+%R	3012	2175	2001	1	1	PR_FS	0				
+%R	3013	2190	2001	1	1	PR_FS	0				
+%R	3014	2205	2001	1	1	PR_FS	0				
+%R	3015	2222	2001	1	1	PR_FS	0				
+%R	3016	2236	2001	1	1	PR_FS	0				
+%R	3017	2003	2002	1	1	PR_FS	0				
+%R	3018	2018	2017	1	1	PR_FS	0				
+%R	3019	2038	2037	1	1	PR_FS	0				
+%R	3020	2059	2058	1	1	PR_FS	0				
+%R	3021	2073	2072	1	1	PR_FS	0				
+%R	3022	2121	2120	1	1	PR_FS	0				
+%R	3023	2138	2137	1	1	PR_FS	0				
+%R	3024	2164	2163	1	1	PR_FS	0				
+%R	3025	2191	2190	1	1	PR_FS	0				
+%R	3026	2206	2205	1	1	PR_FS	0				
+%R	3027	2223	2222	1	1	PR_FS	0				
+%R	3028	2004	2003	1	1	PR_FS	0				
+%R	3029	2005	2003	1	1	PR_FS	0				
+%R	3030	2039	2038	1	1	PR_FS	0				
+%R	3031	2060	2059	1	1	PR_FS	0				
+%R	3032	2074	2073	1	1	PR_FS	0				
+%R	3033	2122	2121	1	1	PR_FS	0				
+%R	3034	2123	2121	1	1	PR_FS	0				
+%R	3035	2124	2121	1	1	PR_FS	0				
+%R	3036	2139	2138	1	1	PR_FS	0				
+%R	3037	2140	2138	1	1	PR_FS	0				
+%R	3038	2165	2164	1	1	PR_FS	0				
+%R	3039	2166	2164	1	1	PR_FS	0				
+%R	3040	2192	2191	1	1	PR_FS	0				
+%R	3041	2207	2206	1	1	PR_FS	0				
+%R	3042	2224	2223	1	1	PR_FS	0				
+%R	3043	2225	2223	1	1	PR_FS	0				
+%R	3044	2226	2223	1	1	PR_FS	0				
+%R	3045	2006	2004	1	1	PR_FS	0				
+%R	3046	2008	2004	1	1	PR_FS	0				
+%R	3047	2007	2004	1	1	PR_FS	0				
+%R	3048	2007	2005	1	1	PR_FS	0				
+%R	3049	2040	2039	1	1	PR_FS	0				
+%R	3050	2061	2060	1	1	PR_FS	0				
+%R	3051	2075	2074	1	1	PR_FS	0				
+%R	3052	2125	2122	1	1	PR_FS	0				
+%R	3053	2141	2139	1	1	PR_FS	0				
+%R	3054	2167	2165	1	1	PR_FS	0				
+%R	3055	2167	2166	1	1	PR_FS	0				
+%R	3056	2208	2207	1	1	PR_FS	0				
+%R	3057	2227	2224	1	1	PR_FS	0				
+%R	3058	2012	2008	1	1	PR_FS	0				
+%R	3059	2009	2006	1	1	PR_FS	0				
+%R	3060	2009	2007	1	1	PR_FS	0				
+%R	3061	2010	2007	1	1	PR_FS	0				
+%R	3062	2046	2040	1	1	PR_FS	0				
+%R	3063	2062	2061	1	1	PR_FS	0				
+%R	3064	2063	2061	1	1	PR_FS	0				
+%R	3065	2076	2075	1	1	PR_FS	0				
+%R	3066	2077	2075	1	1	PR_FS	0				
+%R	3067	2126	2125	1	1	PR_FS	0				
+%R	3068	2213	2208	1	1	PR_FS	0				
+%R	3069	2013	2009	1	1	PR_FS	0				
+%R	3070	2016	2009	1	1	PR_FS	0				
+%R	3071	2011	2010	1	1	PR_FS	0				
+%R	3072	2014	2013	1	1	PR_FS	0				
+%R	3073	2029	2018	1	1	PR_FS	0				
+%R	3074	2029	2013	1	1	PR_FS	0				
+%R	3075	2019	2018	1	1	PR_FS	0				
+%R	3076	2019	2016	1	1	PR_FS	0				
+%R	3077	2106	2105	1	1	PR_FS	0				
+%R	3078	2106	2011	1	1	PR_FS	0				
+%R	3079	2015	2014	1	1	PR_FS	0				
+%R	3080	2015	2012	1	1	PR_FS	0				
+%R	3081	2015	2011	1	1	PR_FS	0				
+%R	3082	2030	2029	1	1	PR_FS	0				
+%R	3083	2020	2019	1	1	PR_FS	0				
+%R	3084	2107	2106	1	1	PR_FS	0				
+%R	3085	2031	2030	1	1	PR_FS	0				
+%R	3086	2021	2020	1	1	PR_FS	0				
+%R	3087	2023	2020	1	1	PR_FS	0				
+%R	3088	2108	2107	1	1	PR_FS	0				
+%R	3089	2032	2031	1	1	PR_FS	0				
+%R	3090	2022	2021	1	1	PR_FS	0				
+%R	3091	2109	2108	1	1	PR_FS	0				
+%R	3092	2090	2089	1	1	PR_FS	0				
+%R	3093	2090	2032	1	1	PR_FS	0				
+%R	3094	2024	2023	1	1	PR_FS	0				
+%R	3095	2024	2022	1	1	PR_FS	0				
+%R	3096	2110	2109	1	1	PR_FS	0				
+%R	3097	2111	2109	1	1	PR_FS	0				
+%R	3098	2113	2109	1	1	PR_FS	0				
+%R	3099	2091	2090	1	1	PR_FS	0				
+%R	3100	2092	2090	1	1	PR_FS	0				
+%R	3101	2096	2090	1	1	PR_FS	0				
+%R	3102	2025	2024	1	1	PR_FS	0				
+%R	3103	2026	2024	1	1	PR_FS	0				
+%R	3104	2028	2024	1	1	PR_FS	0				
+%R	3105	2127	2125	1	1	PR_FS	0				
+%R	3106	2127	2110	1	1	PR_FS	0				
+%R	3107	2112	2111	1	1	PR_FS	0				
+%R	3108	2114	2113	1	1	PR_FS	0				
+%R	3109	2115	2113	1	1	PR_FS	0				
+%R	3110	2093	2091	1	1	PR_FS	0				
+%R	3111	2095	2091	1	1	PR_FS	0				
+%R	3112	2027	2026	1	1	PR_FS	0				
+%R	3113	2033	2028	1	1	PR_FS	0				
+%R	3114	2051	2038	1	1	PR_FS	0				
+%R	3115	2051	2028	1	1	PR_FS	0				
+%R	3116	2128	2123	1	1	PR_FS	0				
+%R	3117	2128	2127	1	1	PR_FS	0				
+%R	3118	2142	2141	1	1	PR_FS	0				
+%R	3119	2142	2112	1	1	PR_FS	0				
+%R	3120	2116	2114	1	1	PR_FS	0				
+%R	3121	2094	2093	1	1	PR_FS	0				
+%R	3122	2097	2095	1	1	PR_FS	0				
+%R	3123	2098	2092	1	1	PR_FS	0				
+%R	3124	2098	2095	1	1	PR_FS	0				
+%R	3125	2098	2096	1	1	PR_FS	0				
+%R	3126	2041	2039	1	1	PR_FS	0				
+%R	3127	2041	2027	1	1	PR_FS	0				
+%R	3128	2034	2031	1	1	PR_FS	0				
+%R	3129	2034	2033	1	1	PR_FS	0				
+%R	3130	2052	2051	1	1	PR_FS	0				
+%R	3131	2129	2128	1	1	PR_FS	0				
+%R	3132	2143	2142	1	1	PR_FS	0				
+%R	3133	2144	2140	1	1	PR_FS	0				
+%R	3134	2144	2142	1	1	PR_FS	0				
+%R	3135	2117	2115	1	1	PR_FS	0				
+%R	3136	2117	2116	1	1	PR_FS	0				
+%R	3137	2117	2111	1	1	PR_FS	0				
+%R	3138	2196	2191	1	1	PR_FS	0				
+%R	3139	2196	2094	1	1	PR_FS	0				
+%R	3140	2209	2206	1	1	PR_FS	0				
+%R	3141	2209	2094	1	1	PR_FS	0				
+%R	3142	2099	2098	1	1	PR_FS	0				
+%R	3143	2100	2097	1	1	PR_FS	0				
+%R	3144	2100	2098	1	1	PR_FS	0				
+%R	3145	2042	2041	1	1	PR_FS	0				
+%R	3146	2035	2034	1	1	PR_FS	0				
+%R	3147	2035	2027	1	1	PR_FS	0				
+%R	3148	2193	2191	1	1	PR_FS	0				
+%R	3149	2193	2052	1	1	PR_FS	0				
+%R	3150	2210	2206	1	1	PR_FS	0				
+%R	3151	2210	2052	1	1	PR_FS	0				
+%R	3152	2130	2129	1	1	PR_FS	0				
+%R	3153	2153	2152	1	1	PR_FS	0				
+%R	3154	2153	2143	1	1	PR_FS	0				
+%R	3155	2145	2144	1	1	PR_FS	0				
+%R	3156	2118	2117	1	1	PR_FS	0				
+%R	3157	2198	2196	1	1	PR_FS	0				
+%R	3158	2199	2196	1	1	PR_FS	0				
+%R	3159	2211	2209	1	1	PR_FS	0				
+%R	3160	2101	2099	1	1	PR_FS	0				
+%R	3161	2043	2042	1	1	PR_FS	0				
+%R	3162	2043	2040	1	1	PR_FS	0				
+%R	3163	2044	2042	1	1	PR_FS	0				
+%R	3164	2045	2042	1	1	PR_FS	0				
+%R	3165	2036	2015	1	1	PR_FS	0				
+%R	3166	2036	2035	1	1	PR_FS	0				
+%R	3167	2036	2025	1	1	PR_FS	0				
+%R	3168	2194	2193	1	1	PR_FS	0				
+%R	3169	2197	2193	1	1	PR_FS	0				
+%R	3170	2212	2210	1	1	PR_FS	0				
+%R	3171	2131	2130	1	1	PR_FS	0				
+%R	3172	2132	2124	1	1	PR_FS	0				
+%R	3173	2132	2130	1	1	PR_FS	0				
+%R	3174	2133	2130	1	1	PR_FS	0				
+%R	3175	2154	2153	1	1	PR_FS	0				
+%R	3176	2155	2153	1	1	PR_FS	0				
+%R	3177	2146	2145	1	1	PR_FS	0				
+%R	3178	2119	2118	1	1	PR_FS	0				
+%R	3179	2119	2112	1	1	PR_FS	0				
+%R	3180	2169	2167	1	1	PR_FS	0				
+%R	3181	2169	2118	1	1	PR_FS	0				
+%R	3182	2176	2175	1	1	PR_FS	0				
+%R	3183	2176	2118	1	1	PR_FS	0				
+%R	3184	2214	2211	1	1	PR_FS	0				
+%R	3185	2214	2213	1	1	PR_FS	0				
+%R	3186	2102	2100	1	1	PR_FS	0				
+%R	3187	2102	2101	1	1	PR_FS	0				
+%R	3188	2047	2043	1	1	PR_FS	0				
+%R	3189	2047	2046	1	1	PR_FS	0				
+%R	3190	2050	2043	1	1	PR_FS	0				
+%R	3191	2195	2194	1	1	PR_FS	0				
+%R	3192	2201	2197	1	1	PR_FS	0				
+%R	3193	2201	2198	1	1	PR_FS	0				
+%R	3194	2216	2212	1	1	PR_FS	0				
+%R	3195	2216	2213	1	1	PR_FS	0				
+%R	3196	2134	2132	1	1	PR_FS	0				
+%R	3197	2134	2133	1	1	PR_FS	0				
+%R	3198	2156	2154	1	1	PR_FS	0				
+%R	3199	2156	2155	1	1	PR_FS	0				
+%R	3200	2147	2146	1	1	PR_FS	0				
+%R	3201	2148	2146	1	1	PR_FS	0				
+%R	3202	2170	2169	1	1	PR_FS	0				
+%R	3203	2177	2176	1	1	PR_FS	0				
+%R	3204	2178	2176	1	1	PR_FS	0				
+%R	3205	2179	2176	1	1	PR_FS	0				
+%R	3206	2215	2214	1	1	PR_FS	0				
+%R	3207	2103	2102	1	1	PR_FS	0				
+%R	3208	2103	2094	1	1	PR_FS	0				
+%R	3209	2048	2047	1	1	PR_FS	0				
+%R	3210	2049	2047	1	1	PR_FS	0				
+%R	3211	2200	2192	1	1	PR_FS	0				
+%R	3212	2200	2195	1	1	PR_FS	0				
+%R	3213	2217	2216	1	1	PR_FS	0				
+%R	3214	2218	2214	1	1	PR_FS	0				
+%R	3215	2218	2216	1	1	PR_FS	0				
+%R	3216	2135	2134	1	1	PR_FS	0				
+%R	3217	2157	2156	1	1	PR_FS	0				
+%R	3218	2149	2148	1	1	PR_FS	0				
+%R	3219	2180	2179	1	1	PR_FS	0				
+%R	3220	2228	2225	1	1	PR_FS	0				
+%R	3221	2228	2215	1	1	PR_FS	0				
+%R	3222	2104	2103	1	1	PR_FS	0				
+%R	3223	2053	2044	1	1	PR_FS	0				
+%R	3224	2053	2048	1	1	PR_FS	0				
+%R	3225	2053	2049	1	1	PR_FS	0				
+%R	3226	2202	2199	1	1	PR_FS	0				
+%R	3227	2202	2200	1	1	PR_FS	0				
+%R	3228	2202	2201	1	1	PR_FS	0				
+%R	3229	2229	2226	1	1	PR_FS	0				
+%R	3230	2229	2227	1	1	PR_FS	0				
+%R	3231	2229	2217	1	1	PR_FS	0				
+%R	3232	2219	2218	1	1	PR_FS	0				
+%R	3233	2136	2135	1	1	PR_FS	0				
+%R	3234	2136	2126	1	1	PR_FS	0				
+%R	3235	2136	2131	1	1	PR_FS	0				
+%R	3236	2168	2167	1	1	PR_FS	0				
+%R	3237	2168	2118	1	1	PR_FS	0				
+%R	3238	2168	2135	1	1	PR_FS	0				
+%R	3239	2158	2157	1	1	PR_FS	0				
+%R	3240	2158	2147	1	1	PR_FS	0				
+%R	3241	2150	2149	1	1	PR_FS	0				
+%R	3242	2150	2143	1	1	PR_FS	0				
+%R	3243	2150	2147	1	1	PR_FS	0				
+%R	3244	2151	2135	1	1	PR_FS	0				
+%R	3245	2151	2149	1	1	PR_FS	0				
+%R	3246	2181	2180	1	1	PR_FS	0				
+%R	3247	2054	2050	1	1	PR_FS	0				
+%R	3248	2054	2053	1	1	PR_FS	0				
+%R	3249	2203	2202	1	1	PR_FS	0				
+%R	3250	2230	2228	1	1	PR_FS	0				
+%R	3251	2230	2229	1	1	PR_FS	0				
+%R	3252	2220	2219	1	1	PR_FS	0				
+%R	3253	2159	2158	1	1	PR_FS	0				
+%R	3254	2182	2181	1	1	PR_FS	0				
+%R	3255	2183	2177	1	1	PR_FS	0				
+%R	3256	2183	2178	1	1	PR_FS	0				
+%R	3257	2183	2181	1	1	PR_FS	0				
+%R	3258	2055	2054	1	1	PR_FS	0				
+%R	3259	2055	2045	1	1	PR_FS	0				
+%R	3260	2204	2203	1	1	PR_FS	0				
+%R	3261	2231	2230	1	1	PR_FS	0				
+%R	3262	2221	2220	1	1	PR_FS	0				
+%R	3263	2160	2159	1	1	PR_FS	0				
+%R	3264	2171	2168	1	1	PR_FS	0				
+%R	3265	2171	2170	1	1	PR_FS	0				
+%R	3266	2171	2182	1	1	PR_FS	0				
+%R	3267	2184	2183	1	1	PR_FS	0				
+%R	3268	2056	2055	1	1	PR_FS	0				
+%R	3269	2056	2052	1	1	PR_FS	0				
+%R	3270	2057	2055	1	1	PR_FS	0				
+%R	3271	2232	2231	1	1	PR_FS	0				
+%R	3272	2161	2160	1	1	PR_FS	0				
+%R	3273	2172	2171	1	1	PR_FS	0				
+%R	3274	2078	2077	1	1	PR_FS	0				
+%R	3275	2078	2057	1	1	PR_FS	0				
+%R	3276	2233	2232	1	1	PR_FS	0				
+%R	3277	2162	2161	1	1	PR_FS	0				
+%R	3278	2173	2172	1	1	PR_FS	0				
+%R	3279	2079	2078	1	1	PR_FS	0				
+%R	3280	2080	2078	1	1	PR_FS	0				
+%R	3281	2174	2173	1	1	PR_FS	0				
+%R	3282	2185	2184	1	1	PR_FS	0				
+%R	3283	2185	2173	1	1	PR_FS	0				
+%R	3284	2064	2063	1	1	PR_FS	0				
+%R	3285	2064	2079	1	1	PR_FS	0				
+%R	3286	2081	2080	1	1	PR_FS	0				
+%R	3287	2083	2080	1	1	PR_FS	0				
+%R	3288	2186	2185	1	1	PR_FS	0				
+%R	3289	2065	2064	1	1	PR_FS	0				
+%R	3290	2082	2081	1	1	PR_FS	0				
+%R	3291	2187	2186	1	1	PR_FS	0				
+%R	3292	2066	2065	1	1	PR_FS	0				
+%R	3293	2188	2187	1	1	PR_FS	0				
+%R	3294	2067	2066	1	1	PR_FS	0				
+%R	3295	2068	2066	1	1	PR_FS	0				
+%R	3296	2069	2066	1	1	PR_FS	0				
+%R	3297	2189	2188	1	1	PR_FS	0				
+%R	3298	2189	2174	1	1	PR_FS	0				
+%R	3299	2189	2162	1	1	PR_FS	0				
+%R	3300	2189	2119	1	1	PR_FS	0				
+%R	3301	2189	2136	1	1	PR_FS	0				
+%R	3302	2189	2150	1	1	PR_FS	0				
+%R	3303	2189	2151	1	1	PR_FS	0				
+%R	3304	2084	2080	1	1	PR_FS	0				
+%R	3305	2084	2067	1	1	PR_FS	0				
+%R	3306	2070	2068	1	1	PR_FS	0				
+%R	3307	2070	2069	1	1	PR_FS	0				
+%R	3308	2085	2084	1	1	PR_FS	0				
+%R	3309	2071	2070	1	1	PR_FS	0				
+%R	3310	2071	2062	1	1	PR_FS	0				
+%R	3311	2086	2082	1	1	PR_FS	0				
+%R	3312	2086	2083	1	1	PR_FS	0				
+%R	3313	2086	2085	1	1	PR_FS	0				
+%R	3314	2087	2086	1	1	PR_FS	0				
+%R	3315	2087	2076	1	1	PR_FS	0				
+%R	3316	2088	2086	1	1	PR_FS	0				
+%R	3317	2234	2203	1	1	PR_FS	0				
+%R	3318	2234	2220	1	1	PR_FS	0				
+%R	3319	2234	2088	1	1	PR_FS	0				
+%R	3320	2237	2236	1	1	PR_FS	0				
+%R	3321	2237	2088	1	1	PR_FS	0				
+%R	3322	2235	2234	1	1	PR_FS	0				
+%R	3323	2238	2237	1	1	PR_FS	0				
+%R	3324	2239	2237	1	1	PR_FS	0				
+%R	3325	2240	2237	1	1	PR_FS	0				
+%R	3326	2241	2237	1	1	PR_FS	0				
+%R	3327	2242	2238	1	1	PR_FS	0				
+%R	3328	2242	2239	1	1	PR_FS	0				
+%R	3329	2243	2242	1	1	PR_FS	0				
+%R	3330	2244	2235	1	1	PR_FS	0				
+%R	3331	2244	2243	1	1	PR_FS	0				
+%R	3332	2245	2244	1	1	PR_FS	0				
+%R	3333	2246	2245	1	1	PR_FS	0				
+%R	3334	2247	2240	1	1	PR_FS	0				
+%R	3335	2247	2241	1	1	PR_FS	0				
+%R	3336	2247	2245	1	1	PR_FS	0				
+%R	3337	2249	2245	1	1	PR_FS	0				
+%R	3338	2249	2232	1	1	PR_FS	0				
+%R	3339	2249	2187	1	1	PR_FS	0				
+%R	3340	2249	2161	1	1	PR_FS	0				
+%R	3341	2249	2104	1	1	PR_FS	0				
+%R	3342	2248	2247	1	1	PR_FS	0				
+%R	3343	2250	2249	1	1	PR_FS	0				
+%R	3344	2251	2250	1	1	PR_FS	0				
+%R	3345	2251	2204	1	1	PR_FS	0				
+%R	3346	2251	2221	1	1	PR_FS	0				
+%R	3347	2251	2233	1	1	PR_FS	0				
+%R	3348	2252	2246	1	1	PR_FS	0				
+%R	3349	2252	2248	1	1	PR_FS	0				
+%R	3350	2252	2250	1	1	PR_FS	0				
+%R	3351	2253	2248	1	1	PR_FS	0				
+%R	3352	2253	2250	1	1	PR_FS	0				
+%R	3353	2254	2253	1	1	PR_FS	0				
+%R	3354	2255	2254	1	1	PR_FS	0				
+%R	3355	2255	2252	1	1	PR_FS	0				
+%R	3356	2256	2255	1	1	PR_FS	0				
+%R	3357	2257	2255	1	1	PR_FS	0				
+%R	3358	2258	2257	1	1	PR_FS	0				
+%R	3359	2259	2257	1	1	PR_FS	0				
+%R	3360	2260	2259	1	1	PR_FS	0				
+%R	3361	2261	2260	1	1	PR_FS	0				
+%R	3362	2261	2256	1	1	PR_FS	0				
+%R	3363	2261	2258	1	1	PR_FS	0				
+%R	3364	2262	2261	1	1	PR_FS	0				
+%R	3365	2262	2056	1	1	PR_FS	0				
+%R	3366	2262	2071	1	1	PR_FS	0				
+%R	3367	2262	2087	1	1	PR_FS	0				
+%R	3368	2262	2036	1	1	PR_FS	0				
+%R	3369	2262	2104	1	1	PR_FS	0				
+%R	3370	2262	2189	1	1	PR_FS	0				
+%R	3371	2262	2251	1	1	PR_FS	0				
+%T	TASKACTV
+%F	task_id	actv_code_type_id	actv_code_id	proj_id
+%R	2001	1	1	1
+%R	2001	2	22	1
+%R	2002	1	1	1
+%R	2002	2	9	1
+%R	2002	3	23	1
+%R	2002	4	26	1
+%R	2003	1	1	1
+%R	2003	2	9	1
+%R	2003	3	23	1
+%R	2003	4	26	1
+%R	2004	1	1	1
+%R	2004	2	9	1
+%R	2004	3	23	1
+%R	2004	4	26	1
+%R	2005	1	1	1
+%R	2005	2	9	1
+%R	2005	3	23	1
+%R	2005	4	26	1
+%R	2006	1	1	1
+%R	2006	2	9	1
+%R	2006	3	23	1
+%R	2006	4	26	1
+%R	2007	1	1	1
+%R	2007	2	9	1
+%R	2007	3	23	1
+%R	2007	4	26	1
+%R	2008	1	1	1
+%R	2008	2	9	1
+%R	2008	3	23	1
+%R	2008	4	26	1
+%R	2009	1	1	1
+%R	2009	2	9	1
+%R	2009	3	23	1
+%R	2009	4	26	1
+%R	2010	1	1	1
+%R	2010	2	9	1
+%R	2010	3	23	1
+%R	2010	4	26	1
+%R	2011	1	1	1
+%R	2011	2	9	1
+%R	2011	3	23	1
+%R	2011	4	26	1
+%R	2012	1	1	1
+%R	2012	2	9	1
+%R	2012	3	23	1
+%R	2012	4	26	1
+%R	2013	1	1	1
+%R	2013	2	9	1
+%R	2013	3	23	1
+%R	2013	4	26	1
+%R	2014	1	1	1
+%R	2014	2	9	1
+%R	2014	3	23	1
+%R	2014	4	26	1
+%R	2015	1	1	1
+%R	2015	2	9	1
+%R	2015	3	23	1
+%R	2015	4	26	1
+%R	2016	1	1	1
+%R	2016	2	22	1
+%R	2017	1	1	1
+%R	2017	2	10	1
+%R	2017	3	23	1
+%R	2017	4	26	1
+%R	2018	1	1	1
+%R	2018	2	10	1
+%R	2018	3	23	1
+%R	2018	4	26	1
+%R	2019	1	1	1
+%R	2019	2	10	1
+%R	2019	3	23	1
+%R	2019	4	26	1
+%R	2020	1	1	1
+%R	2020	2	10	1
+%R	2020	3	23	1
+%R	2020	4	26	1
+%R	2021	1	1	1
+%R	2021	2	22	1
+%R	2022	1	1	1
+%R	2022	2	22	1
+%R	2023	1	1	1
+%R	2023	2	10	1
+%R	2023	3	23	1
+%R	2023	4	26	1
+%R	2024	1	1	1
+%R	2024	2	10	1
+%R	2024	3	23	1
+%R	2024	4	26	1
+%R	2025	1	1	1
+%R	2025	2	22	1
+%R	2026	1	1	1
+%R	2026	2	10	1
+%R	2026	3	23	1
+%R	2026	4	26	1
+%R	2027	1	1	1
+%R	2027	2	10	1
+%R	2027	3	23	1
+%R	2027	4	26	1
+%R	2028	1	1	1
+%R	2028	2	10	1
+%R	2028	3	23	1
+%R	2028	4	26	1
+%R	2029	1	1	1
+%R	2029	2	10	1
+%R	2029	3	23	1
+%R	2029	4	26	1
+%R	2030	1	1	1
+%R	2030	2	10	1
+%R	2030	3	23	1
+%R	2030	4	26	1
+%R	2031	1	1	1
+%R	2031	2	10	1
+%R	2031	3	23	1
+%R	2031	4	26	1
+%R	2032	1	1	1
+%R	2032	2	10	1
+%R	2032	3	23	1
+%R	2032	4	26	1
+%R	2033	1	1	1
+%R	2033	2	10	1
+%R	2033	3	23	1
+%R	2033	4	26	1
+%R	2034	1	1	1
+%R	2034	2	10	1
+%R	2034	3	23	1
+%R	2034	4	26	1
+%R	2035	1	1	1
+%R	2035	2	10	1
+%R	2035	3	23	1
+%R	2035	4	26	1
+%R	2036	1	1	1
+%R	2036	2	22	1
+%R	2037	1	2	1
+%R	2037	2	12	1
+%R	2037	3	23	1
+%R	2037	4	26	1
+%R	2038	1	2	1
+%R	2038	2	12	1
+%R	2038	3	23	1
+%R	2038	4	26	1
+%R	2039	1	2	1
+%R	2039	2	12	1
+%R	2039	3	23	1
+%R	2039	4	26	1
+%R	2040	1	2	1
+%R	2040	2	12	1
+%R	2040	3	23	1
+%R	2040	4	26	1
+%R	2041	1	2	1
+%R	2041	2	12	1
+%R	2041	3	23	1
+%R	2041	4	26	1
+%R	2042	1	2	1
+%R	2042	2	12	1
+%R	2042	3	23	1
+%R	2042	4	26	1
+%R	2043	1	2	1
+%R	2043	2	12	1
+%R	2043	3	23	1
+%R	2043	4	26	1
+%R	2044	1	2	1
+%R	2044	2	12	1
+%R	2044	3	23	1
+%R	2044	4	26	1
+%R	2045	1	2	1
+%R	2045	2	12	1
+%R	2045	3	23	1
+%R	2045	4	26	1
+%R	2046	1	2	1
+%R	2046	2	12	1
+%R	2046	3	23	1
+%R	2046	4	26	1
+%R	2047	1	2	1
+%R	2047	2	12	1
+%R	2047	3	23	1
+%R	2047	4	26	1
+%R	2048	1	2	1
+%R	2048	2	12	1
+%R	2048	3	23	1
+%R	2048	4	26	1
+%R	2049	1	2	1
+%R	2049	2	12	1
+%R	2049	3	23	1
+%R	2049	4	26	1
+%R	2050	1	2	1
+%R	2050	2	12	1
+%R	2050	3	23	1
+%R	2050	4	26	1
+%R	2051	1	2	1
+%R	2051	2	12	1
+%R	2051	3	23	1
+%R	2051	4	26	1
+%R	2052	1	2	1
+%R	2052	2	12	1
+%R	2052	3	23	1
+%R	2052	4	26	1
+%R	2053	1	2	1
+%R	2053	2	12	1
+%R	2053	3	23	1
+%R	2053	4	26	1
+%R	2054	1	2	1
+%R	2054	2	12	1
+%R	2054	3	23	1
+%R	2054	4	26	1
+%R	2055	1	2	1
+%R	2055	2	12	1
+%R	2055	3	23	1
+%R	2055	4	26	1
+%R	2056	1	2	1
+%R	2056	2	12	1
+%R	2056	3	23	1
+%R	2056	4	26	1
+%R	2057	1	2	1
+%R	2057	2	22	1
+%R	2058	1	2	1
+%R	2058	2	7	1
+%R	2058	3	25	1
+%R	2058	4	28	1
+%R	2059	1	2	1
+%R	2059	2	7	1
+%R	2059	3	25	1
+%R	2059	4	28	1
+%R	2060	1	2	1
+%R	2060	2	7	1
+%R	2060	3	25	1
+%R	2060	4	28	1
+%R	2061	1	2	1
+%R	2061	2	7	1
+%R	2061	3	25	1
+%R	2061	4	28	1
+%R	2062	1	2	1
+%R	2062	2	7	1
+%R	2062	3	25	1
+%R	2062	4	28	1
+%R	2063	1	2	1
+%R	2063	2	7	1
+%R	2063	3	25	1
+%R	2063	4	28	1
+%R	2064	1	2	1
+%R	2064	2	7	1
+%R	2064	3	25	1
+%R	2064	4	28	1
+%R	2065	1	2	1
+%R	2065	2	7	1
+%R	2065	3	25	1
+%R	2065	4	28	1
+%R	2066	1	2	1
+%R	2066	2	7	1
+%R	2066	3	25	1
+%R	2066	4	28	1
+%R	2067	1	2	1
+%R	2067	2	22	1
+%R	2068	1	2	1
+%R	2068	2	7	1
+%R	2068	3	25	1
+%R	2068	4	28	1
+%R	2069	1	2	1
+%R	2069	2	7	1
+%R	2069	3	25	1
+%R	2069	4	28	1
+%R	2070	1	2	1
+%R	2070	2	7	1
+%R	2070	3	25	1
+%R	2070	4	28	1
+%R	2071	1	2	1
+%R	2071	2	7	1
+%R	2071	3	25	1
+%R	2071	4	28	1
+%R	2072	1	2	1
+%R	2072	2	8	1
+%R	2072	3	25	1
+%R	2072	4	28	1
+%R	2073	1	2	1
+%R	2073	2	8	1
+%R	2073	3	25	1
+%R	2073	4	28	1
+%R	2074	1	2	1
+%R	2074	2	8	1
+%R	2074	3	25	1
+%R	2074	4	28	1
+%R	2075	1	2	1
+%R	2075	2	8	1
+%R	2075	3	25	1
+%R	2075	4	28	1
+%R	2076	1	2	1
+%R	2076	2	8	1
+%R	2076	3	25	1
+%R	2076	4	28	1
+%R	2077	1	2	1
+%R	2077	2	8	1
+%R	2077	3	25	1
+%R	2077	4	28	1
+%R	2078	1	2	1
+%R	2078	2	8	1
+%R	2078	3	25	1
+%R	2078	4	28	1
+%R	2079	1	2	1
+%R	2079	2	22	1
+%R	2080	1	2	1
+%R	2080	2	8	1
+%R	2080	3	25	1
+%R	2080	4	28	1
+%R	2081	1	2	1
+%R	2081	2	8	1
+%R	2081	3	25	1
+%R	2081	4	28	1
+%R	2082	1	2	1
+%R	2082	2	8	1
+%R	2082	3	25	1
+%R	2082	4	28	1
+%R	2083	1	2	1
+%R	2083	2	8	1
+%R	2083	3	25	1
+%R	2083	4	28	1
+%R	2084	1	2	1
+%R	2084	2	8	1
+%R	2084	3	25	1
+%R	2084	4	28	1
+%R	2085	1	2	1
+%R	2085	2	8	1
+%R	2085	3	25	1
+%R	2085	4	28	1
+%R	2086	1	2	1
+%R	2086	2	8	1
+%R	2086	3	25	1
+%R	2086	4	28	1
+%R	2087	1	2	1
+%R	2087	2	8	1
+%R	2087	3	25	1
+%R	2087	4	28	1
+%R	2088	1	2	1
+%R	2088	2	22	1
+%R	2089	1	3	1
+%R	2089	2	11	1
+%R	2089	3	23	1
+%R	2089	4	27	1
+%R	2090	1	3	1
+%R	2090	2	11	1
+%R	2090	3	23	1
+%R	2090	4	27	1
+%R	2091	1	3	1
+%R	2091	2	11	1
+%R	2091	3	23	1
+%R	2091	4	27	1
+%R	2092	1	3	1
+%R	2092	2	11	1
+%R	2092	3	23	1
+%R	2092	4	27	1
+%R	2093	1	3	1
+%R	2093	2	11	1
+%R	2093	3	23	1
+%R	2093	4	27	1
+%R	2094	1	3	1
+%R	2094	2	11	1
+%R	2094	3	23	1
+%R	2094	4	27	1
+%R	2095	1	3	1
+%R	2095	2	11	1
+%R	2095	3	23	1
+%R	2095	4	27	1
+%R	2096	1	3	1
+%R	2096	2	11	1
+%R	2096	3	23	1
+%R	2096	4	27	1
+%R	2097	1	3	1
+%R	2097	2	11	1
+%R	2097	3	23	1
+%R	2097	4	27	1
+%R	2098	1	3	1
+%R	2098	2	11	1
+%R	2098	3	23	1
+%R	2098	4	27	1
+%R	2099	1	3	1
+%R	2099	2	11	1
+%R	2099	3	23	1
+%R	2099	4	27	1
+%R	2100	1	3	1
+%R	2100	2	11	1
+%R	2100	3	23	1
+%R	2100	4	27	1
+%R	2101	1	3	1
+%R	2101	2	11	1
+%R	2101	3	23	1
+%R	2101	4	27	1
+%R	2102	1	3	1
+%R	2102	2	11	1
+%R	2102	3	23	1
+%R	2102	4	27	1
+%R	2103	1	3	1
+%R	2103	2	11	1
+%R	2103	3	23	1
+%R	2103	4	27	1
+%R	2104	1	3	1
+%R	2104	2	22	1
+%R	2105	1	4	1
+%R	2105	2	16	1
+%R	2105	3	23	1
+%R	2105	4	26	1
+%R	2106	1	4	1
+%R	2106	2	16	1
+%R	2106	3	23	1
+%R	2106	4	26	1
+%R	2107	1	4	1
+%R	2107	2	16	1
+%R	2107	3	23	1
+%R	2107	4	26	1
+%R	2108	1	4	1
+%R	2108	2	16	1
+%R	2108	3	23	1
+%R	2108	4	26	1
+%R	2109	1	4	1
+%R	2109	2	16	1
+%R	2109	3	23	1
+%R	2109	4	26	1
+%R	2110	1	4	1
+%R	2110	2	16	1
+%R	2110	3	23	1
+%R	2110	4	26	1
+%R	2111	1	4	1
+%R	2111	2	16	1
+%R	2111	3	23	1
+%R	2111	4	26	1
+%R	2112	1	4	1
+%R	2112	2	16	1
+%R	2112	3	23	1
+%R	2112	4	26	1
+%R	2113	1	4	1
+%R	2113	2	16	1
+%R	2113	3	23	1
+%R	2113	4	26	1
+%R	2114	1	4	1
+%R	2114	2	16	1
+%R	2114	3	23	1
+%R	2114	4	26	1
+%R	2115	1	4	1
+%R	2115	2	16	1
+%R	2115	3	23	1
+%R	2115	4	26	1
+%R	2116	1	4	1
+%R	2116	2	16	1
+%R	2116	3	23	1
+%R	2116	4	26	1
+%R	2117	1	4	1
+%R	2117	2	16	1
+%R	2117	3	23	1
+%R	2117	4	26	1
+%R	2118	1	4	1
+%R	2118	2	16	1
+%R	2118	3	23	1
+%R	2118	4	26	1
+%R	2119	1	4	1
+%R	2119	2	16	1
+%R	2119	3	23	1
+%R	2119	4	26	1
+%R	2120	1	4	1
+%R	2120	2	17	1
+%R	2120	3	23	1
+%R	2120	4	26	1
+%R	2121	1	4	1
+%R	2121	2	17	1
+%R	2121	3	23	1
+%R	2121	4	26	1
+%R	2122	1	4	1
+%R	2122	2	17	1
+%R	2122	3	23	1
+%R	2122	4	26	1
+%R	2123	1	4	1
+%R	2123	2	17	1
+%R	2123	3	23	1
+%R	2123	4	26	1
+%R	2124	1	4	1
+%R	2124	2	17	1
+%R	2124	3	23	1
+%R	2124	4	26	1
+%R	2125	1	4	1
+%R	2125	2	17	1
+%R	2125	3	23	1
+%R	2125	4	26	1
+%R	2126	1	4	1
+%R	2126	2	17	1
+%R	2126	3	23	1
+%R	2126	4	26	1
+%R	2127	1	4	1
+%R	2127	2	17	1
+%R	2127	3	23	1
+%R	2127	4	26	1
+%R	2128	1	4	1
+%R	2128	2	17	1
+%R	2128	3	23	1
+%R	2128	4	26	1
+%R	2129	1	4	1
+%R	2129	2	17	1
+%R	2129	3	23	1
+%R	2129	4	26	1
+%R	2130	1	4	1
+%R	2130	2	17	1
+%R	2130	3	23	1
+%R	2130	4	26	1
+%R	2131	1	4	1
+%R	2131	2	17	1
+%R	2131	3	23	1
+%R	2131	4	26	1
+%R	2132	1	4	1
+%R	2132	2	17	1
+%R	2132	3	23	1
+%R	2132	4	26	1
+%R	2133	1	4	1
+%R	2133	2	17	1
+%R	2133	3	23	1
+%R	2133	4	26	1
+%R	2134	1	4	1
+%R	2134	2	17	1
+%R	2134	3	23	1
+%R	2134	4	26	1
+%R	2135	1	4	1
+%R	2135	2	17	1
+%R	2135	3	23	1
+%R	2135	4	26	1
+%R	2136	1	4	1
+%R	2136	2	17	1
+%R	2136	3	23	1
+%R	2136	4	26	1
+%R	2137	1	4	1
+%R	2137	2	18	1
+%R	2137	3	23	1
+%R	2137	4	27	1
+%R	2138	1	4	1
+%R	2138	2	18	1
+%R	2138	3	23	1
+%R	2138	4	27	1
+%R	2139	1	4	1
+%R	2139	2	18	1
+%R	2139	3	23	1
+%R	2139	4	27	1
+%R	2140	1	4	1
+%R	2140	2	18	1
+%R	2140	3	23	1
+%R	2140	4	27	1
+%R	2141	1	4	1
+%R	2141	2	18	1
+%R	2141	3	23	1
+%R	2141	4	27	1
+%R	2142	1	4	1
+%R	2142	2	18	1
+%R	2142	3	23	1
+%R	2142	4	27	1
+%R	2143	1	4	1
+%R	2143	2	18	1
+%R	2143	3	23	1
+%R	2143	4	27	1
+%R	2144	1	4	1
+%R	2144	2	18	1
+%R	2144	3	23	1
+%R	2144	4	27	1
+%R	2145	1	4	1
+%R	2145	2	18	1
+%R	2145	3	23	1
+%R	2145	4	27	1
+%R	2146	1	4	1
+%R	2146	2	18	1
+%R	2146	3	23	1
+%R	2146	4	27	1
+%R	2147	1	4	1
+%R	2147	2	18	1
+%R	2147	3	23	1
+%R	2147	4	27	1
+%R	2148	1	4	1
+%R	2148	2	18	1
+%R	2148	3	23	1
+%R	2148	4	27	1
+%R	2149	1	4	1
+%R	2149	2	18	1
+%R	2149	3	23	1
+%R	2149	4	27	1
+%R	2150	1	4	1
+%R	2150	2	18	1
+%R	2150	3	23	1
+%R	2150	4	27	1
+%R	2151	1	4	1
+%R	2151	2	22	1
+%R	2152	1	4	1
+%R	2152	2	19	1
+%R	2152	3	23	1
+%R	2152	4	28	1
+%R	2153	1	4	1
+%R	2153	2	19	1
+%R	2153	3	23	1
+%R	2153	4	28	1
+%R	2154	1	4	1
+%R	2154	2	19	1
+%R	2154	3	23	1
+%R	2154	4	28	1
+%R	2155	1	4	1
+%R	2155	2	19	1
+%R	2155	3	23	1
+%R	2155	4	28	1
+%R	2156	1	4	1
+%R	2156	2	19	1
+%R	2156	3	23	1
+%R	2156	4	28	1
+%R	2157	1	4	1
+%R	2157	2	19	1
+%R	2157	3	23	1
+%R	2157	4	28	1
+%R	2158	1	4	1
+%R	2158	2	19	1
+%R	2158	3	23	1
+%R	2158	4	28	1
+%R	2159	1	4	1
+%R	2159	2	19	1
+%R	2159	3	23	1
+%R	2159	4	28	1
+%R	2160	1	4	1
+%R	2160	2	19	1
+%R	2160	3	23	1
+%R	2160	4	28	1
+%R	2161	1	4	1
+%R	2161	2	19	1
+%R	2161	3	23	1
+%R	2161	4	28	1
+%R	2162	1	4	1
+%R	2162	2	19	1
+%R	2162	3	23	1
+%R	2162	4	28	1
+%R	2163	1	4	1
+%R	2163	2	20	1
+%R	2163	3	25	1
+%R	2163	4	28	1
+%R	2164	1	4	1
+%R	2164	2	20	1
+%R	2164	3	25	1
+%R	2164	4	28	1
+%R	2165	1	4	1
+%R	2165	2	20	1
+%R	2165	3	25	1
+%R	2165	4	28	1
+%R	2166	1	4	1
+%R	2166	2	20	1
+%R	2166	3	25	1
+%R	2166	4	28	1
+%R	2167	1	4	1
+%R	2167	2	20	1
+%R	2167	3	25	1
+%R	2167	4	28	1
+%R	2168	1	4	1
+%R	2168	2	20	1
+%R	2168	3	25	1
+%R	2168	4	28	1
+%R	2169	1	4	1
+%R	2169	2	20	1
+%R	2169	3	25	1
+%R	2169	4	28	1
+%R	2170	1	4	1
+%R	2170	2	20	1
+%R	2170	3	25	1
+%R	2170	4	28	1
+%R	2171	1	4	1
+%R	2171	2	20	1
+%R	2171	3	25	1
+%R	2171	4	28	1
+%R	2172	1	4	1
+%R	2172	2	20	1
+%R	2172	3	25	1
+%R	2172	4	28	1
+%R	2173	1	4	1
+%R	2173	2	20	1
+%R	2173	3	25	1
+%R	2173	4	28	1
+%R	2174	1	4	1
+%R	2174	2	20	1
+%R	2174	3	25	1
+%R	2174	4	28	1
+%R	2175	1	4	1
+%R	2175	2	21	1
+%R	2175	3	24	1
+%R	2175	4	28	1
+%R	2176	1	4	1
+%R	2176	2	21	1
+%R	2176	3	24	1
+%R	2176	4	28	1
+%R	2177	1	4	1
+%R	2177	2	21	1
+%R	2177	3	24	1
+%R	2177	4	28	1
+%R	2178	1	4	1
+%R	2178	2	21	1
+%R	2178	3	24	1
+%R	2178	4	28	1
+%R	2179	1	4	1
+%R	2179	2	21	1
+%R	2179	3	24	1
+%R	2179	4	28	1
+%R	2180	1	4	1
+%R	2180	2	21	1
+%R	2180	3	24	1
+%R	2180	4	28	1
+%R	2181	1	4	1
+%R	2181	2	21	1
+%R	2181	3	24	1
+%R	2181	4	28	1
+%R	2182	1	4	1
+%R	2182	2	21	1
+%R	2182	3	24	1
+%R	2182	4	28	1
+%R	2183	1	4	1
+%R	2183	2	21	1
+%R	2183	3	24	1
+%R	2183	4	28	1
+%R	2184	1	4	1
+%R	2184	2	21	1
+%R	2184	3	24	1
+%R	2184	4	28	1
+%R	2185	1	4	1
+%R	2185	2	21	1
+%R	2185	3	24	1
+%R	2185	4	28	1
+%R	2186	1	4	1
+%R	2186	2	21	1
+%R	2186	3	24	1
+%R	2186	4	28	1
+%R	2187	1	4	1
+%R	2187	2	21	1
+%R	2187	3	24	1
+%R	2187	4	28	1
+%R	2188	1	4	1
+%R	2188	2	21	1
+%R	2188	3	24	1
+%R	2188	4	28	1
+%R	2189	1	4	1
+%R	2189	2	22	1
+%R	2190	1	5	1
+%R	2190	2	13	1
+%R	2190	3	24	1
+%R	2190	4	28	1
+%R	2191	1	5	1
+%R	2191	2	13	1
+%R	2191	3	24	1
+%R	2191	4	28	1
+%R	2192	1	5	1
+%R	2192	2	13	1
+%R	2192	3	24	1
+%R	2192	4	28	1
+%R	2193	1	5	1
+%R	2193	2	13	1
+%R	2193	3	24	1
+%R	2193	4	28	1
+%R	2194	1	5	1
+%R	2194	2	13	1
+%R	2194	3	24	1
+%R	2194	4	28	1
+%R	2195	1	5	1
+%R	2195	2	13	1
+%R	2195	3	24	1
+%R	2195	4	28	1
+%R	2196	1	5	1
+%R	2196	2	13	1
+%R	2196	3	24	1
+%R	2196	4	28	1
+%R	2197	1	5	1
+%R	2197	2	13	1
+%R	2197	3	24	1
+%R	2197	4	28	1
+%R	2198	1	5	1
+%R	2198	2	13	1
+%R	2198	3	24	1
+%R	2198	4	28	1
+%R	2199	1	5	1
+%R	2199	2	13	1
+%R	2199	3	24	1
+%R	2199	4	28	1
+%R	2200	1	5	1
+%R	2200	2	13	1
+%R	2200	3	24	1
+%R	2200	4	28	1
+%R	2201	1	5	1
+%R	2201	2	13	1
+%R	2201	3	24	1
+%R	2201	4	28	1
+%R	2202	1	5	1
+%R	2202	2	13	1
+%R	2202	3	24	1
+%R	2202	4	28	1
+%R	2203	1	5	1
+%R	2203	2	13	1
+%R	2203	3	24	1
+%R	2203	4	28	1
+%R	2204	1	5	1
+%R	2204	2	13	1
+%R	2204	3	24	1
+%R	2204	4	28	1
+%R	2205	1	5	1
+%R	2205	2	14	1
+%R	2205	3	24	1
+%R	2205	4	28	1
+%R	2206	1	5	1
+%R	2206	2	14	1
+%R	2206	3	24	1
+%R	2206	4	28	1
+%R	2207	1	5	1
+%R	2207	2	14	1
+%R	2207	3	24	1
+%R	2207	4	28	1
+%R	2208	1	5	1
+%R	2208	2	14	1
+%R	2208	3	24	1
+%R	2208	4	28	1
+%R	2209	1	5	1
+%R	2209	2	14	1
+%R	2209	3	24	1
+%R	2209	4	28	1
+%R	2210	1	5	1
+%R	2210	2	14	1
+%R	2210	3	24	1
+%R	2210	4	28	1
+%R	2211	1	5	1
+%R	2211	2	14	1
+%R	2211	3	24	1
+%R	2211	4	28	1
+%R	2212	1	5	1
+%R	2212	2	14	1
+%R	2212	3	24	1
+%R	2212	4	28	1
+%R	2213	1	5	1
+%R	2213	2	14	1
+%R	2213	3	24	1
+%R	2213	4	28	1
+%R	2214	1	5	1
+%R	2214	2	14	1
+%R	2214	3	24	1
+%R	2214	4	28	1
+%R	2215	1	5	1
+%R	2215	2	14	1
+%R	2215	3	24	1
+%R	2215	4	28	1
+%R	2216	1	5	1
+%R	2216	2	14	1
+%R	2216	3	24	1
+%R	2216	4	28	1
+%R	2217	1	5	1
+%R	2217	2	14	1
+%R	2217	3	24	1
+%R	2217	4	28	1
+%R	2218	1	5	1
+%R	2218	2	14	1
+%R	2218	3	24	1
+%R	2218	4	28	1
+%R	2219	1	5	1
+%R	2219	2	14	1
+%R	2219	3	24	1
+%R	2219	4	28	1
+%R	2220	1	5	1
+%R	2220	2	14	1
+%R	2220	3	24	1
+%R	2220	4	28	1
+%R	2221	1	5	1
+%R	2221	2	14	1
+%R	2221	3	24	1
+%R	2221	4	28	1
+%R	2222	1	5	1
+%R	2222	2	15	1
+%R	2222	3	24	1
+%R	2222	4	28	1
+%R	2223	1	5	1
+%R	2223	2	15	1
+%R	2223	3	24	1
+%R	2223	4	28	1
+%R	2224	1	5	1
+%R	2224	2	15	1
+%R	2224	3	24	1
+%R	2224	4	28	1
+%R	2225	1	5	1
+%R	2225	2	15	1
+%R	2225	3	24	1
+%R	2225	4	28	1
+%R	2226	1	5	1
+%R	2226	2	15	1
+%R	2226	3	24	1
+%R	2226	4	28	1
+%R	2227	1	5	1
+%R	2227	2	15	1
+%R	2227	3	24	1
+%R	2227	4	28	1
+%R	2228	1	5	1
+%R	2228	2	15	1
+%R	2228	3	24	1
+%R	2228	4	28	1
+%R	2229	1	5	1
+%R	2229	2	15	1
+%R	2229	3	24	1
+%R	2229	4	28	1
+%R	2230	1	5	1
+%R	2230	2	15	1
+%R	2230	3	24	1
+%R	2230	4	28	1
+%R	2231	1	5	1
+%R	2231	2	15	1
+%R	2231	3	24	1
+%R	2231	4	28	1
+%R	2232	1	5	1
+%R	2232	2	15	1
+%R	2232	3	24	1
+%R	2232	4	28	1
+%R	2233	1	5	1
+%R	2233	2	15	1
+%R	2233	3	24	1
+%R	2233	4	28	1
+%R	2234	1	5	1
+%R	2234	2	22	1
+%R	2235	1	5	1
+%R	2235	2	22	1
+%R	2236	1	2	1
+%R	2236	2	6	1
+%R	2236	3	25	1
+%R	2236	4	29	1
+%R	2237	1	2	1
+%R	2237	2	6	1
+%R	2237	3	25	1
+%R	2237	4	29	1
+%R	2238	1	2	1
+%R	2238	2	6	1
+%R	2238	3	25	1
+%R	2238	4	29	1
+%R	2239	1	2	1
+%R	2239	2	6	1
+%R	2239	3	25	1
+%R	2239	4	29	1
+%R	2240	1	2	1
+%R	2240	2	6	1
+%R	2240	3	25	1
+%R	2240	4	29	1
+%R	2241	1	2	1
+%R	2241	2	6	1
+%R	2241	3	25	1
+%R	2241	4	29	1
+%R	2242	1	2	1
+%R	2242	2	6	1
+%R	2242	3	25	1
+%R	2242	4	29	1
+%R	2243	1	2	1
+%R	2243	2	6	1
+%R	2243	3	25	1
+%R	2243	4	29	1
+%R	2244	1	5	1
+%R	2244	2	22	1
+%R	2245	1	5	1
+%R	2245	2	22	1
+%R	2246	1	2	1
+%R	2246	2	6	1
+%R	2246	3	25	1
+%R	2246	4	29	1
+%R	2247	1	2	1
+%R	2247	2	6	1
+%R	2247	3	25	1
+%R	2247	4	29	1
+%R	2248	1	2	1
+%R	2248	2	6	1
+%R	2248	3	25	1
+%R	2248	4	29	1
+%R	2249	1	5	1
+%R	2249	2	22	1
+%R	2250	1	5	1
+%R	2250	2	22	1
+%R	2251	1	5	1
+%R	2251	2	22	1
+%R	2252	1	2	1
+%R	2252	2	6	1
+%R	2252	3	25	1
+%R	2252	4	29	1
+%R	2253	1	2	1
+%R	2253	2	22	1
+%R	2254	1	2	1
+%R	2254	2	22	1
+%R	2255	1	2	1
+%R	2255	2	6	1
+%R	2255	3	25	1
+%R	2255	4	29	1
+%R	2256	1	2	1
+%R	2256	2	22	1
+%R	2257	1	2	1
+%R	2257	2	6	1
+%R	2257	3	25	1
+%R	2257	4	29	1
+%R	2258	1	2	1
+%R	2258	2	22	1
+%R	2259	1	2	1
+%R	2259	2	6	1
+%R	2259	3	25	1
+%R	2259	4	29	1
+%R	2260	1	2	1
+%R	2260	2	6	1
+%R	2260	3	25	1
+%R	2260	4	29	1
+%R	2261	1	2	1
+%R	2261	2	6	1
+%R	2261	3	25	1
+%R	2261	4	29	1
+%R	2262	1	2	1
+%R	2262	2	22	1
+%E

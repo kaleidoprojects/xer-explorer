@@ -1,0 +1,14 @@
+// The XER Explorer on Cloudflare Pages. The page is static: the XER file is read, analysed and held in
+// the browser. One function holds the AI model's key: /api/agent (Kal's steps).
+//
+// Preview deploy:  npm run deploy:preview
+// The model key:   npx wrangler pages secret put OPENAI_API_KEY --project-name xer-explorer
+{
+  "name": "xer-explorer",
+  "pages_build_output_dir": "build",
+  "compatibility_date": "2025-09-01",
+  "kv_namespaces": [
+    // Counts questions per caller per hour and per day, so an open service cannot run up a bill.
+    { "binding": "USAGE", "id": "acdf85edc91e4636ad055de6ca42282d" }
+  ]
+}

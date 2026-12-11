@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="72" viewBox="0 0 80 72">
+  <!-- Kaleido triangle pattern (Kaleido Design System, assets/brand-pattern.svg), for light surfaces. -->
+  <g fill="#263A95" opacity="0.045">
+    <polygon points="0,0 40,0 20,36"/>
+    <polygon points="40,0 80,0 60,36"/>
+    <polygon points="20,36 60,36 40,72"/>
+  </g>
+  <g fill="#9860A7" opacity="0.07">
+    <polygon points="0,0 20,36 0,72"/>
+    <polygon points="80,0 80,72 40,72 60,36"/>
+  </g>
+</svg>
