@@ -387,7 +387,7 @@ function AboutTab() {
       </Section>
       <Section title="Privacy and terms">
         <p className="row-text">
-          Your file stays in this browser; Kal sends data to OpenAI only when you switch it on. <a href="/privacy.html" target="_blank" rel="noopener">Privacy and terms</a>, provided by Kaleido Ltd.
+          Your file stays in this browser; Kal sends data to OpenAI only when you switch it on. <a href="/privacy.html" target="_blank" rel="noopener">Privacy and terms</a>, provided by Kaleido Projects Ltd.
         </p>
       </Section>
       <Section title="Take it to Neo4j">

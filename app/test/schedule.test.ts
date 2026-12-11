@@ -49,5 +49,5 @@ test('S2-MULTI: two projects in one file, each scheduled to its own finish', () 
 test('S2-UTF8: UTF-8 text reads as written', () => {
   const s = scheduleFromXer(readFileSync(join(root, 'fixtures', 'S2-UTF8.xer')));
   assert.equal(s.source.encoding, 'utf-8');
-  assert.ok(s.activities.some((a) => /[^\x00-\x7f]/.test(a.name)), 'a name holds a character beyond ASCII');
+  assert.ok(s.activities.some((a) => [...a.name].some((c) => c.charCodeAt(0) > 0x7f)), 'a name holds a character beyond ASCII');
 });

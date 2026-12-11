@@ -125,7 +125,7 @@ export function Landing() {
       </section>
 
       <footer className="landing-foot">
-        <span>© 2026 Kaleido Ltd</span>
+        <span>© 2026 Kaleido Projects Ltd</span>
         <a href="/privacy.html">Privacy and terms</a>
         <a href="https://github.com/kaleidoprojects/xer-explorer" target="_blank" rel="noopener">
           Source on GitHub

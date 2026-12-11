@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://xer-explorer.pages.dev"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-xer--explorer.pages.dev-263a95"></a>
-  <a href="https://xer-explorer.pages.dev/media/xer-explorer-demo.mp4"><img alt="Watch the 90-second video" src="https://img.shields.io/badge/video-90%20seconds-9860a7"></a>
+  <a href="https://xer.kaleidoprojects.co.uk"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-xer.kaleidoprojects.co.uk-263a95"></a>
+  <a href="https://xer.kaleidoprojects.co.uk/media/xer-explorer-demo.mp4"><img alt="Watch the 90-second video" src="https://img.shields.io/badge/video-90%20seconds-9860a7"></a>
   <img alt="Built on Relate" src="https://img.shields.io/badge/built%20on-Relate-0a6190">
   <img alt="Exports to Neo4j" src="https://img.shields.io/badge/exports%20to-Neo4j%20%26%20Aura-0a6190">
   <a href="LICENSE"><img alt="Licence: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-4a5070"></a>
 </p>
 
 <p align="center">
-  <a href="https://xer-explorer.pages.dev/media/xer-explorer-demo.mp4"><img src="docs/images/banner.png" width="820" alt="XER Explorer: click to watch the 90-second demo"></a><br>
-  <sub>Click the image to watch the 90-second demo, or <a href="https://xer-explorer.pages.dev">open the live explorer</a>.</sub>
+  <a href="https://xer.kaleidoprojects.co.uk/media/xer-explorer-demo.mp4"><img src="docs/images/banner.png" width="820" alt="XER Explorer: click to watch the 90-second demo"></a><br>
+  <sub>Click the image to watch the 90-second demo, or <a href="https://xer.kaleidoprojects.co.uk">open the live explorer</a>.</sub>
 </p>
 
 The file is read in the browser tab and never uploaded. The explorer works out the critical path the way P6 does, measures the logic as a graph, checks its health and can run a Monte Carlo simulation, then loads the whole schedule into Relate (Neo4j's embedded graph database, compiled to WebAssembly) in the same tab. Every view, table and detail is a Cypher query against it. Kal, Kaleido's assistant, can query the graph and run simulations for you; it is off for your own files until you switch it on, because it sends questions and query results to the AI service.
@@ -28,7 +28,7 @@ The same graph exports to Neo4j as a Cypher script, or loads into Neo4j or Aura 
 
 ## Try it
 
-- **Live:** https://xer-explorer.pages.dev. Press *Open the demonstration* (a fictional nuclear new build programme, 262 activities), or drop in an XER of your own. Nothing is uploaded.
+- **Live:** https://xer.kaleidoprojects.co.uk. Press *Open the demonstration* (a fictional nuclear new build programme, 262 activities), or drop in an XER of your own. Nothing is uploaded.
 - **On your machine** (Node 22.18 or later): no account and no API key needed for anything except Kal.
 
 ```
@@ -125,6 +125,19 @@ fixtures/          synthetic test files (see fixtures/PROVENANCE.md)
 ```
 
 ## How it uses Relate
+
+**Mode: in memory.** Relate runs in memory, in WebAssembly in the browser. A P6 schedule is often confidential, so the file is read and analysed in the page: nothing is written to disk or sent to a server, and closing the tab removes it.
+
+**Saved store: [`data/nnb-pilot.rl`](data/nnb-pilot.rl).** Because the in-memory graph disappears when the tab closes, the demonstration graph is also saved as a single-file Relate store: the fictional NNB programme, 337 nodes and 2,286 relationships, with a 1,000-run Monte Carlo written back onto the activities. Open it without the app:
+
+```sh
+relate query --database data/nnb-pilot.rl --read-only \
+  "MATCH (a:Activity) WHERE a.longest_path RETURN a.id, a.name, a.drag_days ORDER BY a.early_start"
+
+relate serve --database data/nnb-pilot.rl --mcp stdio --read-only   # the same graph for an AI agent, over MCP
+```
+
+It is rebuilt from the XER with the CLI and `scripts/build_store.py` (Python `relate-db` 1.2.0); `data/nnb-pilot.cypher` is the same graph as a Cypher script.
 
 - **Embedded, in the browser.** Relate compiled to WebAssembly (`@relate/relate-wasm`) runs in a Web Worker next to the analysis. Each file opened gets a fresh graph, loaded with batched `UNWIND ... CREATE` statements (`app/src/graph/load.ts`).
 - **Connected context.** Every view, the table, the details pane, the filters and everything Kal looks up is a Cypher query against that graph, shown under the graph ("The Cypher behind this view"). The driving path is a variable-length traversal with the filter in the pattern (`(x)-[:PRECEDES*1..80 {driving: true}]->(t)`); filters use `EXISTS {}` subqueries; activity search uses Relate's full-text index.
