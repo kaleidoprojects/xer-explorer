@@ -1,6 +1,26 @@
-# XER Explorer
+<p align="center">
+  <img src="docs/images/icon.png" width="96" height="96" alt="XER Explorer icon">
+</p>
 
-Open a Primavera P6 schedule (an XER file) as a graph, in the browser, and see what really drives it.
+<h1 align="center">XER Explorer</h1>
+
+<p align="center">
+  <strong>Open a Primavera P6 schedule as a graph, and see what really drives it.</strong><br>
+  Critical path, bottlenecks, health checks and Monte Carlo, all in your browser with Relate. The file never leaves your machine.
+</p>
+
+<p align="center">
+  <a href="https://xer-explorer.pages.dev"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-xer--explorer.pages.dev-263a95"></a>
+  <a href="https://xer-explorer.pages.dev/media/xer-explorer-demo.mp4"><img alt="Watch the 90-second video" src="https://img.shields.io/badge/video-90%20seconds-9860a7"></a>
+  <img alt="Built on Relate" src="https://img.shields.io/badge/built%20on-Relate-0a6190">
+  <img alt="Exports to Neo4j" src="https://img.shields.io/badge/exports%20to-Neo4j%20%26%20Aura-0a6190">
+  <a href="LICENSE"><img alt="Licence: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-4a5070"></a>
+</p>
+
+<p align="center">
+  <a href="https://xer-explorer.pages.dev/media/xer-explorer-demo.mp4"><img src="docs/images/banner.png" width="820" alt="XER Explorer: click to watch the 90-second demo"></a><br>
+  <sub>Click the image to watch the 90-second demo, or <a href="https://xer-explorer.pages.dev">open the live explorer</a>.</sub>
+</p>
 
 The file is read in the browser tab and never uploaded. The explorer works out the critical path the way P6 does, measures the logic as a graph, checks its health and can run a Monte Carlo simulation, then loads the whole schedule into Relate (Neo4j's embedded graph database, compiled to WebAssembly) in the same tab. Every view, table and detail is a Cypher query against it. Kal, Kaleido's assistant, can query the graph and run simulations for you; it is off for your own files until you switch it on, because it sends questions and query results to the AI service.
 
@@ -24,6 +44,17 @@ npm test               # 42 tests: the CPM against 34 hand-worked networks, whol
 ## Why
 
 Planners and schedule risk analysts get a P6 schedule as an XER file and need to know what really drives the finish, where the logic is weak and how likely the dates are. The answers are graph questions (driving paths, junctions, knock-on), but a schedule tool shows bars, not a network. The XER Explorer puts the whole schedule, and what is worked out about it, into a graph you can see, filter, query in Cypher, ask in plain words, and take to Neo4j.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![The logic network: critical work in red, sized by critical path drag](docs/images/network.png) | ![The driving path into the finish, drawn on a timeline](docs/images/driving-path.png) |
+| **The logic network.** Critical work is red, sized by the days it adds to the finish. | **The driving path.** Everything that sets the finish date, on a timeline. |
+| ![Monte Carlo: finish dates at each confidence level](docs/images/monte-carlo.png) | ![Schedule health checks after the DCMA 14-point assessment](docs/images/health.png) |
+| **Monte Carlo.** P50 and P80 finish, criticality and sensitivity, in the browser. | **Health checks.** After the DCMA 14-point assessment, each listing what it flags. |
+| ![Bottlenecks: betweenness and path share](docs/images/bottlenecks.png) | ![Kal answers in plain words and shows its steps](docs/images/kal.png) |
+| **Bottlenecks.** Betweenness and share of paths find where delay spreads. | **Kal.** Plain answers, drawn on the graph, with every step and its Cypher. |
 
 ## What it works out
 

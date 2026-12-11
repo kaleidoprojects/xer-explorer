@@ -25,6 +25,7 @@ export function Landing() {
       <div className="landing-intro">
         <div className="hero">
           <div className="hero-text">
+            <img className="hero-icon" src="/brand/xer-icon.svg" alt="XER Explorer" width={64} height={64} />
             <h1>Open a Primavera P6 schedule as a graph, and see what really drives it</h1>
             <p>
               Drop in an XER file. The explorer reads it, works out the critical path the way P6 does, measures the logic as a graph, checks its health and can run a Monte Carlo simulation, then loads the whole schedule into a graph database you can query, ask Kal about, or export to Neo4j.
@@ -35,6 +36,14 @@ export function Landing() {
           </div>
         </div>
       </div>
+
+      <section className="landing-video" aria-labelledby="video-heading">
+        <h2 id="video-heading">See it in 90 seconds</h2>
+        <video controls preload="metadata" playsInline poster="/media/xer-explorer-demo-poster.jpg" width={1280} height={720}>
+          <source src="/media/xer-explorer-demo.mp4" type="video/mp4" />
+          Your browser cannot play this video. <a href="/media/xer-explorer-demo.mp4">Download it</a> instead.
+        </video>
+      </section>
 
       <div className="landing-columns">
         <section>

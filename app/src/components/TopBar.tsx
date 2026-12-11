@@ -16,6 +16,7 @@ export function TopBar() {
           <img className="kaleido-logo" src="/brand/kaleido-logo.svg" alt="Kaleido" />
         </a>
         <button type="button" className="wordmark wordmark-btn" onClick={goHome} title="Back to the start">
+          <img className="xer-icon" src="/brand/xer-icon.svg" alt="" width={32} height={32} />
           XER <span>Explorer</span>
         </button>
       </span>
