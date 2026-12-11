@@ -17,3 +17,4 @@ cli/*.cypher
 cli/*.json
 !cli/package.json
 *.rl
+!data/nnb-pilot.rl
